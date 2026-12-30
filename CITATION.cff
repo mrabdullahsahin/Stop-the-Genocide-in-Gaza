@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Please cite the original source of a figure where you can. To cite the site itself, use this.
+title: 'Bear Witness: one stitch for every person killed in Gaza'
+type: software
+authors:
+  - given-names: Abdullah
+    family-names: Şahin
+url: https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/
+repository-code: https://github.com/mrabdullahsahin/Stop-the-Genocide-in-Gaza
+license: MIT
