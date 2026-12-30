@@ -1,0 +1,85 @@
+---
+import { land, mapCells, sectionSources, texts } from '../lib/data';
+import { number } from '../lib/format';
+import { dir, type Lang } from '../lib/i18n';
+import { cross, hole } from '../lib/stitch';
+import Sources from './Sources.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang);
+const rtl = dir(lang) === 'rtl';
+const km = rtl ? 'كم²' : 'km²', m2 = rtl ? 'م²' : 'm²';
+const capital = (s: string) => s.charAt(0).toLocaleUpperCase(lang) + s.slice(1);
+const periods = [t.land.period0, t.land.period1, capital(t.land.period2)].map((name, i) => ({
+  name, text: [t.land.text0, t.land.text1, t.land.text2][i], ...land[i],
+}));
+const current = 2;
+// Each cell: column, row, then whether it is lost in each of the three periods.
+const cells = mapCells.map(([x, y, ...lost]) => ({
+  hole: hole(x * 10, y * 10, 10), stitch: cross(x * 10, y * 10, 10, 2.3),
+  lost: lost.map((v, i) => (v ? `lost${i}` : '')).join(' ').trim(), delay: Math.round((x * 5 + y * 7) % 340),
+}));
+const places: [number, number, string, string][] = [
+  [70, 110, 'end', t.places.sea], [262, 236, 'start', t.places.israel], [22, 392, 'end', t.places.egypt],
+  [190, 62, 'end', t.places.gazaCity], [86, 204, 'end', t.places.deirAlBalah], [30, 258, 'end', t.places.khanYounis], [-8, 314, 'end', t.places.rafah],
+];
+---
+<section id="map" class="band">
+  <div class="wrap stack" style="--gap: 55px" data-map data-period={current}>
+    <div class="golden end"><h2 class="h2">{t.land.title}</h2><p class="measure">{t.land.text}</p></div>
+    <div class="golden middle">
+      <div class="stack" style="--gap: 34px">
+        <div class="tabs" role="group" aria-label={t.nav.map}>
+          {periods.map((p, i) => <button type="button" data-set={i} aria-pressed={i === current ? 'true' : 'false'}>{p.name}</button>)}
+          <div class="cover" aria-hidden="true">{periods.map((p) => <span>{p.name}</span>)}</div>
+        </div>
+        <div aria-live="polite">
+          {periods.map((p, i) => (
+            <div class="period" data-show={i} hidden={i !== current}>
+              <p class="giant">{number(p.area, lang)}<span> {km}</span></p>
+              <p class="explain">{p.text}</p>
+              <div class="person">
+                <svg width="144" height="144" viewBox="0 0 144 144" aria-hidden="true"><rect x="1" y="1" width="142" height="142" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="2 6"></rect><rect y={144 - 144 * p.side} width={144 * p.side} height={144 * p.side} fill="#007A3D"></rect></svg>
+                <p><b class="display">{number(p.perPerson, lang)} {m2}</b><br />{t.land.perPerson}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+      <svg class="gaza" viewBox="-64 -6 424 422" role="img" aria-label={`${t.nav.map}: ${periods[current].text}`} fill="none" stroke-linecap="round">
+        <path d={cells.map((c) => c.hole).join('')} stroke="#8A8A86" stroke-width="1.6"></path>
+        <g stroke="#007A3D" stroke-width="3.1">{cells.map((c) => <path class:list={['cell', c.lost]} d={c.stitch} style={`transition-delay:${c.delay}ms`}></path>)}</g>
+        <g class="places">{places.map(([x, y, anchor, name], i) => <text x={x} y={y} text-anchor={anchor} fill={i < 3 ? '#5C5C58' : '#111'}>{name}</text>)}</g>
+      </svg>
+    </div>
+    <div><p class="note">{t.land.note}</p><Sources list={sectionSources('land', lang)} label={t.history.source} /></div>
+  </div>
+</section>
+<script>
+  import { startMap } from '../scripts/map';
+  startMap(document.querySelector<HTMLElement>('[data-map]')!);
+</script>
+
+<style>
+  .middle { align-items: center; }
+  .tabs { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tabs button, .tabs span { min-height: 55px; padding: 0 10px; font: 600 16px/1.2 var(--body); display: flex; align-items: center; justify-content: center; text-align: center; }
+  .tabs button { border: 0; background: transparent; cursor: pointer; box-shadow: inset 0 0 0 1px var(--hole); }
+  .cover { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--ink); color: #fff; pointer-events: none; transition: clip-path 260ms var(--ease-out); }
+  [data-period='0'] .cover { clip-path: inset(0 66.667% 0 0); }
+  [data-period='1'] .cover { clip-path: inset(0 33.333% 0 33.333%); }
+  [data-period='2'] .cover { clip-path: inset(0 0 0 66.667%); }
+  [dir='rtl'] [data-period='0'] .cover { clip-path: inset(0 0 0 66.667%); }
+  [dir='rtl'] [data-period='2'] .cover { clip-path: inset(0 66.667% 0 0); }
+  .giant { color: var(--green); white-space: nowrap; }
+  .giant span { font-size: 0.236em; letter-spacing: 0; }
+  .explain { margin-top: 13px; font-weight: 600; font-size: 21px; line-height: 1.382; max-width: 34ch; }
+  .person { margin-top: 34px; display: flex; align-items: flex-end; gap: 21px; }
+  .person svg { flex: none; }
+  .person p { max-width: 24ch; }
+  .person b { font-weight: 900; font-size: 34px; line-height: 1.1; }
+  .gaza { width: 100%; max-height: 780px; direction: ltr; }
+  .cell { transition: opacity 260ms ease; }
+  [data-period='0'] .lost0, [data-period='1'] .lost1, [data-period='2'] .lost2 { opacity: 0; }
+  .places { font: 600 11px var(--body); }
+</style>
