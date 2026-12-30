@@ -1,0 +1,10 @@
+---
+/** The mark: one cross-stitch. `gap` is the colour behind it, which separates the two threads. */
+interface Props { size?: number; color?: string; gap?: string }
+const { size = 34, color = 'var(--red)', gap = 'var(--linen)' } = Astro.props;
+---
+<svg width={size} height={size} viewBox="0 0 34 34" fill="none" aria-hidden="true" style="flex: none">
+  <path d="M7 27 27 7" stroke={color} stroke-width="10" stroke-linecap="round"></path>
+  <path d="m7 7 20 20" stroke={gap} stroke-width="14"></path>
+  <path d="m7 7 20 20" stroke={color} stroke-width="10" stroke-linecap="round"></path>
+</svg>

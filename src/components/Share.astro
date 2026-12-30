@@ -1,0 +1,48 @@
+---
+import { texts } from '../lib/data';
+import type { Lang } from '../lib/i18n';
+import { absolute, homePath, path } from '../lib/paths';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang);
+const url = absolute(homePath(lang)), text = t.share.messageTotal;
+// {text} and {url} are filled here, and again in the browser when a name has been searched.
+const networks = [
+  ['X', 'https://x.com/intent/post?text={text}&url={url}'], ['WhatsApp', 'https://wa.me/?text={text}%20{url}'],
+  ['Facebook', 'https://www.facebook.com/sharer/sharer.php?u={url}'], ['Telegram', 'https://t.me/share/url?url={url}&text={text}'],
+  ['LinkedIn', 'https://www.linkedin.com/sharing/share-offsite/?url={url}'], ['Bluesky', 'https://bsky.app/intent/compose?text={text}%20{url}'],
+];
+const link = (template: string) => template.replace('{text}', encodeURIComponent(text)).replace('{url}', encodeURIComponent(url));
+const cards = [t.card.stitches, t.ceasefire.title, t.card.landLeft, t.cloth.infantsTitle];
+---
+<section id="share" class="band green">
+  <div class="wrap stack" style="--gap: 89px" data-share data-url={url} data-text={text} data-name-text={t.share.messageName} data-copied={t.share.copied} data-failed={t.search.copyFailed}>
+    <div class="golden end">
+      <div class="stack left"><h2 class="h1">{t.share.title}</h2><p class="narrow">{t.share.text}</p><button type="button" class="button white" data-copy>{t.share.copy}</button></div>
+      <ul>{networks.map(([name, template]) => <li><a href={link(template)} data-template={template} target="_blank" rel="noopener">{name}<svg width="21" height="21" viewBox="0 0 21 21" aria-hidden="true"><path d="M5 16L16 5M7 5h9v9" fill="none" stroke="currentColor" stroke-width="2.4"></path></svg></a></li>)}</ul>
+    </div>
+    <div class="cards">
+      {cards.map((alt, i) => (
+        <a href={path(`share/${lang}/${i + 1}.png`)} download={`${t.site.name} ${i + 1}.png`} aria-label={`${t.share.download}: ${alt}`}>
+          <img src={path(`share/${lang}/${i + 1}.png`)} alt={alt} width="1080" height="1350" loading="lazy" decoding="async" />
+          <span>{t.share.download}</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+<script>
+  import { startShare } from '../scripts/share';
+  startShare(document.querySelector<HTMLElement>('[data-share]')!);
+</script>
+<style>
+  .left { --gap: 34px; align-items: flex-start; }
+  ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); column-gap: 34px; }
+  li a { display: flex; align-items: center; justify-content: space-between; min-height: 64px; font-weight: 700; font-size: 19px; text-decoration: none; border-top: 2px solid #fff; transition: padding 220ms var(--ease-out); }
+  li svg { transition: transform 220ms var(--ease-out); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 21px; }
+  .cards a { text-decoration: none; font-weight: 700; }
+  .cards img { width: 100%; height: auto; background: #00602f; }
+  .cards span { display: flex; align-items: center; min-height: 44px; }
+  @media (hover: hover) and (pointer: fine) { li a:hover { padding-inline-start: 13px; } li a:hover svg { transform: translate(4px, -4px); } .cards a:hover span { text-decoration: underline; text-underline-offset: 4px; } }
+</style>

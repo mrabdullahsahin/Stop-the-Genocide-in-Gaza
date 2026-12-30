@@ -1,0 +1,19 @@
+---
+/**
+ * The root address: English for search engines and link previews. Visitors are sent on to
+ * the language they chose before, or the first language of their browser that the site has.
+ */
+import Home from '../components/Home.astro';
+import { langs } from '../lib/i18n';
+import { path } from '../lib/paths';
+---
+<Home lang="en">
+  <script slot="head" is:inline define:vars={{ langs, base: path() }}>
+    (() => {
+      let saved = null;
+      try { saved = localStorage.getItem('language'); } catch {}
+      const wanted = [saved, ...(navigator.languages || [navigator.language])].map((l) => String(l).slice(0, 2).toLowerCase().replace('in', 'id'));
+      location.replace(base + (wanted.find((l) => langs.includes(l)) || 'en') + '/' + location.hash);
+    })();
+  </script>
+</Home>

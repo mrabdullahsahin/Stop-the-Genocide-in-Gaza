@@ -1,0 +1,29 @@
+name: Correct a figure, an event or a source
+description: Something on the site is wrong, out of date or has a broken source.
+title: 'data: '
+labels: [data]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: The section or event, or a link to the page.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What does the site say, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to the original document or report. We cannot change a figure without one.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        Is it about a person on the list of names? Please do not post ID numbers, dates of birth or contact details here. This page is public.

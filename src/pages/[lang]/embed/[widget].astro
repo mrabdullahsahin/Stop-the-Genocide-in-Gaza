@@ -1,0 +1,119 @@
+---
+/** Small pages that other sites show in an iframe. */
+import Base from '../../../layouts/Base.astro';
+import Stitch from '../../../components/Stitch.astro';
+import { mapCells, n, stats, texts } from '../../../lib/data';
+import { widgets, type Widget } from '../../../lib/embeds';
+import { date } from '../../../lib/format';
+import { dir, langs, type Lang } from '../../../lib/i18n';
+import { absolute, homePath, path } from '../../../lib/paths';
+import { cross, hole } from '../../../lib/stitch';
+
+export const getStaticPaths = () => langs.flatMap((lang) => widgets.map((widget) => ({ params: { lang, widget } })));
+const { lang, widget } = Astro.params as { lang: Lang; widget: Widget };
+const t = texts(lang);
+const home = absolute(homePath(lang));
+const rtl = dir(lang) === 'rtl';
+const nameConfig = { url: path('data/daily-names.json'), today: t.widget.today, another: t.widget.another, aged: t.cloth.aged, infant: t.cloth.infant, rtl };
+const held = mapCells.filter((c) => !c[4]);
+---
+<Base lang={lang} title={t.embed.callToAction}>
+  {widget === 'cloth' && (
+    <div class="cloth">
+      <div class="side">
+        <p class="brand"><Stitch size={26} /><span>{t.site.name}</span></p>
+        <div><p class="number">{n('total', lang)}</p><p class="people">{t.widget.people}</p><p class="small">{t.widget.ministry}{rtl ? '،' : ','} {date(stats.totals.date, lang)}</p></div>
+        <a class="find" href={home} target="_blank" rel="noopener">{t.widget.find}</a>
+      </div>
+      <img src={path('cloth.png')} alt={t.cloth.alt} width="2160" height="2136" />
+    </div>
+  )}
+  {widget === 'banner' && (
+    <div class="banner">
+      <div><p>{t.widget.banner}<span> {t.widget.bannerExtra}</span></p><a href={home} target="_blank" rel="noopener">{t.widget.witness}</a></div>
+      <svg width="100%" height="11" aria-hidden="true"><defs><pattern id="stitches" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M3 8L8 3M3 3L8 8" stroke="#CE1126" stroke-width="2.8" stroke-linecap="round"></path></pattern></defs><rect width="100%" height="11" fill="url(#stitches)"></rect></svg>
+    </div>
+  )}
+  {widget === 'name' && (
+    <div class="name" data-daily={JSON.stringify(nameConfig)}>
+      <p class="top"><b data-title>{t.widget.today}</b><Stitch color="#fff" gap="var(--red)" /></p>
+      <div aria-live="polite">
+        <p class="first" data-first></p><p class="second" data-second></p><p data-age></p>
+      </div>
+      <p class="bottom"><a href={home} target="_blank" rel="noopener">{t.widget.oneOf}</a><button type="button" data-next>{t.widget.next}</button></p>
+    </div>
+  )}
+  {widget === 'map' && (
+    <div class="map">
+      <svg viewBox="0 0 330 412" role="img" aria-label={`${n('areaNow', lang)} / 365 km²`} fill="none" stroke-linecap="round">
+        <path d={mapCells.filter((c) => c[4]).map(([x, y]) => hole(x * 10, y * 10, 10)).join('')} stroke="#8A8A86" stroke-width="1.6"></path>
+        <path class="unpicked" d={mapCells.filter((c) => c[4]).map(([x, y]) => cross(x * 10, y * 10, 10, 2.3)).join('')} stroke="#007A3D" stroke-width="3.1"></path>
+        <path d={held.map(([x, y]) => cross(x * 10, y * 10, 10, 2.3)).join('')} stroke="#007A3D" stroke-width="3.1"></path>
+      </svg>
+      <div><p class="area">{n('areaNow', lang)}<span> {rtl ? 'كم²' : 'km²'}</span></p><p class="people">{t.widget.land}</p></div>
+      <p class="bottom"><a class="brand" href={home} target="_blank" rel="noopener"><Stitch size={26} gap="#fff" /><span>{t.site.name}</span></a><span class="small">{t.widget.landSource}</span></p>
+    </div>
+  )}
+</Base>
+<script>
+  const root = document.querySelector<HTMLElement>('[data-daily]');
+  if (root) {
+    const c = JSON.parse(root.dataset.daily!);
+    const el = (name: string) => root.querySelector<HTMLElement>(`[data-${name}]`)!;
+    const names: [string, string, number][] = await fetch(c.url).then((r) => r.json());
+    let offset = 0;
+    const show = () => {
+      const [latin, arabic, age] = names[(Math.floor(Date.now() / 86_400_000) + offset) % names.length];
+      const lines: [HTMLElement, string, string, string][] = [[el(c.rtl ? 'second' : 'first'), latin, 'en', 'ltr'], [el(c.rtl ? 'first' : 'second'), arabic, 'ar', 'rtl']];
+      lines.forEach(([node, text, lang, dir]) => { node.textContent = text; node.lang = lang; node.dir = dir; });
+      el('title').textContent = offset ? c.another : c.today;
+      el('age').textContent = (age ? c.aged.replace('{age}', String(age)) : c.infant) + (c.rtl ? '' : '.');
+    };
+    el('next').addEventListener('click', () => { offset++; show(); });
+    show();
+  }
+</script>
+<style>
+  :global(html), :global(body) { height: 100%; background: transparent; overflow: hidden; }
+  .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; }
+  .brand span { font: 900 19px/1.2 var(--display); letter-spacing: -0.02em; white-space: nowrap; }
+  .people { margin-top: 8px; font-size: 16px; line-height: 1.4; }
+  .small { font-size: 13px; line-height: 1.4; }
+  a, button { min-height: 44px; }
+
+  .cloth { max-width: 610px; height: 377px; background: var(--linen); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.618fr); overflow: hidden; }
+  .side { padding: 26px 13px 26px 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+  [dir='rtl'] .side { padding: 26px 26px 26px 13px; }
+  .number { font: 900 49px/0.92 var(--display); letter-spacing: -0.04em; }
+  .side .small { margin-top: 5px; }
+  .find { display: flex; align-items: center; justify-content: center; background: var(--red); color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; text-align: center; line-height: 1.2; }
+  .cloth img { width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 50% 100%; }
+
+  .banner { height: 55px; display: flex; flex-direction: column; background: var(--ink); color: #fff; overflow: hidden; }
+  .banner div { flex: 1; min-height: 0; padding: 0 21px; display: flex; align-items: center; justify-content: center; gap: 21px; white-space: nowrap; font-weight: 600; }
+  .banner a { display: flex; align-items: center; font-weight: 700; text-underline-offset: 4px; }
+  .banner svg { flex: none; background: var(--linen); }
+
+  .name { max-width: 377px; height: 305px; padding: 26px; background: var(--red); color: #fff; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; line-height: 1.4; }
+  .top, .bottom { display: flex; align-items: center; justify-content: space-between; gap: 13px; }
+  .top b { font-weight: 700; font-size: 16px; }
+  .first { font: 900 30px/1.15 var(--display); letter-spacing: -0.02em; text-wrap: balance; }
+  .second { margin-block: 5px; font: 500 19px/1.5 var(--display); }
+  .name p[dir] { text-align: left; }
+  [dir='rtl'] .name p[dir] { text-align: right; }
+  .name .bottom a { display: flex; align-items: center; max-width: 172px; font-size: 14px; text-underline-offset: 3px; }
+  .name button { padding: 0 17px; border: 0; background: #fff; color: var(--ink); font: 700 15px/1 var(--body); cursor: pointer; white-space: nowrap; }
+
+  .map { max-width: 377px; height: 610px; padding: 26px; background: #fff; display: flex; flex-direction: column; justify-content: space-between; gap: 13px; overflow: hidden; }
+  .map svg[role] { width: 100%; height: 340px; }
+  .unpicked { opacity: 0; animation: unpick 1.6s ease backwards; }
+  @keyframes unpick { from, 60% { opacity: 1; } }
+  .area { font: 900 68px/0.95 var(--display); letter-spacing: -0.035em; color: var(--green); }
+  .area span { font-size: 24px; letter-spacing: 0; }
+
+  @media (max-width: 759px) { .banner span { display: none; } .banner div { font-size: 14px; } }
+  @media (max-width: 479px) {
+    .cloth { grid-template-columns: minmax(0, 1fr); grid-template-rows: 110px minmax(0, 1fr); }
+    .cloth .side, [dir='rtl'] .cloth .side { order: 2; padding: 13px 21px 21px; }
+  }
+</style>

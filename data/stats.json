@@ -1,0 +1,67 @@
+{
+  "totals": {
+    "date": "2026-12-29",
+    "killed": 75002,
+    "injured": 176817,
+    "westBankKilled": 1134,
+    "westBankChildren": 240
+  },
+  "october7": {
+    "israeliSideKilled": 1221
+  },
+  "ceasefire": {
+    "date": "2026-12-28",
+    "killed": 1849,
+    "recoveredDate": "2026-12-22",
+    "recovered": 860,
+    "daysDate": "2026-10-07",
+    "daysCounted": 361,
+    "daysWithAttacks": 325
+  },
+  "names": {
+    "date": "2026-12-19",
+    "records": 74794,
+    "children": 22050,
+    "infants": 1128,
+    "bornBefore1948": 1113
+  },
+  "land": {
+    "date": "2026-10-12",
+    "heldAtCeasefirePercent": 53,
+    "heldNowPercent": 65,
+    "populationMillions": 2.1
+  },
+  "destruction": {
+    "date": "2026-10-07",
+    "hospitalsWorking": 6,
+    "schoolsUsable": 7,
+    "householdsWithWater": 9,
+    "peopleAtHome": 10,
+    "buildingsIntact": 18,
+    "waterLitres": 6,
+    "universitiesDestroyed": 63,
+    "healthFacilities": 666,
+    "healthFacilitiesOpen": 42,
+    "studentsWithoutSchool": 700000,
+    "lifeChangingInjuriesPercent": 24
+  },
+  "studies": {
+    "lancet": {
+      "until": "2024-06-30",
+      "ministry": 37877,
+      "estimate": 64260
+    },
+    "survey": {
+      "until": "2025-01-05",
+      "ministry": 49090,
+      "estimate": 75200,
+      "low": 63600,
+      "high": 86800
+    }
+  },
+  "wars": {
+    "2008": 1440,
+    "2012": 167,
+    "2014": 2251
+  }
+}

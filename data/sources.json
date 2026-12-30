@@ -1,0 +1,106 @@
+{
+  "ceasefire": [
+    {
+      "org": "AA",
+      "ref": "22.12.2026",
+      "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
+    },
+    {
+      "org": "Al Jazeera",
+      "ref": "07.10.2026",
+      "url": "https://www.aljazeera.com/news/2026/10/7/three-years-of-israels-genocide-in-gaza-in-numbers"
+    }
+  ],
+  "destruction": [
+    {
+      "org": "Al Jazeera, OCHA",
+      "ref": "07.10.2026",
+      "url": "https://www.aljazeera.com/news/2026/10/7/three-years-of-israels-genocide-in-gaza-in-numbers"
+    }
+  ],
+  "land": [
+    {
+      "org": "Next Century Foundation",
+      "ref": "15.12.2026",
+      "url": "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/"
+    }
+  ],
+  "undercount": [
+    {
+      "org": "The Lancet",
+      "ref": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39799952/"
+    },
+    {
+      "org": "LSHTM",
+      "ref": "2025",
+      "url": "https://www.lshtm.ac.uk/newsevents/news/2025/gaza-64000-deaths-due-violence-between-october-2023-and-june-2024-analysis"
+    },
+    {
+      "org": "The Lancet Global Health",
+      "ref": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41722607"
+    },
+    {
+      "org": "Al Jazeera",
+      "ref": "18.02.2026",
+      "url": "https://aljazeera.com/features/2026/2/18/gaza-death-toll-exceeds-75000-as-independent-data-verify-loss"
+    }
+  ],
+  "wars": [
+    {
+      "org": "OCHA",
+      "ref": "2014",
+      "url": "https://www.ochaopt.org/content/key-figures-2014-hostilities"
+    },
+    {
+      "org": "OCHA",
+      "ref": "2008–2023",
+      "url": "https://www.ochaopt.org/data/casualties"
+    }
+  ],
+  "now": [
+    {
+      "org": "Tech for Palestine",
+      "ref": "{totalsDate}",
+      "url": "https://data.techforpalestine.org/"
+    },
+    {
+      "org": "AA",
+      "ref": "22.12.2026",
+      "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
+    },
+    {
+      "org": "OCHA",
+      "url": "https://www.ochaopt.org/data/casualties"
+    }
+  ],
+  "coi": [
+    {
+      "org": "COI",
+      "ref": "16.09.2025",
+      "url": "https://www.ohchr.org/en/press-releases/2025/09/israel-has-committed-genocide-gaza-strip-un-commission-finds"
+    }
+  ],
+  "amnesty": [
+    {
+      "org": "Amnesty International",
+      "ref": "2025",
+      "url": "https://www.amnesty.org/en/latest/news/2025/09/israel-opt-un-report-concluding-israel-is-committing-genocide-in-gaza-must-spur-international-action/"
+    }
+  ],
+  "btselem": [
+    {
+      "org": "Amnesty International",
+      "ref": "2025",
+      "url": "https://www.amnesty.org/en/latest/news/2025/07/israel-opt-israeli-organizations-conclude-israel-committing-genocide-against-palestinians-in-gaza-in-another-milestone-for-accountability-efforts/"
+    }
+  ],
+  "icj": [
+    {
+      "org": "ICJ",
+      "ref": "26.01.2024",
+      "url": "https://www.un.org/unispal/document/icj-southafricavsisrael-provisional-measures-26jan2024"
+    }
+  ]
+}

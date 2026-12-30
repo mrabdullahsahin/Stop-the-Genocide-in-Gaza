@@ -1,0 +1,23 @@
+---
+import { yearStrip } from '../lib/data';
+import { cross, hole } from '../lib/stitch';
+interface Props { label: string }
+const decades = yearStrip();
+---
+<div class="strip" role="img" aria-label={Astro.props.label} dir="ltr" data-sew>
+  {decades.map((d) => (
+    <div>
+      <svg class="sew across" viewBox="0 0 100 10" aria-hidden="true" fill="none" stroke-linecap="round">
+        <path d={d.years.filter((y) => !y.sewn).map((y) => hole(y.x, 0, 10)).join('')} stroke="#8A8A86" stroke-width="2"></path>
+        <path d={d.years.filter((y) => y.sewn).map((y) => cross(y.x, 0, 10, 2.2)).join('')} stroke="#CE1126" stroke-width="2.7"></path>
+      </svg>
+      <span>{d.start}</span>
+    </div>
+  ))}
+</div>
+
+<style>
+  .strip { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 13px 8px; }
+  .strip > div { display: flex; flex-direction: column; gap: 5px; font-size: 14px; line-height: 1.3; font-weight: 600; }
+  @media (max-width: 860px) { .strip { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+</style>

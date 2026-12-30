@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+.DS_Store
+*.log
+__pycache__/
+.venv/
+
+# The full list from the ministry holds ID numbers and dates of birth. Never commit it.
+killed-in-gaza*.json
+killed-in-gaza*.csv

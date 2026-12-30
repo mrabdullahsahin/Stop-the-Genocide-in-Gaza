@@ -1,0 +1,62 @@
+---
+import '@fontsource-variable/kufam';
+import '@fontsource-variable/albert-sans';
+import '../styles/global.css';
+import { dir, langs, ogLocales, type Lang } from '../lib/i18n';
+import { absolute, path } from '../lib/paths';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description?: string;
+  /** Address of the page in each language, without the base path. Leave out for pages search engines should skip. */
+  alternates?: (lang: Lang) => string;
+  image?: string;
+  jsonLd?: object;
+}
+const { lang, title, description, alternates, image, jsonLd } = Astro.props;
+const canonical = alternates && absolute(alternates(lang));
+---
+<!doctype html>
+<html lang={lang} dir={dir(lang)}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <meta name="theme-color" content="#f4f4f1" />
+    <link rel="icon" href={path('favicon.ico')} sizes="32x32" />
+    <link rel="icon" href={path('icon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={path('apple-touch-icon.png')} />
+    <link rel="manifest" href={path('manifest.webmanifest')} />
+    {canonical ? (
+      <>
+        <link rel="canonical" href={canonical} />
+        {langs.map((l) => <link rel="alternate" hreflang={l} href={absolute(alternates!(l))} />)}
+        <link rel="alternate" hreflang="x-default" href={absolute(alternates!('en'))} />
+        <link rel="alternate" type="text/markdown" href={absolute('llms.txt')} title="llms.txt" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content={title.split(':')[0].trim()} />
+        <meta property="og:title" content={title} />
+        <meta property="og:description" content={description} />
+        <meta property="og:url" content={canonical} />
+        <meta property="og:locale" content={ogLocales[lang]} />
+        {langs.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={ogLocales[l]} />)}
+        {image && (
+          <>
+            <meta property="og:image" content={absolute(image)} />
+            <meta property="og:image:width" content="1200" />
+            <meta property="og:image:height" content="630" />
+            <meta property="og:image:alt" content={title} />
+            <meta name="twitter:card" content="summary_large_image" />
+          </>
+        )}
+      </>
+    ) : <meta name="robots" content="noindex" />}
+    {jsonLd && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
+    <slot name="head" />
+  </head>
+  <body id="top">
+    <slot />
+  </body>
+</html>

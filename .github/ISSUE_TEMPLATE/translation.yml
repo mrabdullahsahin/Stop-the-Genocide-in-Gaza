@@ -1,0 +1,28 @@
+name: Improve a translation
+description: A sentence reads badly or is wrong, or you want to add a language.
+title: 'i18n: '
+labels: [translation]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: The text now
+      description: Copy it from the site.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: Your version
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is better
