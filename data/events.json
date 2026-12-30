@@ -1,0 +1,2535 @@
+[
+  {
+    "id": "first-settlement",
+    "date": "0001-01-01",
+    "precision": "long-ago",
+    "era": 0,
+    "sources": [
+      {
+        "org": "IDA",
+        "ref": "Arife Gümüş",
+        "url": "https://islamdusunceatlasi.org/mekanlar/gazze/19"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The oldest known settlement",
+        "body": "The first known settlement in Gaza goes back about 5,000 years."
+      },
+      "tr": {
+        "title": "Bilinen en eski yerleşim",
+        "body": "Gazze’deki bilinen ilk yerleşim yaklaşık 5.000 yıl öncesine uzanıyor."
+      },
+      "ar": {
+        "title": "أقدم استيطان معروف",
+        "body": "يعود أول استيطان معروف في غزة إلى نحو 5,000 عام."
+      },
+      "de": {
+        "title": "Älteste bekannte Siedlung",
+        "body": "Die erste bekannte Siedlung in Gaza reicht etwa 5.000 Jahre zurück."
+      },
+      "fr": {
+        "title": "Le plus ancien peuplement connu",
+        "body": "Le premier peuplement connu de Gaza remonte à environ 5 000 ans."
+      },
+      "es": {
+        "title": "El asentamiento más antiguo conocido",
+        "body": "El primer asentamiento conocido de Gaza se remonta a unos 5.000 años."
+      },
+      "it": {
+        "title": "Il più antico insediamento noto",
+        "body": "Il primo insediamento conosciuto di Gaza risale a circa 5.000 anni fa."
+      },
+      "id": {
+        "title": "Permukiman tertua yang diketahui",
+        "body": "Permukiman pertama yang diketahui di Gaza berasal dari sekitar 5.000 tahun lalu."
+      }
+    }
+  },
+  {
+    "id": "islamic-era",
+    "date": "0634-01-01",
+    "precision": "year",
+    "era": 0,
+    "sources": [
+      {
+        "org": "TDV",
+        "ref": "Mustafa L. Bilge, 1996",
+        "url": "https://islamansiklopedisi.org.tr/gazze"
+      },
+      {
+        "org": "IDA",
+        "ref": "Arife Gümüş",
+        "url": "https://islamdusunceatlasi.org/mekanlar/gazze/19"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The Islamic era begins",
+        "body": "Gaza came under Muslim rule in the time of the caliph Abu Bakr. Hashim, great-grandfather of the Prophet Muhammad, had died in Gaza."
+      },
+      "tr": {
+        "title": "İslam dönemi başladı",
+        "body": "Gazze, Hz. Ebû Bekir döneminde İslam topraklarına katıldı. Hz. Peygamber’in büyük dedesi Hâşim de Gazze’de vefat etmişti."
+      },
+      "ar": {
+        "title": "بداية العهد الإسلامي",
+        "body": "دخلت غزة في حكم المسلمين في عهد أبي بكر الصديق. وكان هاشم، جدّ والد النبي محمد، قد توفي في غزة."
+      },
+      "de": {
+        "title": "Beginn der islamischen Zeit",
+        "body": "Unter dem Kalifen Abu Bakr kam Gaza unter muslimische Herrschaft. Haschim, der Urgroßvater des Propheten Mohammed, war in Gaza gestorben."
+      },
+      "fr": {
+        "title": "Début de l’ère islamique",
+        "body": "Gaza passa sous domination musulmane au temps du calife Abou Bakr. Hachim, arrière-grand-père du prophète Mahomet, était mort à Gaza."
+      },
+      "es": {
+        "title": "Empieza la época islámica",
+        "body": "Gaza pasó a manos musulmanas en tiempos del califa Abu Bakr. Háshim, bisabuelo del profeta Mahoma, había muerto en Gaza."
+      },
+      "it": {
+        "title": "Inizia l’epoca islamica",
+        "body": "Gaza passò sotto il governo musulmano al tempo del califfo Abu Bakr. Hashim, bisnonno del profeta Maometto, era morto a Gaza."
+      },
+      "id": {
+        "title": "Masa Islam dimulai",
+        "body": "Gaza masuk ke wilayah Islam pada masa Khalifah Abu Bakar. Hasyim, buyut Nabi Muhammad, wafat di Gaza."
+      }
+    }
+  },
+  {
+    "id": "al-shafii",
+    "date": "0767-01-01",
+    "precision": "year",
+    "era": 0,
+    "sources": [
+      {
+        "org": "TDV",
+        "ref": "Mustafa L. Bilge, 1996",
+        "url": "https://islamansiklopedisi.org.tr/gazze"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Imam al-Shafi‘i is born in Gaza",
+        "body": "The founder of one of the four great schools of Islamic law was born in this city."
+      },
+      "tr": {
+        "title": "İmam Şâfiî Gazze’de doğdu",
+        "body": "İslam hukukunun dört büyük mezhebinden birinin kurucusu bu şehirde dünyaya geldi."
+      },
+      "ar": {
+        "title": "ولادة الإمام الشافعي في غزة",
+        "body": "وُلد في هذه المدينة مؤسس أحد المذاهب الفقهية الأربعة الكبرى."
+      },
+      "de": {
+        "title": "Imam asch-Schafi‘i wird in Gaza geboren",
+        "body": "Der Gründer einer der vier großen islamischen Rechtsschulen kam in dieser Stadt zur Welt."
+      },
+      "fr": {
+        "title": "L’imam al-Chafii naît à Gaza",
+        "body": "Le fondateur d’une des quatre grandes écoles du droit musulman est né dans cette ville."
+      },
+      "es": {
+        "title": "El imán al-Shafi‘i nace en Gaza",
+        "body": "El fundador de una de las cuatro grandes escuelas del derecho islámico nació en esta ciudad."
+      },
+      "it": {
+        "title": "L’imam al-Shafi‘i nasce a Gaza",
+        "body": "Il fondatore di una delle quattro grandi scuole del diritto islamico nacque in questa città."
+      },
+      "id": {
+        "title": "Imam Syafi‘i lahir di Gaza",
+        "body": "Pendiri salah satu dari empat mazhab besar hukum Islam lahir di kota ini."
+      }
+    }
+  },
+  {
+    "id": "saladin",
+    "date": "1187-01-01",
+    "precision": "year",
+    "era": 0,
+    "sources": [
+      {
+        "org": "TDV",
+        "ref": "Mustafa L. Bilge, 1996",
+        "url": "https://islamansiklopedisi.org.tr/gazze"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Saladin retakes Gaza",
+        "body": "The Crusaders had seized the city in 1149. After the Battle of Hattin it passed to the Ayyubids."
+      },
+      "tr": {
+        "title": "Selahaddin Gazze’yi geri aldı",
+        "body": "Haçlılar şehri 1149’da ele geçirmişti. Hattin Savaşı’ndan sonra Eyyûbîlere geçti."
+      },
+      "ar": {
+        "title": "صلاح الدين يستعيد غزة",
+        "body": "كان الصليبيون قد استولوا على المدينة عام 1149. وانتقلت بعد معركة حطين إلى الأيوبيين."
+      },
+      "de": {
+        "title": "Saladin erobert Gaza zurück",
+        "body": "Die Kreuzfahrer hatten die Stadt 1149 eingenommen. Nach der Schlacht bei Hattin fiel sie an die Ayyubiden."
+      },
+      "fr": {
+        "title": "Saladin reprend Gaza",
+        "body": "Les croisés avaient pris la ville en 1149. Après la bataille de Hattin, elle passa aux Ayyoubides."
+      },
+      "es": {
+        "title": "Saladino recupera Gaza",
+        "body": "Los cruzados habían tomado la ciudad en 1149. Tras la batalla de Hattin pasó a los ayubíes."
+      },
+      "it": {
+        "title": "Saladino riprende Gaza",
+        "body": "I crociati avevano preso la città nel 1149. Dopo la battaglia di Hattin passò agli Ayyubidi."
+      },
+      "id": {
+        "title": "Salahuddin merebut kembali Gaza",
+        "body": "Tentara Salib menguasai kota ini pada 1149. Setelah Pertempuran Hittin, kota ini beralih ke Dinasti Ayyubiyah."
+      }
+    }
+  },
+  {
+    "id": "ayn-jalut",
+    "date": "1260-09-03",
+    "precision": "day",
+    "era": 0,
+    "sources": [
+      {
+        "org": "TDV",
+        "ref": "Mustafa L. Bilge, 1996",
+        "url": "https://islamansiklopedisi.org.tr/gazze"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The Mongols stop at Gaza",
+        "body": "Gaza was the furthest west the Mongols reached. The Mamluks defeated them at Ayn Jalut and took the city back."
+      },
+      "tr": {
+        "title": "Moğollar Gazze’de durdu",
+        "body": "Gazze, Moğolların batıda ulaştığı en uç noktaydı. Memlükler, Ayn Câlût’ta onları yenip şehri geri aldı."
+      },
+      "ar": {
+        "title": "توقّف المغول عند غزة",
+        "body": "كانت غزة أقصى نقطة بلغها المغول غربًا. هزمهم المماليك في عين جالوت واستعادوا المدينة."
+      },
+      "de": {
+        "title": "Die Mongolen kommen bis Gaza",
+        "body": "Weiter nach Westen gelangten die Mongolen nicht. Die Mamluken besiegten sie bei Ain Dschalut und nahmen die Stadt zurück."
+      },
+      "fr": {
+        "title": "Les Mongols s’arrêtent à Gaza",
+        "body": "Gaza fut le point le plus à l’ouest atteint par les Mongols. Les Mamelouks les vainquirent à Aïn Djalout et reprirent la ville."
+      },
+      "es": {
+        "title": "Los mongoles se detienen en Gaza",
+        "body": "Gaza fue el punto más occidental al que llegaron los mongoles. Los mamelucos los vencieron en Ain Yalut y recuperaron la ciudad."
+      },
+      "it": {
+        "title": "I mongoli si fermano a Gaza",
+        "body": "Gaza fu il punto più a ovest raggiunto dai mongoli. I mamelucchi li sconfissero ad Ain Jalut e ripresero la città."
+      },
+      "id": {
+        "title": "Bangsa Mongol berhenti di Gaza",
+        "body": "Gaza adalah titik paling barat yang dicapai bangsa Mongol. Mamluk mengalahkan mereka di Ain Jalut dan merebut kembali kota ini."
+      }
+    }
+  },
+  {
+    "id": "ottoman-rule",
+    "date": "1517-01-01",
+    "precision": "year",
+    "era": 0,
+    "sources": [
+      {
+        "org": "TDV",
+        "ref": "Mustafa L. Bilge, 1996",
+        "url": "https://islamansiklopedisi.org.tr/gazze"
+      },
+      {
+        "org": "IDA",
+        "ref": "Arife Gümüş",
+        "url": "https://islamdusunceatlasi.org/mekanlar/gazze/19"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Ottoman rule",
+        "body": "Gaza was part of the Ottoman Empire for 400 years. The census of 1548-1549 counted 13,964 people."
+      },
+      "tr": {
+        "title": "Osmanlı yönetimi",
+        "body": "Gazze 400 yıl Osmanlı’ya bağlı kaldı. 1548-1549 sayımında nüfusu 13.964 kişiydi."
+      },
+      "ar": {
+        "title": "الحكم العثماني",
+        "body": "بقيت غزة جزءًا من الدولة العثمانية 400 عام. وسجّل إحصاء 1548-1549 فيها 13,964 نسمة."
+      },
+      "de": {
+        "title": "Osmanische Herrschaft",
+        "body": "400 Jahre lang gehörte Gaza zum Osmanischen Reich. Die Zählung von 1548-1549 ergab 13.964 Einwohner."
+      },
+      "fr": {
+        "title": "La période ottomane",
+        "body": "Gaza fit partie de l’Empire ottoman pendant 400 ans. Le recensement de 1548-1549 y compta 13 964 habitants."
+      },
+      "es": {
+        "title": "El dominio otomano",
+        "body": "Gaza perteneció al Imperio otomano durante 400 años. El censo de 1548-1549 contó 13.964 habitantes."
+      },
+      "it": {
+        "title": "Il dominio ottomano",
+        "body": "Gaza fece parte dell’Impero ottomano per 400 anni. Il censimento del 1548-1549 contò 13.964 abitanti."
+      },
+      "id": {
+        "title": "Pemerintahan Utsmaniyah",
+        "body": "Gaza menjadi bagian Kesultanan Utsmaniyah selama 400 tahun. Sensus 1548-1549 mencatat 13.964 penduduk."
+      }
+    }
+  },
+  {
+    "id": "evliya-celebi",
+    "date": "1649-01-01",
+    "precision": "year",
+    "era": 0,
+    "sources": [
+      {
+        "org": "TDV",
+        "ref": "Mustafa L. Bilge, 1996",
+        "url": "https://islamansiklopedisi.org.tr/gazze"
+      },
+      {
+        "org": "IDA",
+        "ref": "Arife Gümüş",
+        "url": "https://islamdusunceatlasi.org/mekanlar/gazze/19"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Evliya Çelebi visits Gaza",
+        "body": "The traveller wrote that the city had eleven mosques and two bathhouses."
+      },
+      "tr": {
+        "title": "Evliya Çelebi Gazze’de",
+        "body": "Seyyah, şehirde on bir cami ve iki hamam bulunduğunu yazdı."
+      },
+      "ar": {
+        "title": "أوليا جلبي في غزة",
+        "body": "كتب الرحّالة أن في المدينة أحد عشر مسجدًا وحمّامين."
+      },
+      "de": {
+        "title": "Evliya Çelebi in Gaza",
+        "body": "Der Reisende schrieb, die Stadt habe elf Moscheen und zwei Badehäuser."
+      },
+      "fr": {
+        "title": "Evliya Çelebi à Gaza",
+        "body": "Le voyageur écrivit que la ville avait onze mosquées et deux bains."
+      },
+      "es": {
+        "title": "Evliya Çelebi en Gaza",
+        "body": "El viajero escribió que la ciudad tenía once mezquitas y dos baños."
+      },
+      "it": {
+        "title": "Evliya Çelebi a Gaza",
+        "body": "Il viaggiatore scrisse che la città aveva undici moschee e due bagni pubblici."
+      },
+      "id": {
+        "title": "Evliya Çelebi di Gaza",
+        "body": "Pengelana ini menulis bahwa kota itu memiliki sebelas masjid dan dua pemandian."
+      }
+    }
+  },
+  {
+    "id": "balfour",
+    "date": "1917-11-02",
+    "precision": "day",
+    "era": 1,
+    "sources": [
+      {
+        "org": "UN",
+        "ref": "1917–1947",
+        "url": "https://www.un.org/unispal/history2/origins-and-evolution-of-the-palestine-problem/part-i-1917-1947/"
+      },
+      {
+        "org": "UN",
+        "ref": "1947–1977",
+        "url": "https://www.un.org/unispal/history2/origins-and-evolution-of-the-palestine-problem/part-ii-1947-1977/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The Balfour Declaration",
+        "body": "Britain announced its support for a national home for the Jewish people in Palestine. Jews made up less than 10 percent of the population that year."
+      },
+      "tr": {
+        "title": "Balfour Deklarasyonu",
+        "body": "İngiltere, Filistin’de Yahudi halkı için bir ulusal yurt kurulmasını destekleyeceğini açıkladı. O yıl Yahudilerin nüfustaki payı yüzde 10’un altındaydı."
+      },
+      "ar": {
+        "title": "وعد بلفور",
+        "body": "أعلنت بريطانيا دعمها إقامة وطن قومي للشعب اليهودي في فلسطين. كانت نسبة اليهود من السكان آنذاك أقل من 10 بالمئة."
+      },
+      "de": {
+        "title": "Die Balfour-Erklärung",
+        "body": "Großbritannien sagte seine Unterstützung für eine nationale Heimstätte des jüdischen Volkes in Palästina zu. Der jüdische Anteil an der Bevölkerung lag damals unter 10 Prozent."
+      },
+      "fr": {
+        "title": "La déclaration Balfour",
+        "body": "La Grande-Bretagne a annoncé son soutien à un foyer national pour le peuple juif en Palestine. Les Juifs formaient alors moins de 10 % de la population."
+      },
+      "es": {
+        "title": "La Declaración Balfour",
+        "body": "Gran Bretaña anunció su apoyo a un hogar nacional para el pueblo judío en Palestina. Los judíos eran entonces menos del 10 % de la población."
+      },
+      "it": {
+        "title": "La Dichiarazione Balfour",
+        "body": "La Gran Bretagna annunciò il suo sostegno a un focolare nazionale per il popolo ebraico in Palestina. Gli ebrei erano allora meno del 10% della popolazione."
+      },
+      "id": {
+        "title": "Deklarasi Balfour",
+        "body": "Inggris menyatakan dukungan bagi tanah air nasional untuk orang Yahudi di Palestina. Saat itu orang Yahudi kurang dari 10 persen penduduk."
+      }
+    }
+  },
+  {
+    "id": "allenby",
+    "date": "1917-01-01",
+    "precision": "year",
+    "era": 1,
+    "sources": [
+      {
+        "org": "TDV",
+        "ref": "Mustafa L. Bilge, 1996",
+        "url": "https://islamansiklopedisi.org.tr/gazze"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The Ottoman era ends",
+        "body": "The British army under General Allenby took Gaza after three major battles."
+      },
+      "tr": {
+        "title": "Osmanlı dönemi kapandı",
+        "body": "General Allenby komutasındaki İngiliz ordusu, üç büyük çarpışmanın ardından Gazze’yi aldı."
+      },
+      "ar": {
+        "title": "نهاية العهد العثماني",
+        "body": "استولى الجيش البريطاني بقيادة الجنرال اللنبي على غزة بعد ثلاث معارك كبرى."
+      },
+      "de": {
+        "title": "Ende der osmanischen Zeit",
+        "body": "Die britische Armee unter General Allenby nahm Gaza nach drei großen Schlachten ein."
+      },
+      "fr": {
+        "title": "Fin de la période ottomane",
+        "body": "L’armée britannique du général Allenby prit Gaza après trois grandes batailles."
+      },
+      "es": {
+        "title": "Fin de la época otomana",
+        "body": "El ejército británico del general Allenby tomó Gaza tras tres grandes batallas."
+      },
+      "it": {
+        "title": "Finisce l’epoca ottomana",
+        "body": "L’esercito britannico del generale Allenby prese Gaza dopo tre grandi battaglie."
+      },
+      "id": {
+        "title": "Masa Utsmaniyah berakhir",
+        "body": "Tentara Inggris di bawah Jenderal Allenby merebut Gaza setelah tiga pertempuran besar."
+      }
+    }
+  },
+  {
+    "id": "mandate",
+    "date": "1922-01-01",
+    "precision": "year",
+    "era": 1,
+    "sources": [
+      {
+        "org": "UN",
+        "url": "https://www.un.org/unispal/history"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The British Mandate",
+        "body": "The League of Nations handed the administration of Palestine to Britain. The Balfour promise was written into the mandate."
+      },
+      "tr": {
+        "title": "İngiliz Mandası",
+        "body": "Milletler Cemiyeti Filistin’in yönetimini İngiltere’ye verdi. Balfour sözü manda metnine girdi."
+      },
+      "ar": {
+        "title": "الانتداب البريطاني",
+        "body": "سلّمت عصبة الأمم إدارة فلسطين إلى بريطانيا، وأُدرج وعد بلفور في نص الانتداب."
+      },
+      "de": {
+        "title": "Das britische Mandat",
+        "body": "Der Völkerbund übertrug Großbritannien die Verwaltung Palästinas. Das Versprechen Balfours wurde Teil des Mandatstextes."
+      },
+      "fr": {
+        "title": "Le mandat britannique",
+        "body": "La Société des Nations a confié l’administration de la Palestine à la Grande-Bretagne. La promesse de Balfour a été inscrite dans le mandat."
+      },
+      "es": {
+        "title": "El Mandato británico",
+        "body": "La Sociedad de Naciones entregó la administración de Palestina a Gran Bretaña. La promesa de Balfour quedó escrita en el mandato."
+      },
+      "it": {
+        "title": "Il Mandato britannico",
+        "body": "La Società delle Nazioni affidò l’amministrazione della Palestina alla Gran Bretagna. La promessa di Balfour entrò nel testo del mandato."
+      },
+      "id": {
+        "title": "Mandat Britania",
+        "body": "Liga Bangsa-Bangsa menyerahkan pemerintahan Palestina kepada Inggris. Janji Balfour masuk ke dalam naskah mandat."
+      }
+    }
+  },
+  {
+    "id": "peel",
+    "date": "1937-01-01",
+    "precision": "year",
+    "era": 1,
+    "sources": [
+      {
+        "org": "UN",
+        "url": "https://www.un.org/unispal/historical-timeline/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Partition first proposed",
+        "body": "Britain’s Peel Commission recommended dividing Palestine."
+      },
+      "tr": {
+        "title": "Bölme fikri ilk kez masada",
+        "body": "İngiltere’nin Peel Komisyonu Filistin’in bölünmesini önerdi."
+      },
+      "ar": {
+        "title": "أول اقتراح للتقسيم",
+        "body": "أوصت لجنة بيل البريطانية بتقسيم فلسطين."
+      },
+      "de": {
+        "title": "Erster Teilungsvorschlag",
+        "body": "Die britische Peel-Kommission empfahl, Palästina zu teilen."
+      },
+      "fr": {
+        "title": "Première idée de partage",
+        "body": "La commission britannique Peel a recommandé de diviser la Palestine."
+      },
+      "es": {
+        "title": "Primera propuesta de partición",
+        "body": "La Comisión Peel británica recomendó dividir Palestina."
+      },
+      "it": {
+        "title": "La prima proposta di spartizione",
+        "body": "La Commissione Peel britannica raccomandò di dividere la Palestina."
+      },
+      "id": {
+        "title": "Usul pembagian pertama",
+        "body": "Komisi Peel dari Inggris menyarankan agar Palestina dibagi."
+      }
+    }
+  },
+  {
+    "id": "partition",
+    "date": "1947-11-29",
+    "precision": "day",
+    "era": 1,
+    "sources": [
+      {
+        "org": "UN",
+        "ref": "A/RES/181 (II)",
+        "url": "https://www.un.org/unispal/history"
+      },
+      {
+        "org": "UN",
+        "ref": "1947–1977",
+        "url": "https://www.un.org/unispal/history2/origins-and-evolution-of-the-palestine-problem/part-ii-1947-1977/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The UN partition plan",
+        "body": "General Assembly resolution 181 proposed two states, one Arab and one Jewish, with Jerusalem under international rule. Immigration had taken the Jewish share of the population past 30 percent."
+      },
+      "tr": {
+        "title": "BM’nin bölme planı",
+        "body": "Genel Kurul, 181 sayılı kararla biri Arap, biri Yahudi iki devlet ve uluslararası yönetimde bir Kudüs önerdi. Göçle birlikte Yahudi nüfusun payı yüzde 30’u aşmıştı."
+      },
+      "ar": {
+        "title": "خطة الأمم المتحدة للتقسيم",
+        "body": "اقترح قرار الجمعية العامة 181 دولتين، عربية ويهودية، ووضع القدس تحت نظام دولي. وكانت نسبة اليهود قد تجاوزت 30 بالمئة بفعل الهجرة."
+      },
+      "de": {
+        "title": "Der Teilungsplan der UN",
+        "body": "Resolution 181 der Generalversammlung schlug zwei Staaten vor, einen arabischen und einen jüdischen, mit Jerusalem unter internationaler Verwaltung. Durch Einwanderung war der jüdische Anteil auf über 30 Prozent gestiegen."
+      },
+      "fr": {
+        "title": "Le plan de partage de l’ONU",
+        "body": "La résolution 181 de l’Assemblée générale proposait deux États, l’un arabe et l’autre juif, et Jérusalem sous régime international. Avec l’immigration, la part juive de la population dépassait 30 %."
+      },
+      "es": {
+        "title": "El plan de partición de la ONU",
+        "body": "La resolución 181 de la Asamblea General propuso dos Estados, uno árabe y otro judío, con Jerusalén bajo régimen internacional. Con la inmigración, los judíos superaban ya el 30 % de la población."
+      },
+      "it": {
+        "title": "Il piano di spartizione dell’ONU",
+        "body": "La risoluzione 181 dell’Assemblea Generale propose due Stati, uno arabo e uno ebraico, con Gerusalemme sotto regime internazionale. Con l’immigrazione gli ebrei superavano ormai il 30% della popolazione."
+      },
+      "id": {
+        "title": "Rencana pembagian PBB",
+        "body": "Resolusi 181 Majelis Umum mengusulkan dua negara, satu Arab dan satu Yahudi, dengan Yerusalem di bawah pengaturan internasional. Karena imigrasi, porsi penduduk Yahudi sudah melewati 30 persen."
+      }
+    }
+  },
+  {
+    "id": "nakba",
+    "date": "1948-05-14",
+    "precision": "day",
+    "era": 2,
+    "figure": {
+      "value": 700000,
+      "atLeast": true,
+      "kind": "displaced"
+    },
+    "sources": [
+      {
+        "org": "UN",
+        "url": "https://www.un.org/unispal/about-the-nakba/"
+      },
+      {
+        "org": "UNNews",
+        "ref": "2023",
+        "url": "https://news.un.org/en/story/2023/05/1136662"
+      },
+      {
+        "org": "The Atlas of Palestine, Al Jazeera"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The Nakba",
+        "body": "Israel was founded and war with five Arab states began. More than half of the Palestinian Arab population fled or was expelled. UN sources put the number between 700,000 and 750,000. 530 villages were destroyed."
+      },
+      "tr": {
+        "title": "Nakba",
+        "body": "İsrail kuruldu, beş Arap ülkesiyle savaş başladı. Filistinli Arap nüfusun yarısından fazlası kaçtı ya da sürüldü. BM kaynakları 700.000 ile 750.000 arasında sayı veriyor. 530 köy yok edildi."
+      },
+      "ar": {
+        "title": "النكبة",
+        "body": "قامت إسرائيل وبدأت الحرب مع خمس دول عربية. فرّ أكثر من نصف السكان العرب الفلسطينيين أو طُردوا. تتحدث مصادر الأمم المتحدة عن 700,000 إلى 750,000 شخص. دُمّرت 530 قرية."
+      },
+      "de": {
+        "title": "Die Nakba",
+        "body": "Israel wurde gegründet, der Krieg mit fünf arabischen Staaten begann. Mehr als die Hälfte der palästinensisch-arabischen Bevölkerung floh oder wurde vertrieben. UN-Quellen nennen 700.000 bis 750.000 Menschen. 530 Dörfer wurden zerstört."
+      },
+      "fr": {
+        "title": "La Nakba",
+        "body": "Israël a été fondé et la guerre avec cinq pays arabes a commencé. Plus de la moitié de la population arabe palestinienne a fui ou a été expulsée. Les sources de l’ONU donnent entre 700 000 et 750 000 personnes. 530 villages ont été détruits."
+      },
+      "es": {
+        "title": "La Nakba",
+        "body": "Se fundó Israel y empezó la guerra con cinco países árabes. Más de la mitad de la población árabe palestina huyó o fue expulsada. Las fuentes de la ONU hablan de entre 700.000 y 750.000 personas. 530 aldeas fueron destruidas."
+      },
+      "it": {
+        "title": "La Nakba",
+        "body": "Nacque Israele e iniziò la guerra con cinque Paesi arabi. Oltre metà della popolazione araba palestinese fuggì o fu espulsa. Le fonti ONU indicano tra 700.000 e 750.000 persone. 530 villaggi furono distrutti."
+      },
+      "id": {
+        "title": "Nakba",
+        "body": "Israel berdiri dan perang dengan lima negara Arab dimulai. Lebih dari separuh penduduk Arab Palestina mengungsi atau diusir. Sumber PBB menyebut antara 700.000 dan 750.000 orang. 530 desa dihancurkan."
+      }
+    }
+  },
+  {
+    "id": "right-of-return",
+    "date": "1948-12-11",
+    "precision": "day",
+    "era": 2,
+    "sources": [
+      {
+        "org": "UNGA",
+        "ref": "A/RES/194 (III)",
+        "url": "https://www.un.org/unispal/about-the-nakba/"
+      },
+      {
+        "org": "Palquest",
+        "url": "https://www.palquest.org/en/overallchronology?nid=31109"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The right to return",
+        "body": "General Assembly resolution 194 said refugees who wish to go home should be allowed to, and that those who do not should be compensated."
+      },
+      "tr": {
+        "title": "Dönüş hakkı",
+        "body": "Genel Kurul’un 194 sayılı kararı, evine dönmek isteyen mültecilere izin verilmesini, dönmeyenlere tazminat ödenmesini istedi."
+      },
+      "ar": {
+        "title": "حق العودة",
+        "body": "دعا قرار الجمعية العامة 194 إلى السماح بعودة اللاجئين الراغبين في العودة إلى ديارهم وتعويض من لا يعودون."
+      },
+      "de": {
+        "title": "Das Recht auf Rückkehr",
+        "body": "Resolution 194 der Generalversammlung verlangt, Geflüchtete heimkehren zu lassen, die das wollen, und die anderen zu entschädigen."
+      },
+      "fr": {
+        "title": "Le droit au retour",
+        "body": "La résolution 194 de l’Assemblée générale demande de laisser rentrer les réfugiés qui le souhaitent et d’indemniser les autres."
+      },
+      "es": {
+        "title": "El derecho al retorno",
+        "body": "La resolución 194 de la Asamblea General pide que se deje volver a los refugiados que lo deseen y que se indemnice a los demás."
+      },
+      "it": {
+        "title": "Il diritto al ritorno",
+        "body": "La risoluzione 194 dell’Assemblea Generale chiede di lasciar tornare i rifugiati che lo desiderano e di risarcire gli altri."
+      },
+      "id": {
+        "title": "Hak untuk kembali",
+        "body": "Resolusi 194 Majelis Umum meminta pengungsi yang ingin pulang diizinkan pulang, dan yang tidak pulang diberi ganti rugi."
+      }
+    }
+  },
+  {
+    "id": "unrwa",
+    "date": "1949-12-08",
+    "precision": "day",
+    "era": 2,
+    "sources": [
+      {
+        "org": "Palquest",
+        "url": "https://www.palquest.org/en/overallchronology?nid=31109"
+      },
+      {
+        "org": "UNNews",
+        "ref": "2023",
+        "url": "https://news.un.org/en/story/2023/05/1136662"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "UNRWA is created",
+        "body": "The UN set up a separate relief agency for Palestinian refugees. In 2023 it had 5.9 million people registered."
+      },
+      "tr": {
+        "title": "UNRWA kuruldu",
+        "body": "BM, Filistinli mülteciler için ayrı bir yardım ajansı kurdu. 2023’te kayıtlı mülteci sayısı 5,9 milyondu."
+      },
+      "ar": {
+        "title": "تأسيس الأونروا",
+        "body": "أنشأت الأمم المتحدة وكالة إغاثة خاصة باللاجئين الفلسطينيين. بلغ عدد المسجّلين لديها 5.9 مليون في 2023."
+      },
+      "de": {
+        "title": "Gründung der UNRWA",
+        "body": "Die UN schufen ein eigenes Hilfswerk für palästinensische Geflüchtete. 2023 waren dort 5,9 Millionen Menschen registriert."
+      },
+      "fr": {
+        "title": "Création de l’UNRWA",
+        "body": "L’ONU a créé une agence d’aide propre aux réfugiés palestiniens. En 2023, elle comptait 5,9 millions de personnes enregistrées."
+      },
+      "es": {
+        "title": "Nace la UNRWA",
+        "body": "La ONU creó una agencia de ayuda propia para los refugiados palestinos. En 2023 tenía 5,9 millones de personas registradas."
+      },
+      "it": {
+        "title": "Nasce l’UNRWA",
+        "body": "L’ONU creò un’agenzia di aiuto apposita per i rifugiati palestinesi. Nel 2023 contava 5,9 milioni di persone registrate."
+      },
+      "id": {
+        "title": "UNRWA dibentuk",
+        "body": "PBB membentuk badan bantuan khusus bagi pengungsi Palestina. Pada 2023 tercatat 5,9 juta orang terdaftar."
+      }
+    }
+  },
+  {
+    "id": "suez",
+    "date": "1956-01-01",
+    "precision": "year",
+    "era": 2,
+    "sources": [
+      {
+        "org": "TDV",
+        "ref": "Mustafa L. Bilge, 1996",
+        "url": "https://islamansiklopedisi.org.tr/gazze"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Israel enters Gaza",
+        "body": "During the Suez crisis Israeli forces entered Gaza, which had been attached to Egypt since 1948."
+      },
+      "tr": {
+        "title": "İsrail Gazze’ye girdi",
+        "body": "1948’den beri Mısır’a bağlı olan Gazze’ye Süveyş krizi sırasında İsrail kuvvetleri girdi."
+      },
+      "ar": {
+        "title": "إسرائيل تدخل غزة",
+        "body": "خلال أزمة السويس دخلت القوات الإسرائيلية غزة التي كانت تابعة لمصر منذ 1948."
+      },
+      "de": {
+        "title": "Israel rückt in Gaza ein",
+        "body": "Während der Suezkrise rückten israelische Truppen in Gaza ein, das seit 1948 zu Ägypten gehörte."
+      },
+      "fr": {
+        "title": "Israël entre à Gaza",
+        "body": "Pendant la crise de Suez, les forces israéliennes entrèrent à Gaza, rattachée à l’Égypte depuis 1948."
+      },
+      "es": {
+        "title": "Israel entra en Gaza",
+        "body": "Durante la crisis de Suez las fuerzas israelíes entraron en Gaza, vinculada a Egipto desde 1948."
+      },
+      "it": {
+        "title": "Israele entra a Gaza",
+        "body": "Durante la crisi di Suez le forze israeliane entrarono a Gaza, legata all’Egitto dal 1948."
+      },
+      "id": {
+        "title": "Israel memasuki Gaza",
+        "body": "Saat krisis Suez, pasukan Israel memasuki Gaza yang sejak 1948 berada di bawah Mesir."
+      }
+    }
+  },
+  {
+    "id": "occupation",
+    "date": "1967-06-01",
+    "precision": "month",
+    "era": 3,
+    "figure": {
+      "value": 300000,
+      "atLeast": false,
+      "kind": "displaced"
+    },
+    "sources": [
+      {
+        "org": "Amnesty International",
+        "url": "https://nakba.amnesty.org/en/about/"
+      },
+      {
+        "org": "UN",
+        "url": "https://www.un.org/unispal/historical-timeline/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The occupation begins",
+        "body": "In the Six-Day War Israel captured Gaza, the West Bank and East Jerusalem. Some 300,000 Palestinians were displaced."
+      },
+      "tr": {
+        "title": "İşgal başladı",
+        "body": "İsrail, Altı Gün Savaşı’nda Gazze’yi, Batı Şeria’yı ve Doğu Kudüs’ü ele geçirdi. Yaklaşık 300.000 Filistinli yerinden oldu."
+      },
+      "ar": {
+        "title": "بداية الاحتلال",
+        "body": "في حرب الأيام الستة استولت إسرائيل على غزة والضفة الغربية والقدس الشرقية. نزح نحو 300,000 فلسطيني."
+      },
+      "de": {
+        "title": "Die Besatzung beginnt",
+        "body": "Im Sechstagekrieg eroberte Israel Gaza, das Westjordanland und Ostjerusalem. Rund 300.000 Palästinenser verloren ihr Zuhause."
+      },
+      "fr": {
+        "title": "L’occupation commence",
+        "body": "Pendant la guerre des Six Jours, Israël a pris Gaza, la Cisjordanie et Jérusalem-Est. Environ 300 000 Palestiniens ont été déplacés."
+      },
+      "es": {
+        "title": "Empieza la ocupación",
+        "body": "En la guerra de los Seis Días Israel tomó Gaza, Cisjordania y Jerusalén Este. Unos 300.000 palestinos fueron desplazados."
+      },
+      "it": {
+        "title": "Inizia l’occupazione",
+        "body": "Nella guerra dei Sei giorni Israele prese Gaza, la Cisgiordania e Gerusalemme Est. Circa 300.000 palestinesi furono sfollati."
+      },
+      "id": {
+        "title": "Pendudukan dimulai",
+        "body": "Dalam Perang Enam Hari Israel merebut Gaza, Tepi Barat dan Yerusalem Timur. Sekitar 300.000 warga Palestina terusir."
+      }
+    }
+  },
+  {
+    "id": "resolution-242",
+    "date": "1967-11-22",
+    "precision": "day",
+    "era": 3,
+    "sources": [
+      {
+        "org": "UNSC",
+        "ref": "S/RES/242",
+        "url": "https://www.un.org/unispal/document/auto-insert-184858"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Security Council: withdraw",
+        "body": "Resolution 242 called for Israel to withdraw from territories occupied in the war. It passed unanimously."
+      },
+      "tr": {
+        "title": "Güvenlik Konseyi: çekilin",
+        "body": "242 sayılı karar, İsrail’in savaşta işgal ettiği topraklardan çekilmesini istedi. Oy birliğiyle kabul edildi."
+      },
+      "ar": {
+        "title": "مجلس الأمن: الانسحاب",
+        "body": "دعا القرار 242 إلى انسحاب إسرائيل من أراضٍ احتلتها في الحرب. اعتُمد بالإجماع."
+      },
+      "de": {
+        "title": "Sicherheitsrat: Rückzug",
+        "body": "Resolution 242 verlangte den Rückzug Israels aus im Krieg besetzten Gebieten. Sie wurde einstimmig angenommen."
+      },
+      "fr": {
+        "title": "Conseil de sécurité : retrait",
+        "body": "La résolution 242 demandait le retrait d’Israël de territoires occupés pendant la guerre. Elle a été adoptée à l’unanimité."
+      },
+      "es": {
+        "title": "Consejo de Seguridad: retirada",
+        "body": "La resolución 242 pidió la retirada de Israel de territorios ocupados en la guerra. Se aprobó por unanimidad."
+      },
+      "it": {
+        "title": "Consiglio di Sicurezza: ritiro",
+        "body": "La risoluzione 242 chiese il ritiro di Israele da territori occupati nella guerra. Fu approvata all’unanimità."
+      },
+      "id": {
+        "title": "Dewan Keamanan: mundur",
+        "body": "Resolusi 242 meminta Israel mundur dari wilayah yang diduduki dalam perang. Resolusi disahkan dengan suara bulat."
+      }
+    }
+  },
+  {
+    "id": "plo-observer",
+    "date": "1974-11-22",
+    "precision": "day",
+    "era": 3,
+    "sources": [
+      {
+        "org": "UNGA",
+        "ref": "A/RES/67/19",
+        "url": "https://www.un.org/unispal/document/auto-insert-187149"
+      },
+      {
+        "org": "UN",
+        "ref": "2012",
+        "url": "https://www.un.org/unispal/?p=198779"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The PLO joins the UN as observer",
+        "body": "The General Assembly reaffirmed the Palestinian people’s right to self-determination and gave the Palestine Liberation Organization observer status."
+      },
+      "tr": {
+        "title": "FKÖ, BM’de gözlemci",
+        "body": "Genel Kurul, Filistin halkının kendi kaderini tayin hakkını yeniden teyit etti ve Filistin Kurtuluş Örgütü’ne gözlemci statüsü verdi."
+      },
+      "ar": {
+        "title": "منظمة التحرير مراقبًا في الأمم المتحدة",
+        "body": "أكّدت الجمعية العامة مجددًا حق الشعب الفلسطيني في تقرير المصير، ومنحت منظمة التحرير الفلسطينية صفة مراقب."
+      },
+      "de": {
+        "title": "Die PLO wird UN-Beobachterin",
+        "body": "Die Generalversammlung bekräftigte das Recht der Palästinenser auf Selbstbestimmung und gab der Palästinensischen Befreiungsorganisation Beobachterstatus."
+      },
+      "fr": {
+        "title": "L’OLP observatrice à l’ONU",
+        "body": "L’Assemblée générale a réaffirmé le droit des Palestiniens à l’autodétermination et donné le statut d’observateur à l’Organisation de libération de la Palestine."
+      },
+      "es": {
+        "title": "La OLP, observadora en la ONU",
+        "body": "La Asamblea General reafirmó el derecho del pueblo palestino a la autodeterminación y dio a la Organización para la Liberación de Palestina el estatus de observadora."
+      },
+      "it": {
+        "title": "L’OLP osservatore all’ONU",
+        "body": "L’Assemblea Generale riaffermò il diritto dei palestinesi all’autodeterminazione e diede all’Organizzazione per la Liberazione della Palestina lo status di osservatore."
+      },
+      "id": {
+        "title": "PLO menjadi pengamat di PBB",
+        "body": "Majelis Umum menegaskan kembali hak rakyat Palestina untuk menentukan nasib sendiri dan memberi Organisasi Pembebasan Palestina status pengamat."
+      }
+    }
+  },
+  {
+    "id": "sabra-shatila",
+    "date": "1982-09-16",
+    "precision": "day",
+    "era": 3,
+    "figure": {
+      "value": 2000,
+      "atLeast": true,
+      "kind": "killed"
+    },
+    "sources": [
+      {
+        "org": "Al Jazeera",
+        "ref": "2022",
+        "url": "https://www.aljazeera.com/news/2022/9/16/sabra-and-shatila-massacre-40-years-on-explainer"
+      },
+      {
+        "org": "UNGA",
+        "ref": "A/RES/37/123 D",
+        "url": "https://www.un.org/unispal/document/auto-insert-186308"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Sabra and Shatila",
+        "body": "Lebanese Phalangist militiamen massacred people in two refugee camps in West Beirut, which the Israeli army had surrounded. Al Jazeera reports 2,000 to 3,500 dead. The UN General Assembly called it an act of genocide."
+      },
+      "tr": {
+        "title": "Sabra ve Şatilla",
+        "body": "Lübnanlı Falanjist milisler, İsrail ordusunun kuşattığı Batı Beyrut’taki iki mülteci kampında katliam yaptı. Al Jazeera 2.000 ile 3.500 arasında ölü bildiriyor. BM Genel Kurulu olayı soykırım eylemi saydı."
+      },
+      "ar": {
+        "title": "صبرا وشاتيلا",
+        "body": "ارتكبت ميليشيا الكتائب اللبنانية مجزرة في مخيمين للاجئين في بيروت الغربية كان الجيش الإسرائيلي يطوّقهما. تذكر الجزيرة بين 2,000 و3,500 قتيل. وعدّتها الجمعية العامة للأمم المتحدة عملًا من أعمال الإبادة الجماعية."
+      },
+      "de": {
+        "title": "Sabra und Schatila",
+        "body": "Libanesische Falange-Milizen verübten in zwei Flüchtlingslagern in Westbeirut ein Massaker, während die israelische Armee das Gebiet umstellt hatte. Al Jazeera nennt 2.000 bis 3.500 Tote. Die UN-Generalversammlung nannte es einen Akt des Völkermords."
+      },
+      "fr": {
+        "title": "Sabra et Chatila",
+        "body": "Des miliciens phalangistes libanais ont commis un massacre dans deux camps de réfugiés de Beyrouth-Ouest, encerclés par l’armée israélienne. Al Jazeera donne de 2 000 à 3 500 morts. L’Assemblée générale de l’ONU y a vu un acte de génocide."
+      },
+      "es": {
+        "title": "Sabra y Chatila",
+        "body": "Milicianos falangistas libaneses cometieron una masacre en dos campos de refugiados de Beirut Oeste, rodeados por el ejército israelí. Al Jazeera habla de entre 2.000 y 3.500 muertos. La Asamblea General de la ONU lo calificó de acto de genocidio."
+      },
+      "it": {
+        "title": "Sabra e Shatila",
+        "body": "Miliziani falangisti libanesi compirono un massacro in due campi profughi di Beirut Ovest, circondati dall’esercito israeliano. Al Jazeera indica da 2.000 a 3.500 morti. L’Assemblea Generale dell’ONU lo definì un atto di genocidio."
+      },
+      "id": {
+        "title": "Sabra dan Shatila",
+        "body": "Milisi Falangis Lebanon melakukan pembantaian di dua kamp pengungsi di Beirut Barat yang dikepung tentara Israel. Al Jazeera menyebut 2.000 sampai 3.500 orang tewas. Majelis Umum PBB menyebutnya tindakan genosida."
+      }
+    }
+  },
+  {
+    "id": "first-intifada",
+    "date": "1987-12-09",
+    "precision": "day",
+    "era": 4,
+    "figure": {
+      "value": 1070,
+      "atLeast": false,
+      "kind": "killed"
+    },
+    "sources": [
+      {
+        "org": "B’Tselem",
+        "url": "https://www.btselem.org/node/206391"
+      },
+      {
+        "org": "Middle East Monitor",
+        "url": "https://www.middleeastmonitor.com/?p=268400"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The First Intifada",
+        "body": "The mass uprising against the occupation lasted almost six years. By September 1993 Israeli forces had killed 1,070 Palestinians, 237 of them children."
+      },
+      "tr": {
+        "title": "Birinci İntifada",
+        "body": "İşgale karşı kitlesel ayaklanma altı yıla yakın sürdü. Eylül 1993’e kadar İsrail güçleri 237’si çocuk 1.070 Filistinliyi öldürdü."
+      },
+      "ar": {
+        "title": "الانتفاضة الأولى",
+        "body": "استمرت الانتفاضة الشعبية ضد الاحتلال قرابة ست سنوات. حتى أيلول 1993 قتلت القوات الإسرائيلية 1,070 فلسطينيًا، بينهم 237 طفلًا."
+      },
+      "de": {
+        "title": "Die Erste Intifada",
+        "body": "Der Massenaufstand gegen die Besatzung dauerte fast sechs Jahre. Bis September 1993 töteten israelische Kräfte 1.070 Palästinenser, darunter 237 Kinder."
+      },
+      "fr": {
+        "title": "La première Intifada",
+        "body": "Le soulèvement de masse contre l’occupation a duré près de six ans. Jusqu’en septembre 1993, les forces israéliennes ont tué 1 070 Palestiniens, dont 237 enfants."
+      },
+      "es": {
+        "title": "La Primera Intifada",
+        "body": "El levantamiento masivo contra la ocupación duró casi seis años. Hasta septiembre de 1993 las fuerzas israelíes mataron a 1.070 palestinos, 237 de ellos niños."
+      },
+      "it": {
+        "title": "La prima Intifada",
+        "body": "La rivolta di massa contro l’occupazione durò quasi sei anni. Fino a settembre 1993 le forze israeliane uccisero 1.070 palestinesi, 237 dei quali bambini."
+      },
+      "id": {
+        "title": "Intifada Pertama",
+        "body": "Pemberontakan massal melawan pendudukan berlangsung hampir enam tahun. Sampai September 1993 pasukan Israel membunuh 1.070 warga Palestina, 237 di antaranya anak-anak."
+      }
+    }
+  },
+  {
+    "id": "state-proclaimed",
+    "date": "1988-11-15",
+    "precision": "day",
+    "era": 4,
+    "sources": [
+      {
+        "org": "UNGA",
+        "ref": "A/RES/43/177",
+        "url": "https://digitallibrary.un.org/record/53922"
+      },
+      {
+        "org": "UN",
+        "ref": "A/43/827",
+        "url": "https://unispal.un.org/pdfs/6EB54A389E2DA6C6852560DE0070E392.pdf"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The State of Palestine is proclaimed",
+        "body": "The Palestine National Council declared independence in Algiers. A month later the UN General Assembly acknowledged it by 104 votes to 2."
+      },
+      "tr": {
+        "title": "Filistin Devleti ilan edildi",
+        "body": "Filistin Ulusal Konseyi, Cezayir’de bağımsızlık ilan etti. Bir ay sonra BM Genel Kurulu 2’ye karşı 104 oyla bu ilanı resmen kayda geçirdi."
+      },
+      "ar": {
+        "title": "إعلان دولة فلسطين",
+        "body": "أعلن المجلس الوطني الفلسطيني الاستقلال في الجزائر. وبعد شهر أقرّت الجمعية العامة للأمم المتحدة بالإعلان بأغلبية 104 أصوات مقابل صوتين."
+      },
+      "de": {
+        "title": "Der Staat Palästina wird ausgerufen",
+        "body": "Der Palästinensische Nationalrat erklärte in Algier die Unabhängigkeit. Einen Monat später nahm die UN-Generalversammlung sie mit 104 zu 2 Stimmen zur Kenntnis."
+      },
+      "fr": {
+        "title": "L’État de Palestine est proclamé",
+        "body": "Le Conseil national palestinien a déclaré l’indépendance à Alger. Un mois plus tard, l’Assemblée générale de l’ONU en a pris acte par 104 voix contre 2."
+      },
+      "es": {
+        "title": "Se proclama el Estado de Palestina",
+        "body": "El Consejo Nacional Palestino declaró la independencia en Argel. Un mes después la Asamblea General de la ONU tomó nota oficial por 104 votos contra 2."
+      },
+      "it": {
+        "title": "Proclamato lo Stato di Palestina",
+        "body": "Il Consiglio Nazionale Palestinese dichiarò l’indipendenza ad Algeri. Un mese dopo l’Assemblea Generale dell’ONU ne prese atto con 104 voti contro 2."
+      },
+      "id": {
+        "title": "Negara Palestina diproklamasikan",
+        "body": "Dewan Nasional Palestina menyatakan kemerdekaan di Aljir. Sebulan kemudian Majelis Umum PBB mencatatnya secara resmi dengan 104 suara melawan 2."
+      }
+    }
+  },
+  {
+    "id": "oslo",
+    "date": "1993-09-13",
+    "precision": "day",
+    "era": 4,
+    "sources": [
+      {
+        "org": "UN",
+        "ref": "1993",
+        "url": "https://www.un.org/unispal/document/auto-insert-189406"
+      },
+      {
+        "org": "UN",
+        "url": "https://www.un.org/unispal/historical-timeline/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Oslo: the Declaration of Principles",
+        "body": "Israel and the PLO signed a first agreement on interim Palestinian self-government."
+      },
+      "tr": {
+        "title": "Oslo: İlkeler Bildirgesi",
+        "body": "İsrail ile FKÖ, geçici Filistin özyönetimi için ilk anlaşmayı imzaladı."
+      },
+      "ar": {
+        "title": "أوسلو: إعلان المبادئ",
+        "body": "وقّعت إسرائيل ومنظمة التحرير أول اتفاق على حكم ذاتي فلسطيني انتقالي."
+      },
+      "de": {
+        "title": "Oslo: die Prinzipienerklärung",
+        "body": "Israel und die PLO unterzeichneten ein erstes Abkommen über eine vorläufige palästinensische Selbstverwaltung."
+      },
+      "fr": {
+        "title": "Oslo : la Déclaration de principes",
+        "body": "Israël et l’OLP ont signé un premier accord sur une autonomie palestinienne provisoire."
+      },
+      "es": {
+        "title": "Oslo: la Declaración de Principios",
+        "body": "Israel y la OLP firmaron un primer acuerdo sobre un autogobierno palestino provisional."
+      },
+      "it": {
+        "title": "Oslo: la Dichiarazione di principi",
+        "body": "Israele e l’OLP firmarono un primo accordo su un autogoverno palestinese provvisorio."
+      },
+      "id": {
+        "title": "Oslo: Deklarasi Prinsip",
+        "body": "Israel dan PLO menandatangani perjanjian pertama tentang pemerintahan sendiri sementara bagi Palestina."
+      }
+    }
+  },
+  {
+    "id": "oslo-2",
+    "date": "1995-01-01",
+    "precision": "year",
+    "era": 4,
+    "sources": [
+      {
+        "org": "OCHA"
+      },
+      {
+        "org": "B’Tselem"
+      },
+      {
+        "org": "Al Jazeera, AJ Labs"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The West Bank is split in three",
+        "body": "The second Oslo accord divided the West Bank into Areas A, B and C. Area C, 60 percent of it, stayed under full Israeli control."
+      },
+      "tr": {
+        "title": "Batı Şeria üçe bölündü",
+        "body": "İkinci Oslo anlaşmasıyla Batı Şeria A, B ve C bölgelerine ayrıldı. Yüzde 60’ı, yani C Bölgesi, tam İsrail kontrolünde kaldı."
+      },
+      "ar": {
+        "title": "تقسيم الضفة الغربية إلى ثلاث مناطق",
+        "body": "أنشأ اتفاق أوسلو الثاني المناطق أ وب وج. بقيت المنطقة ج، وهي 60 بالمئة من الضفة، تحت السيطرة الإسرائيلية الكاملة."
+      },
+      "de": {
+        "title": "Das Westjordanland wird dreigeteilt",
+        "body": "Das zweite Oslo-Abkommen schuf die Zonen A, B und C. Zone C, 60 Prozent der Fläche, blieb unter voller israelischer Kontrolle."
+      },
+      "fr": {
+        "title": "La Cisjordanie coupée en trois",
+        "body": "Le second accord d’Oslo a créé les zones A, B et C. La zone C, 60 % du territoire, est restée sous contrôle israélien total."
+      },
+      "es": {
+        "title": "Cisjordania, partida en tres",
+        "body": "El segundo acuerdo de Oslo creó las áreas A, B y C. El Área C, el 60 % del territorio, quedó bajo control israelí total."
+      },
+      "it": {
+        "title": "La Cisgiordania divisa in tre",
+        "body": "Il secondo accordo di Oslo creò le aree A, B e C. L’Area C, il 60% del territorio, restò sotto pieno controllo israeliano."
+      },
+      "id": {
+        "title": "Tepi Barat dibagi tiga",
+        "body": "Perjanjian Oslo kedua membentuk Area A, B dan C. Area C, 60 persen wilayahnya, tetap di bawah kendali penuh Israel."
+      }
+    }
+  },
+  {
+    "id": "second-intifada",
+    "date": "2000-09-01",
+    "precision": "month",
+    "era": 4,
+    "figure": {
+      "value": 6371,
+      "atLeast": false,
+      "kind": "killed"
+    },
+    "sources": [
+      {
+        "org": "B’Tselem",
+        "ref": "2010",
+        "url": "https://www.btselem.org/press_releases/20100927"
+      },
+      {
+        "org": "Wikipedia",
+        "ref": "B’Tselem",
+        "url": "https://en.wikipedia.org/wiki/Civilian_casualties_in_the_Second_Intifada"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The Second Intifada",
+        "body": "In ten years Israeli forces killed 6,371 Palestinians, 1,317 of them minors. By the end of 2008, 731 Israeli civilians and 332 members of the security forces had also been killed."
+      },
+      "tr": {
+        "title": "İkinci İntifada",
+        "body": "İsrail güçleri on yılda 1.317’si çocuk 6.371 Filistinliyi öldürdü. 2008 sonuna kadar 731 İsrailli sivil ve 332 güvenlik görevlisi de öldürüldü."
+      },
+      "ar": {
+        "title": "الانتفاضة الثانية",
+        "body": "قتلت القوات الإسرائيلية خلال عشر سنوات 6,371 فلسطينيًا، بينهم 1,317 قاصرًا. وحتى نهاية 2008 قُتل أيضًا 731 مدنيًا إسرائيليًا و332 من أفراد قوات الأمن."
+      },
+      "de": {
+        "title": "Die Zweite Intifada",
+        "body": "In zehn Jahren töteten israelische Kräfte 6.371 Palästinenser, darunter 1.317 Minderjährige. Bis Ende 2008 wurden auch 731 israelische Zivilisten und 332 Sicherheitskräfte getötet."
+      },
+      "fr": {
+        "title": "La seconde Intifada",
+        "body": "En dix ans, les forces israéliennes ont tué 6 371 Palestiniens, dont 1 317 mineurs. Jusqu’à fin 2008, 731 civils et 332 membres des forces de sécurité israéliens ont aussi été tués."
+      },
+      "es": {
+        "title": "La Segunda Intifada",
+        "body": "En diez años las fuerzas israelíes mataron a 6.371 palestinos, 1.317 de ellos menores. Hasta finales de 2008 murieron también 731 civiles israelíes y 332 miembros de las fuerzas de seguridad."
+      },
+      "it": {
+        "title": "La seconda Intifada",
+        "body": "In dieci anni le forze israeliane hanno ucciso 6.371 palestinesi, 1.317 dei quali minorenni. Fino alla fine del 2008 sono stati uccisi anche 731 civili israeliani e 332 membri delle forze di sicurezza."
+      },
+      "id": {
+        "title": "Intifada Kedua",
+        "body": "Dalam sepuluh tahun pasukan Israel membunuh 6.371 warga Palestina, 1.317 di antaranya anak di bawah umur. Sampai akhir 2008, 731 warga sipil Israel dan 332 anggota pasukan keamanan juga terbunuh."
+      }
+    }
+  },
+  {
+    "id": "wall",
+    "date": "2002-01-01",
+    "precision": "year",
+    "era": 4,
+    "sources": [
+      {
+        "org": "OCHA"
+      },
+      {
+        "org": "B’Tselem"
+      },
+      {
+        "org": "Al Jazeera, AJ Labs"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The separation wall",
+        "body": "Construction began on a wall more than 700 kilometres long. 85 percent of it runs inside the West Bank and not along the 1967 line."
+      },
+      "tr": {
+        "title": "Ayrım duvarı",
+        "body": "700 kilometreyi aşan duvarın yapımı başladı. Yüzde 85’i 1967 sınırından değil, Batı Şeria’nın içinden geçiyor."
+      },
+      "ar": {
+        "title": "جدار الفصل",
+        "body": "بدأ بناء جدار يتجاوز طوله 700 كيلومتر. يمرّ 85 بالمئة منه داخل الضفة الغربية لا على خط 1967."
+      },
+      "de": {
+        "title": "Die Trennmauer",
+        "body": "Der Bau einer über 700 Kilometer langen Mauer begann. 85 Prozent verlaufen im Westjordanland und nicht auf der Linie von 1967."
+      },
+      "fr": {
+        "title": "Le mur de séparation",
+        "body": "La construction d’un mur de plus de 700 kilomètres a commencé. 85 % du tracé passe à l’intérieur de la Cisjordanie et non sur la ligne de 1967."
+      },
+      "es": {
+        "title": "El muro de separación",
+        "body": "Empezó la construcción de un muro de más de 700 kilómetros. El 85 % pasa por dentro de Cisjordania y no por la línea de 1967."
+      },
+      "it": {
+        "title": "Il muro di separazione",
+        "body": "Iniziò la costruzione di un muro lungo oltre 700 chilometri. L’85% passa dentro la Cisgiordania e non lungo la linea del 1967."
+      },
+      "id": {
+        "title": "Tembok pemisah",
+        "body": "Pembangunan tembok sepanjang lebih dari 700 kilometer dimulai. 85 persennya melintas di dalam Tepi Barat, bukan di garis 1967."
+      }
+    }
+  },
+  {
+    "id": "icj-wall",
+    "date": "2004-07-09",
+    "precision": "day",
+    "era": 4,
+    "sources": [
+      {
+        "org": "ICJ",
+        "ref": "2004, 2024",
+        "url": "https://www.un.org/unispal/document/icj-pressrelease-19jul24"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "World Court: the wall is unlawful",
+        "body": "The International Court of Justice gave its opinion that building the wall in occupied territory violates international law."
+      },
+      "tr": {
+        "title": "Adalet Divanı: duvar hukuka aykırı",
+        "body": "Uluslararası Adalet Divanı, işgal altındaki topraklarda duvar yapmanın uluslararası hukuka aykırı olduğuna dair görüş verdi."
+      },
+      "ar": {
+        "title": "محكمة العدل: الجدار غير قانوني",
+        "body": "رأت محكمة العدل الدولية أن بناء الجدار في الأرض المحتلة يخالف القانون الدولي."
+      },
+      "de": {
+        "title": "Weltgericht: Mauer rechtswidrig",
+        "body": "Der Internationale Gerichtshof befand in einem Gutachten, dass der Mauerbau in besetztem Gebiet gegen das Völkerrecht verstößt."
+      },
+      "fr": {
+        "title": "La Cour : le mur est illégal",
+        "body": "La Cour internationale de Justice a estimé dans un avis que construire le mur en territoire occupé viole le droit international."
+      },
+      "es": {
+        "title": "La Corte: el muro es ilegal",
+        "body": "La Corte Internacional de Justicia opinó que construir el muro en territorio ocupado viola el derecho internacional."
+      },
+      "it": {
+        "title": "La Corte: il muro è illegale",
+        "body": "La Corte internazionale di giustizia ha espresso il parere che costruire il muro in territorio occupato viola il diritto internazionale."
+      },
+      "id": {
+        "title": "Mahkamah: tembok melanggar hukum",
+        "body": "Mahkamah Internasional berpendapat bahwa membangun tembok di wilayah pendudukan melanggar hukum internasional."
+      }
+    }
+  },
+  {
+    "id": "disengagement",
+    "date": "2005-01-01",
+    "precision": "year",
+    "era": 4,
+    "sources": [
+      {
+        "org": "International Legal Materials, Cambridge",
+        "ref": "2025",
+        "url": "https://www.cambridge.org/core/product/CA95E86EF0579C55D63B50D3B13D7EA0/core-reader"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Israel leaves Gaza",
+        "body": "Soldiers and settlers left the Strip. New settlements continued to be authorised in the West Bank."
+      },
+      "tr": {
+        "title": "İsrail Gazze’den çekildi",
+        "body": "Asker ve yerleşimciler Gazze’den ayrıldı. Batı Şeria’da yeni yerleşimlere izin verilmeye devam edildi."
+      },
+      "ar": {
+        "title": "إسرائيل تغادر غزة",
+        "body": "خرج الجنود والمستوطنون من القطاع. واستمر الترخيص لمستوطنات جديدة في الضفة الغربية."
+      },
+      "de": {
+        "title": "Israel zieht aus Gaza ab",
+        "body": "Soldaten und Siedler verließen den Streifen. Im Westjordanland wurden weiter neue Siedlungen genehmigt."
+      },
+      "fr": {
+        "title": "Israël quitte Gaza",
+        "body": "Soldats et colons ont quitté la bande. De nouvelles colonies ont continué d’être autorisées en Cisjordanie."
+      },
+      "es": {
+        "title": "Israel sale de Gaza",
+        "body": "Soldados y colonos dejaron la Franja. En Cisjordania se siguieron autorizando nuevos asentamientos."
+      },
+      "it": {
+        "title": "Israele lascia Gaza",
+        "body": "Soldati e coloni lasciarono la Striscia. In Cisgiordania si continuarono ad autorizzare nuovi insediamenti."
+      },
+      "id": {
+        "title": "Israel meninggalkan Gaza",
+        "body": "Tentara dan pemukim keluar dari Jalur Gaza. Di Tepi Barat permukiman baru tetap diizinkan."
+      }
+    }
+  },
+  {
+    "id": "blockade",
+    "date": "2007-06-01",
+    "precision": "month",
+    "era": 5,
+    "sources": [
+      {
+        "org": "OCHA",
+        "url": "https://www.ochaopt.org/content/gaza-blockade"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The blockade of Gaza",
+        "body": "Hamas took over Gaza. Israel, citing security, imposed a land, sea and air blockade."
+      },
+      "tr": {
+        "title": "Gazze ablukası",
+        "body": "Hamas Gazze’nin yönetimini ele geçirdi. İsrail, güvenlik gerekçesiyle karadan, denizden ve havadan abluka uyguladı."
+      },
+      "ar": {
+        "title": "حصار غزة",
+        "body": "سيطرت حماس على غزة. وفرضت إسرائيل، متذرعةً بالأمن، حصارًا بريًا وبحريًا وجويًا."
+      },
+      "de": {
+        "title": "Die Blockade Gazas",
+        "body": "Die Hamas übernahm die Macht in Gaza. Israel verhängte mit Verweis auf die Sicherheit eine Blockade zu Land, zur See und in der Luft."
+      },
+      "fr": {
+        "title": "Le blocus de Gaza",
+        "body": "Le Hamas a pris le contrôle de Gaza. Israël, invoquant sa sécurité, a imposé un blocus terrestre, maritime et aérien."
+      },
+      "es": {
+        "title": "El bloqueo de Gaza",
+        "body": "Hamás tomó el control de Gaza. Israel, alegando seguridad, impuso un bloqueo por tierra, mar y aire."
+      },
+      "it": {
+        "title": "Il blocco di Gaza",
+        "body": "Hamas prese il controllo di Gaza. Israele, per ragioni di sicurezza dichiarate, impose un blocco per terra, mare e aria."
+      },
+      "id": {
+        "title": "Blokade Gaza",
+        "body": "Hamas mengambil alih Gaza. Israel, dengan alasan keamanan, memberlakukan blokade darat, laut dan udara."
+      }
+    }
+  },
+  {
+    "id": "cast-lead",
+    "date": "2008-12-27",
+    "precision": "day",
+    "era": 5,
+    "figure": {
+      "value": 1440,
+      "atLeast": true,
+      "kind": "killed"
+    },
+    "sources": [
+      {
+        "org": "Al Jazeera, AJ Labs"
+      },
+      {
+        "org": "UN",
+        "ref": "S/RES/1860",
+        "url": "https://www.un.org/unispal/history"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Operation Cast Lead",
+        "body": "Rocket fire and air strikes escalated and Israel launched a ground operation in Gaza. More than 1,440 Palestinians were killed in 23 days."
+      },
+      "tr": {
+        "title": "Dökme Kurşun",
+        "body": "Roket atışları ve hava saldırıları tırmandı, İsrail Gazze’ye kara harekâtı başlattı. 23 günde 1.440’tan fazla Filistinli öldürüldü."
+      },
+      "ar": {
+        "title": "عملية الرصاص المصبوب",
+        "body": "تصاعد إطلاق الصواريخ والغارات الجوية، ثم شنّت إسرائيل عملية برية في غزة. قُتل أكثر من 1,440 فلسطينيًا في 23 يومًا."
+      },
+      "de": {
+        "title": "Operation Gegossenes Blei",
+        "body": "Raketenbeschuss und Luftangriffe eskalierten, Israel begann eine Bodenoffensive in Gaza. In 23 Tagen wurden mehr als 1.440 Palästinenser getötet."
+      },
+      "fr": {
+        "title": "Opération Plomb durci",
+        "body": "Tirs de roquettes et frappes aériennes se sont intensifiés, puis Israël a lancé une offensive terrestre à Gaza. Plus de 1 440 Palestiniens ont été tués en 23 jours."
+      },
+      "es": {
+        "title": "Operación Plomo Fundido",
+        "body": "Aumentaron los cohetes y los bombardeos e Israel lanzó una ofensiva terrestre en Gaza. En 23 días murieron más de 1.440 palestinos."
+      },
+      "it": {
+        "title": "Operazione Piombo Fuso",
+        "body": "Razzi e raid aerei si intensificarono e Israele lanciò un’offensiva di terra a Gaza. In 23 giorni furono uccisi più di 1.440 palestinesi."
+      },
+      "id": {
+        "title": "Operasi Cast Lead",
+        "body": "Tembakan roket dan serangan udara meningkat, lalu Israel melancarkan operasi darat di Gaza. Lebih dari 1.440 warga Palestina dibunuh dalam 23 hari."
+      }
+    }
+  },
+  {
+    "id": "eight-day-war",
+    "date": "2012-11-14",
+    "precision": "day",
+    "era": 5,
+    "figure": {
+      "value": 167,
+      "atLeast": false,
+      "kind": "killed"
+    },
+    "sources": [
+      {
+        "org": "Al Jazeera, AJ Labs"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The eight-day war",
+        "body": "Israeli attacks on Gaza killed 167 Palestinians."
+      },
+      "tr": {
+        "title": "Sekiz günlük savaş",
+        "body": "İsrail’in Gazze saldırılarında 167 Filistinli öldürüldü."
+      },
+      "ar": {
+        "title": "حرب الأيام الثمانية",
+        "body": "قتلت الهجمات الإسرائيلية على غزة 167 فلسطينيًا."
+      },
+      "de": {
+        "title": "Der Acht-Tage-Krieg",
+        "body": "Israelische Angriffe auf Gaza töteten 167 Palästinenser."
+      },
+      "fr": {
+        "title": "La guerre de huit jours",
+        "body": "Les attaques israéliennes sur Gaza ont tué 167 Palestiniens."
+      },
+      "es": {
+        "title": "La guerra de ocho días",
+        "body": "Los ataques israelíes contra Gaza mataron a 167 palestinos."
+      },
+      "it": {
+        "title": "La guerra di otto giorni",
+        "body": "Gli attacchi israeliani su Gaza uccisero 167 palestinesi."
+      },
+      "id": {
+        "title": "Perang delapan hari",
+        "body": "Serangan Israel ke Gaza membunuh 167 warga Palestina."
+      }
+    }
+  },
+  {
+    "id": "observer-state",
+    "date": "2012-11-29",
+    "precision": "day",
+    "era": 5,
+    "sources": [
+      {
+        "org": "UNGA",
+        "ref": "A/RES/67/19",
+        "url": "https://press.un.org/en/2012/ga11317.doc.htm"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Observer state at the UN",
+        "body": "The General Assembly made Palestine a non-member observer state by 138 votes to 9. 41 countries abstained."
+      },
+      "tr": {
+        "title": "BM’de gözlemci devlet",
+        "body": "Genel Kurul, 9’a karşı 138 oyla Filistin’e üye olmayan gözlemci devlet statüsü verdi. 41 ülke çekimser kaldı."
+      },
+      "ar": {
+        "title": "دولة مراقبة في الأمم المتحدة",
+        "body": "منحت الجمعية العامة فلسطين صفة دولة مراقبة غير عضو بأغلبية 138 صوتًا مقابل 9. وامتنعت 41 دولة عن التصويت."
+      },
+      "de": {
+        "title": "Beobachterstaat bei den UN",
+        "body": "Die Generalversammlung machte Palästina mit 138 zu 9 Stimmen zum Beobachterstaat ohne Mitgliedschaft. 41 Länder enthielten sich."
+      },
+      "fr": {
+        "title": "État observateur à l’ONU",
+        "body": "Par 138 voix contre 9, l’Assemblée générale a fait de la Palestine un État observateur non membre. 41 pays se sont abstenus."
+      },
+      "es": {
+        "title": "Estado observador en la ONU",
+        "body": "La Asamblea General hizo de Palestina un Estado observador no miembro por 138 votos contra 9. 41 países se abstuvieron."
+      },
+      "it": {
+        "title": "Stato osservatore all’ONU",
+        "body": "Con 138 voti contro 9 l’Assemblea Generale rese la Palestina Stato osservatore non membro. 41 Paesi si astennero."
+      },
+      "id": {
+        "title": "Negara pengamat di PBB",
+        "body": "Majelis Umum menjadikan Palestina negara pengamat bukan anggota dengan 138 suara melawan 9. 41 negara abstain."
+      }
+    }
+  },
+  {
+    "id": "fifty-day-war",
+    "date": "2014-07-08",
+    "precision": "day",
+    "era": 5,
+    "figure": {
+      "value": 2251,
+      "atLeast": false,
+      "kind": "killed"
+    },
+    "sources": [
+      {
+        "org": "OCHA",
+        "url": "https://www.ochaopt.org/content/key-figures-2014-hostilities"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The 50-day war",
+        "body": "2,251 Palestinians were killed, 1,462 of them civilians. 551 of the dead were children."
+      },
+      "tr": {
+        "title": "50 günlük savaş",
+        "body": "1.462’si sivil 2.251 Filistinli öldürüldü. Ölenlerin 551’i çocuktu."
+      },
+      "ar": {
+        "title": "حرب الخمسين يومًا",
+        "body": "قُتل 2,251 فلسطينيًا، بينهم 1,462 مدنيًا. وكان 551 من القتلى أطفالًا."
+      },
+      "de": {
+        "title": "Der 50-Tage-Krieg",
+        "body": "2.251 Palästinenser wurden getötet, 1.462 davon Zivilisten. 551 der Toten waren Kinder."
+      },
+      "fr": {
+        "title": "La guerre de 50 jours",
+        "body": "2 251 Palestiniens ont été tués, dont 1 462 civils. 551 des morts étaient des enfants."
+      },
+      "es": {
+        "title": "La guerra de 50 días",
+        "body": "Murieron 2.251 palestinos, 1.462 de ellos civiles. 551 de los muertos eran niños."
+      },
+      "it": {
+        "title": "La guerra dei 50 giorni",
+        "body": "Furono uccisi 2.251 palestinesi, 1.462 dei quali civili. 551 dei morti erano bambini."
+      },
+      "id": {
+        "title": "Perang 50 hari",
+        "body": "2.251 warga Palestina dibunuh, 1.462 di antaranya warga sipil. 551 dari yang tewas adalah anak-anak."
+      }
+    }
+  },
+  {
+    "id": "march-of-return",
+    "date": "2018-03-30",
+    "precision": "day",
+    "era": 5,
+    "figure": {
+      "value": 189,
+      "atLeast": false,
+      "kind": "killed"
+    },
+    "sources": [
+      {
+        "org": "UN",
+        "ref": "2019",
+        "url": "https://www.un.org/unispal/document/un-independent-commission-of-inquiry-on-protests-in-gaza-presents-its-findings-press-release/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The Great March of Return",
+        "body": "189 Palestinians were killed by the end of the year at weekly protests along Gaza’s fence. A UN commission found that 183 were shot with live ammunition."
+      },
+      "tr": {
+        "title": "Büyük Dönüş Yürüyüşü",
+        "body": "Gazze sınırındaki haftalık gösterilerde yıl sonuna kadar 189 Filistinli öldürüldü. BM Komisyonu 183’ünün gerçek mermiyle vurulduğunu tespit etti."
+      },
+      "ar": {
+        "title": "مسيرة العودة الكبرى",
+        "body": "قُتل 189 فلسطينيًا حتى نهاية العام في الاحتجاجات الأسبوعية عند سياج غزة. وخلصت لجنة للأمم المتحدة إلى أن 183 منهم قُتلوا بالرصاص الحي."
+      },
+      "de": {
+        "title": "Der Große Marsch der Rückkehr",
+        "body": "Bei wöchentlichen Protesten am Zaun von Gaza wurden bis Jahresende 189 Palästinenser getötet. Eine UN-Kommission stellte fest, dass 183 mit scharfer Munition erschossen wurden."
+      },
+      "fr": {
+        "title": "La Grande Marche du retour",
+        "body": "189 Palestiniens ont été tués avant la fin de l’année lors des manifestations hebdomadaires à la clôture de Gaza. Une commission de l’ONU a établi que 183 avaient été abattus à balles réelles."
+      },
+      "es": {
+        "title": "La Gran Marcha del Retorno",
+        "body": "Hasta fin de año murieron 189 palestinos en las protestas semanales junto a la valla de Gaza. Una comisión de la ONU determinó que 183 fueron abatidos con munición real."
+      },
+      "it": {
+        "title": "La Grande Marcia del Ritorno",
+        "body": "Entro fine anno 189 palestinesi furono uccisi nelle proteste settimanali alla recinzione di Gaza. Una commissione ONU accertò che 183 erano stati colpiti con munizioni vere."
+      },
+      "id": {
+        "title": "Pawai Akbar Kepulangan",
+        "body": "Sampai akhir tahun 189 warga Palestina dibunuh dalam unjuk rasa mingguan di pagar Gaza. Komisi PBB menemukan 183 orang ditembak dengan peluru tajam."
+      }
+    }
+  },
+  {
+    "id": "fifteen-years-before",
+    "date": "2023-09-01",
+    "precision": "month",
+    "era": 5,
+    "figure": {
+      "value": 6407,
+      "atLeast": false,
+      "kind": "killed"
+    },
+    "sources": [
+      {
+        "org": "OCHA",
+        "ref": "2008–2023",
+        "url": "https://www.ochaopt.org/data/casualties"
+      },
+      {
+        "org": "The Wire",
+        "ref": "2023",
+        "url": "https://thewire.in/world/chart-6407-palestinians-and-308-israelis-killed-in-violence-in-last-15-years"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The 15 years before the war",
+        "body": "UN OCHA recorded 6,407 Palestinians and 308 Israelis killed in the context of the occupation and conflict from 2008 to September 2023."
+      },
+      "tr": {
+        "title": "Savaştan önceki 15 yıl",
+        "body": "BM OCHA, 2008’den Eylül 2023’e kadar işgal ve çatışma nedeniyle 6.407 Filistinlinin ve 308 İsraillinin öldürüldüğünü kaydetti."
+      },
+      "ar": {
+        "title": "الأعوام الخمسة عشر قبل الحرب",
+        "body": "سجّلت أوتشا مقتل 6,407 فلسطينيين و308 إسرائيليين في سياق الاحتلال والنزاع من 2008 حتى أيلول 2023."
+      },
+      "de": {
+        "title": "Die 15 Jahre vor dem Krieg",
+        "body": "UN OCHA verzeichnete von 2008 bis September 2023 im Zusammenhang mit Besatzung und Konflikt 6.407 getötete Palästinenser und 308 getötete Israelis."
+      },
+      "fr": {
+        "title": "Les 15 ans avant la guerre",
+        "body": "OCHA a recensé 6 407 Palestiniens et 308 Israéliens tués dans le cadre de l’occupation et du conflit de 2008 à septembre 2023."
+      },
+      "es": {
+        "title": "Los 15 años antes de la guerra",
+        "body": "OCHA registró 6.407 palestinos y 308 israelíes muertos en el contexto de la ocupación y el conflicto entre 2008 y septiembre de 2023."
+      },
+      "it": {
+        "title": "I 15 anni prima della guerra",
+        "body": "OCHA ha registrato 6.407 palestinesi e 308 israeliani uccisi nel contesto dell’occupazione e del conflitto dal 2008 a settembre 2023."
+      },
+      "id": {
+        "title": "15 tahun sebelum perang",
+        "body": "OCHA PBB mencatat 6.407 warga Palestina dan 308 warga Israel terbunuh terkait pendudukan dan konflik dari 2008 sampai September 2023."
+      }
+    }
+  },
+  {
+    "id": "october-2023",
+    "date": "2023-10-07",
+    "precision": "day",
+    "era": 6,
+    "figure": {
+      "value": "killed",
+      "atLeast": false,
+      "kind": "killed"
+    },
+    "sources": [
+      {
+        "org": "Tech for Palestine",
+        "ref": "{totalsDate}",
+        "url": "https://data.techforpalestine.org/"
+      },
+      {
+        "org": "AA",
+        "ref": "22.12.2026",
+        "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
+      },
+      {
+        "org": "Al Jazeera",
+        "ref": "07.10.2026",
+        "url": "https://www.aljazeera.com/news/2026/10/7/three-years-of-israels-genocide-in-gaza-in-numbers"
+      },
+      {
+        "org": "AFP",
+        "ref": "1.221"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "7 October and the war on Gaza",
+        "body": "The Hamas attack killed {israeliSideKilled} people on the Israeli side and about 240 were taken captive. Al Jazeera puts the number killed at 1,139. In the war Israel then launched, {total} people have been killed in Gaza and {injured} wounded."
+      },
+      "tr": {
+        "title": "7 Ekim ve Gazze savaşı",
+        "body": "Hamas’ın saldırısında İsrail tarafında {israeliSideKilled} kişi öldürüldü, yaklaşık 240 kişi rehin alındı. Al Jazeera ölü sayısını 1.139 olarak veriyor. İsrail’in ardından başlattığı savaşta Gazze’de {total} kişi öldürüldü, {injured} kişi yaralandı."
+      },
+      "ar": {
+        "title": "7 أكتوبر والحرب على غزة",
+        "body": "قتل هجوم حماس {israeliSideKilled} شخصًا في الجانب الإسرائيلي وأُسر نحو 240. وتذكر الجزيرة 1,139 قتيلًا. وفي الحرب التي شنّتها إسرائيل بعده بلغ عدد القتلى في غزة {total} وعدد الجرحى {injured}."
+      },
+      "de": {
+        "title": "7. Oktober und der Krieg in Gaza",
+        "body": "Beim Angriff der Hamas wurden auf israelischer Seite {israeliSideKilled} Menschen getötet und etwa 240 verschleppt. Al Jazeera nennt 1.139 Tote. Im Krieg, den Israel darauf begann, wurden in Gaza {total} Menschen getötet und {injured} verletzt."
+      },
+      "fr": {
+        "title": "Le 7 octobre et la guerre à Gaza",
+        "body": "L’attaque du Hamas a tué {israeliSideKilled} personnes du côté israélien et environ 240 ont été capturées. Al Jazeera donne 1 139 morts. Dans la guerre qu’Israël a ensuite lancée, {total} personnes ont été tuées à Gaza et {injured} blessées."
+      },
+      "es": {
+        "title": "El 7 de octubre y la guerra en Gaza",
+        "body": "El ataque de Hamás mató a {israeliSideKilled} personas en el lado israelí y unas 240 fueron capturadas. Al Jazeera habla de 1.139 muertos. En la guerra que Israel lanzó después han muerto {total} personas en Gaza y {injured} han resultado heridas."
+      },
+      "it": {
+        "title": "Il 7 ottobre e la guerra a Gaza",
+        "body": "L’attacco di Hamas ha ucciso {israeliSideKilled} persone dalla parte israeliana e circa 240 sono state catturate. Al Jazeera indica 1.139 morti. Nella guerra lanciata poi da Israele sono state uccise a Gaza {total} persone e ferite {injured}."
+      },
+      "id": {
+        "title": "7 Oktober dan perang di Gaza",
+        "body": "Serangan Hamas menewaskan {israeliSideKilled} orang di pihak Israel dan sekitar 240 orang ditawan. Al Jazeera menyebut 1.139 orang tewas. Dalam perang yang kemudian dilancarkan Israel, {total} orang dibunuh di Gaza dan {injured} terluka."
+      }
+    }
+  },
+  {
+    "id": "icj-measures",
+    "date": "2024-01-26",
+    "precision": "day",
+    "era": 6,
+    "sources": [
+      {
+        "org": "ICJ",
+        "ref": "26.01.2024",
+        "url": "https://www.un.org/unispal/document/icj-southafricavsisrael-provisional-measures-26jan2024"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "World Court orders measures",
+        "body": "In South Africa’s genocide case the Court ordered Israel to take binding steps to prevent genocidal acts. The case continues and the Court has not yet ruled on whether there is genocide."
+      },
+      "tr": {
+        "title": "Adalet Divanı’ndan tedbir kararı",
+        "body": "Güney Afrika’nın soykırım davasında Divan, İsrail’e soykırım eylemlerini önlemesi için bağlayıcı tedbirler bildirdi. Dava sürüyor, soykırım olup olmadığına henüz karar verilmedi."
+      },
+      "ar": {
+        "title": "محكمة العدل تأمر بتدابير",
+        "body": "في قضية الإبادة الجماعية التي رفعتها جنوب أفريقيا، ألزمت المحكمة إسرائيل بتدابير لمنع أعمال الإبادة الجماعية. القضية مستمرة ولم تحكم المحكمة بعد في وقوع إبادة."
+      },
+      "de": {
+        "title": "Weltgericht ordnet Maßnahmen an",
+        "body": "Im Völkermordverfahren Südafrikas verpflichtete das Gericht Israel bindend, Akte des Völkermords zu verhindern. Das Verfahren läuft, ob ein Völkermord vorliegt, ist noch nicht entschieden."
+      },
+      "fr": {
+        "title": "La Cour ordonne des mesures",
+        "body": "Dans l’affaire de génocide portée par l’Afrique du Sud, la Cour a imposé à Israël des mesures contraignantes pour prévenir des actes de génocide. La procédure continue et la Cour n’a pas encore dit s’il y a génocide."
+      },
+      "es": {
+        "title": "La Corte ordena medidas",
+        "body": "En el caso por genocidio de Sudáfrica, la Corte impuso a Israel medidas vinculantes para prevenir actos de genocidio. El caso sigue y la Corte aún no ha decidido si hay genocidio."
+      },
+      "it": {
+        "title": "La Corte ordina misure",
+        "body": "Nella causa per genocidio del Sudafrica la Corte ha imposto a Israele misure vincolanti per prevenire atti di genocidio. La causa continua e la Corte non ha ancora deciso se vi sia genocidio."
+      },
+      "id": {
+        "title": "Mahkamah memerintahkan tindakan",
+        "body": "Dalam perkara genosida yang diajukan Afrika Selatan, Mahkamah memerintahkan Israel mengambil langkah mengikat untuk mencegah tindakan genosida. Perkara berlanjut dan Mahkamah belum memutuskan apakah terjadi genosida."
+      }
+    }
+  },
+  {
+    "id": "icj-occupation",
+    "date": "2024-07-19",
+    "precision": "day",
+    "era": 6,
+    "sources": [
+      {
+        "org": "ICJ",
+        "ref": "19.07.2024",
+        "url": "https://www.un.org/unispal/document/icj-pressrelease-19jul24"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "World Court: the occupation is unlawful",
+        "body": "By 11 votes to 4 the Court gave its opinion that Israel’s presence in the occupied Palestinian territory is unlawful."
+      },
+      "tr": {
+        "title": "Adalet Divanı: işgal hukuka aykırı",
+        "body": "Divan, 4’e karşı 11 oyla İsrail’in işgal altındaki Filistin topraklarındaki varlığının hukuka aykırı olduğu görüşünü verdi."
+      },
+      "ar": {
+        "title": "محكمة العدل: الاحتلال غير قانوني",
+        "body": "بأغلبية 11 صوتًا مقابل 4 رأت المحكمة أن وجود إسرائيل في الأرض الفلسطينية المحتلة غير قانوني."
+      },
+      "de": {
+        "title": "Weltgericht: Besatzung rechtswidrig",
+        "body": "Mit 11 zu 4 Stimmen befand das Gericht in einem Gutachten, dass Israels Präsenz in den besetzten palästinensischen Gebieten rechtswidrig ist."
+      },
+      "fr": {
+        "title": "La Cour : l’occupation est illégale",
+        "body": "Par 11 voix contre 4, la Cour a estimé que la présence d’Israël dans le territoire palestinien occupé est illicite."
+      },
+      "es": {
+        "title": "La Corte: la ocupación es ilegal",
+        "body": "Por 11 votos contra 4 la Corte opinó que la presencia de Israel en el territorio palestino ocupado es ilícita."
+      },
+      "it": {
+        "title": "La Corte: l’occupazione è illegale",
+        "body": "Con 11 voti contro 4 la Corte ha espresso il parere che la presenza di Israele nel territorio palestinese occupato è illegale."
+      },
+      "id": {
+        "title": "Mahkamah: pendudukan melanggar hukum",
+        "body": "Dengan 11 suara melawan 4, Mahkamah berpendapat bahwa keberadaan Israel di wilayah Palestina yang diduduki melanggar hukum."
+      }
+    }
+  },
+  {
+    "id": "icc-warrants",
+    "date": "2024-11-21",
+    "precision": "day",
+    "era": 6,
+    "sources": [
+      {
+        "org": "ICC",
+        "ref": "21.11.2024",
+        "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Arrest warrant for Netanyahu",
+        "body": "The International Criminal Court issued warrants for Netanyahu and former defence minister Gallant over alleged war crimes and crimes against humanity."
+      },
+      "tr": {
+        "title": "Netanyahu için yakalama kararı",
+        "body": "Uluslararası Ceza Mahkemesi, Netanyahu ve eski savunma bakanı Gallant hakkında savaş suçu ve insanlığa karşı suç iddiasıyla yakalama kararı çıkardı."
+      },
+      "ar": {
+        "title": "مذكرة توقيف بحق نتنياهو",
+        "body": "أصدرت المحكمة الجنائية الدولية مذكرتي توقيف بحق نتنياهو ووزير الدفاع السابق غالانت بشبهة ارتكاب جرائم حرب وجرائم ضد الإنسانية."
+      },
+      "de": {
+        "title": "Haftbefehl gegen Netanjahu",
+        "body": "Der Internationale Strafgerichtshof erließ Haftbefehle gegen Netanjahu und Ex-Verteidigungsminister Gallant wegen mutmaßlicher Kriegsverbrechen und Verbrechen gegen die Menschlichkeit."
+      },
+      "fr": {
+        "title": "Mandat d’arrêt contre Netanyahou",
+        "body": "La Cour pénale internationale a émis des mandats contre Netanyahou et l’ancien ministre de la Défense Gallant pour crimes de guerre et crimes contre l’humanité présumés."
+      },
+      "es": {
+        "title": "Orden de arresto contra Netanyahu",
+        "body": "La Corte Penal Internacional emitió órdenes contra Netanyahu y el exministro de Defensa Gallant por presuntos crímenes de guerra y de lesa humanidad."
+      },
+      "it": {
+        "title": "Mandato d’arresto per Netanyahu",
+        "body": "La Corte penale internazionale ha emesso mandati per Netanyahu e l’ex ministro della Difesa Gallant per presunti crimini di guerra e contro l’umanità."
+      },
+      "id": {
+        "title": "Surat penangkapan untuk Netanyahu",
+        "body": "Mahkamah Pidana Internasional mengeluarkan surat penangkapan untuk Netanyahu dan mantan menteri pertahanan Gallant atas dugaan kejahatan perang dan kejahatan terhadap kemanusiaan."
+      }
+    }
+  },
+  {
+    "id": "truce-ends",
+    "date": "2025-03-18",
+    "precision": "day",
+    "era": 6,
+    "figure": {
+      "value": 400,
+      "atLeast": true,
+      "kind": "killed"
+    },
+    "sources": [
+      {
+        "org": "AP, PBS",
+        "ref": "18.03.2025",
+        "url": "https://www.pbs.org/newshour/world/israel-resumes-strikes-in-gaza-killing-more-than-400-palestinians-and-shattering-ceasefire-with-hamas"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The January truce ends",
+        "body": "A ceasefire that began on 19 January ended with Israeli strikes overnight. Health officials in Gaza said more than 400 people were killed."
+      },
+      "tr": {
+        "title": "Ocak ateşkesi bitti",
+        "body": "19 Ocak’ta başlayan ateşkes, İsrail’in gece saldırılarıyla sona erdi. Gazze’deki sağlık yetkililerine göre 400’den fazla kişi öldürüldü."
+      },
+      "ar": {
+        "title": "انتهاء هدنة كانون الثاني",
+        "body": "انتهت الهدنة التي بدأت في 19 كانون الثاني بغارات إسرائيلية ليلية. قالت السلطات الصحية في غزة إن أكثر من 400 شخص قُتلوا."
+      },
+      "de": {
+        "title": "Die Waffenruhe vom Januar endet",
+        "body": "Die am 19. Januar begonnene Waffenruhe endete mit nächtlichen israelischen Angriffen. Laut Gesundheitsbehörden in Gaza wurden mehr als 400 Menschen getötet."
+      },
+      "fr": {
+        "title": "Fin de la trêve de janvier",
+        "body": "La trêve commencée le 19 janvier s’est terminée par des frappes israéliennes nocturnes. Selon les autorités sanitaires de Gaza, plus de 400 personnes ont été tuées."
+      },
+      "es": {
+        "title": "Termina la tregua de enero",
+        "body": "La tregua iniciada el 19 de enero acabó con ataques israelíes nocturnos. Según las autoridades sanitarias de Gaza murieron más de 400 personas."
+      },
+      "it": {
+        "title": "Finisce la tregua di gennaio",
+        "body": "La tregua iniziata il 19 gennaio è finita con attacchi israeliani notturni. Secondo le autorità sanitarie di Gaza sono state uccise più di 400 persone."
+      },
+      "id": {
+        "title": "Gencatan senjata Januari berakhir",
+        "body": "Gencatan senjata yang dimulai 19 Januari berakhir dengan serangan malam Israel. Menurut otoritas kesehatan di Gaza, lebih dari 400 orang dibunuh."
+      }
+    }
+  },
+  {
+    "id": "famine",
+    "date": "2025-08-22",
+    "precision": "day",
+    "era": 6,
+    "sources": [
+      {
+        "org": "WHO",
+        "ref": "22.08.2025",
+        "url": "https://www.who.int/news/item/22-08-2025-famine-confirmed-for-first-time-in-gaza"
+      },
+      {
+        "org": "UN",
+        "ref": "22.08.2025",
+        "url": "https://www.un.org/unispal/document/ohchr-statement-22aug25"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Famine confirmed in Gaza",
+        "body": "The UN-backed IPC confirmed famine in the governorate that includes Gaza City. The UN human rights chief called it the direct result of actions by the Israeli government."
+      },
+      "tr": {
+        "title": "Gazze’de kıtlık doğrulandı",
+        "body": "BM destekli IPC, Gazze kentini kapsayan vilayette kıtlık yaşandığını doğruladı. BM İnsan Hakları Yüksek Komiseri bunun İsrail hükümetinin eylemlerinin doğrudan sonucu olduğunu söyledi."
+      },
+      "ar": {
+        "title": "تأكيد المجاعة في غزة",
+        "body": "أكّد التصنيف المرحلي المتكامل المدعوم من الأمم المتحدة وقوع مجاعة في محافظة غزة. وقال مفوض حقوق الإنسان في الأمم المتحدة إنها نتيجة مباشرة لأفعال الحكومة الإسرائيلية."
+      },
+      "de": {
+        "title": "Hungersnot in Gaza bestätigt",
+        "body": "Die von den UN getragene IPC bestätigte eine Hungersnot im Gouvernement um Gaza-Stadt. Der UN-Menschenrechtskommissar nannte sie die direkte Folge des Handelns der israelischen Regierung."
+      },
+      "fr": {
+        "title": "La famine confirmée à Gaza",
+        "body": "L’IPC, soutenu par l’ONU, a confirmé la famine dans le gouvernorat de la ville de Gaza. Le chef des droits de l’homme de l’ONU y a vu le résultat direct des actes du gouvernement israélien."
+      },
+      "es": {
+        "title": "Hambruna confirmada en Gaza",
+        "body": "La IPC, respaldada por la ONU, confirmó la hambruna en la gobernación de la ciudad de Gaza. El jefe de derechos humanos de la ONU dijo que era resultado directo de actos del Gobierno israelí."
+      },
+      "it": {
+        "title": "Confermata la carestia a Gaza",
+        "body": "L’IPC, sostenuto dall’ONU, ha confermato la carestia nel governatorato di Gaza City. Il capo dei diritti umani dell’ONU l’ha definita il risultato diretto di azioni del governo israeliano."
+      },
+      "id": {
+        "title": "Kelaparan di Gaza dipastikan",
+        "body": "IPC yang didukung PBB memastikan kelaparan di wilayah Kota Gaza. Kepala HAM PBB menyebutnya akibat langsung tindakan pemerintah Israel."
+      }
+    }
+  },
+  {
+    "id": "commission-genocide",
+    "date": "2025-09-16",
+    "precision": "day",
+    "era": 6,
+    "sources": [
+      {
+        "org": "COI",
+        "ref": "16.09.2025",
+        "url": "https://www.ohchr.org/en/press-releases/2025/09/israel-has-committed-genocide-gaza-strip-un-commission-finds"
+      },
+      {
+        "org": "TheJournal",
+        "url": "https://www.thejournal.ie/article.php?id=6818101"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "UN commission: genocide",
+        "body": "The UN Commission of Inquiry concluded that Israel has committed genocide in Gaza. Israel rejected the report."
+      },
+      "tr": {
+        "title": "BM Komisyonu: soykırım",
+        "body": "BM Soruşturma Komisyonu, İsrail’in Gazze’de soykırım işlediği sonucuna vardı. İsrail raporu reddetti."
+      },
+      "ar": {
+        "title": "لجنة الأمم المتحدة: إبادة جماعية",
+        "body": "خلصت لجنة التحقيق التابعة للأمم المتحدة إلى أن إسرائيل ارتكبت إبادة جماعية في غزة. ورفضت إسرائيل التقرير."
+      },
+      "de": {
+        "title": "UN-Kommission: Völkermord",
+        "body": "Die UN-Untersuchungskommission kam zu dem Schluss, dass Israel in Gaza Völkermord begangen hat. Israel wies den Bericht zurück."
+      },
+      "fr": {
+        "title": "Commission de l’ONU : génocide",
+        "body": "La Commission d’enquête de l’ONU a conclu qu’Israël a commis un génocide à Gaza. Israël a rejeté le rapport."
+      },
+      "es": {
+        "title": "Comisión de la ONU: genocidio",
+        "body": "La Comisión de Investigación de la ONU concluyó que Israel ha cometido genocidio en Gaza. Israel rechazó el informe."
+      },
+      "it": {
+        "title": "Commissione ONU: genocidio",
+        "body": "La Commissione d’inchiesta dell’ONU ha concluso che Israele ha commesso genocidio a Gaza. Israele ha respinto il rapporto."
+      },
+      "id": {
+        "title": "Komisi PBB: genosida",
+        "body": "Komisi Penyelidikan PBB menyimpulkan bahwa Israel melakukan genosida di Gaza. Israel menolak laporan itu."
+      }
+    }
+  },
+  {
+    "id": "recognition",
+    "date": "2025-09-21",
+    "precision": "day",
+    "era": 6,
+    "sources": [
+      {
+        "org": "AP",
+        "ref": "21.09.2025",
+        "url": "https://abc7.com/post/uk-australia-canada-recognize-palestinian-state-despite-opposition-us-israel/17861069/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Britain, Canada and Australia recognise Palestine",
+        "body": "The three countries recognised the State of Palestine on the same day. More than 150 countries now do."
+      },
+      "tr": {
+        "title": "İngiltere, Kanada ve Avustralya tanıdı",
+        "body": "Üç ülke aynı gün Filistin Devleti’ni tanıdı. Dünyada 150’den fazla ülke tanıyor."
+      },
+      "ar": {
+        "title": "بريطانيا وكندا وأستراليا تعترف بفلسطين",
+        "body": "اعترفت الدول الثلاث بدولة فلسطين في اليوم نفسه. وتعترف بها اليوم أكثر من 150 دولة."
+      },
+      "de": {
+        "title": "Großbritannien, Kanada und Australien erkennen an",
+        "body": "Die drei Länder erkannten den Staat Palästina am selben Tag an. Weltweit tun das mehr als 150 Staaten."
+      },
+      "fr": {
+        "title": "Royaume-Uni, Canada et Australie reconnaissent la Palestine",
+        "body": "Les trois pays ont reconnu l’État de Palestine le même jour. Plus de 150 pays le reconnaissent."
+      },
+      "es": {
+        "title": "Reino Unido, Canadá y Australia reconocen a Palestina",
+        "body": "Los tres países reconocieron el Estado de Palestina el mismo día. Más de 150 países lo reconocen."
+      },
+      "it": {
+        "title": "Regno Unito, Canada e Australia riconoscono la Palestina",
+        "body": "I tre Paesi hanno riconosciuto lo Stato di Palestina lo stesso giorno. Oggi lo riconoscono più di 150 Paesi."
+      },
+      "id": {
+        "title": "Inggris, Kanada dan Australia mengakui Palestina",
+        "body": "Ketiga negara mengakui Negara Palestina pada hari yang sama. Lebih dari 150 negara kini mengakuinya."
+      }
+    }
+  },
+  {
+    "id": "ceasefire",
+    "date": "2025-10-10",
+    "precision": "day",
+    "era": 6,
+    "figure": {
+      "value": "sinceCeasefire",
+      "atLeast": false,
+      "kind": "killed"
+    },
+    "sources": [
+      {
+        "org": "AA",
+        "ref": "22.12.2026",
+        "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
+      },
+      {
+        "org": "Gisha",
+        "ref": "23.12.2026",
+        "url": "https://gisha.org/en/gaza-now-facts-and-figures/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The ceasefire takes effect",
+        "body": "Israel pulled back to the Yellow Line and kept 53 percent of Gaza. {sinceCeasefire} people have been killed since that day."
+      },
+      "tr": {
+        "title": "Ateşkes yürürlüğe girdi",
+        "body": "İsrail Sarı Hat’a çekildi, Gazze’nin yüzde 53’ünü elinde tuttu. O günden beri {sinceCeasefire} kişi öldürüldü."
+      },
+      "ar": {
+        "title": "بدء وقف إطلاق النار",
+        "body": "انسحبت إسرائيل إلى الخط الأصفر واحتفظت بنسبة 53 بالمئة من غزة. ومنذ ذلك اليوم بلغ عدد القتلى {sinceCeasefire}."
+      },
+      "de": {
+        "title": "Die Waffenruhe tritt in Kraft",
+        "body": "Israel zog sich auf die Gelbe Linie zurück und behielt 53 Prozent von Gaza. Seit diesem Tag wurden {sinceCeasefire} Menschen getötet."
+      },
+      "fr": {
+        "title": "Le cessez-le-feu entre en vigueur",
+        "body": "Israël s’est replié sur la Ligne jaune et a gardé 53 % de Gaza. Depuis ce jour, {sinceCeasefire} personnes ont été tuées."
+      },
+      "es": {
+        "title": "Entra en vigor el alto el fuego",
+        "body": "Israel se replegó a la Línea Amarilla y conservó el 53 % de Gaza. Desde ese día han muerto {sinceCeasefire} personas."
+      },
+      "it": {
+        "title": "Il cessate il fuoco entra in vigore",
+        "body": "Israele si è ritirato sulla Linea gialla e ha tenuto il 53% di Gaza. Da quel giorno sono state uccise {sinceCeasefire} persone."
+      },
+      "id": {
+        "title": "Gencatan senjata berlaku",
+        "body": "Israel mundur ke Garis Kuning dan tetap menguasai 53 persen Gaza. Sejak hari itu {sinceCeasefire} orang dibunuh."
+      }
+    }
+  },
+  {
+    "id": "resolution-2803",
+    "date": "2025-11-17",
+    "precision": "day",
+    "era": 6,
+    "sources": [
+      {
+        "org": "UNSC",
+        "ref": "S/RES/2803",
+        "url": "https://www.un.org/unispal/document/security-council-meeting-coverage-17nov25/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Security Council backs the plan",
+        "body": "Resolution 2803 authorised a Board of Peace for Gaza and a temporary international force. 13 countries voted in favour, China and Russia abstained."
+      },
+      "tr": {
+        "title": "Güvenlik Konseyi planı onayladı",
+        "body": "2803 sayılı karar, Gazze için Barış Kurulu’nu ve geçici bir uluslararası gücü yetkilendirdi. 13 ülke kabul oyu verdi, Çin ve Rusya çekimser kaldı."
+      },
+      "ar": {
+        "title": "مجلس الأمن يؤيد الخطة",
+        "body": "أجاز القرار 2803 إنشاء مجلس السلام لغزة وقوة دولية مؤقتة. صوّتت 13 دولة لصالحه وامتنعت الصين وروسيا."
+      },
+      "de": {
+        "title": "Sicherheitsrat billigt den Plan",
+        "body": "Resolution 2803 ermächtigte einen Friedensrat für Gaza und eine vorläufige internationale Truppe. 13 Länder stimmten dafür, China und Russland enthielten sich."
+      },
+      "fr": {
+        "title": "Le Conseil de sécurité soutient le plan",
+        "body": "La résolution 2803 a autorisé un Conseil de paix pour Gaza et une force internationale temporaire. 13 pays ont voté pour, la Chine et la Russie se sont abstenues."
+      },
+      "es": {
+        "title": "El Consejo de Seguridad apoya el plan",
+        "body": "La resolución 2803 autorizó una Junta de Paz para Gaza y una fuerza internacional temporal. 13 países votaron a favor, China y Rusia se abstuvieron."
+      },
+      "it": {
+        "title": "Il Consiglio di Sicurezza approva il piano",
+        "body": "La risoluzione 2803 ha autorizzato un Consiglio di pace per Gaza e una forza internazionale temporanea. 13 Paesi hanno votato a favore, Cina e Russia si sono astenute."
+      },
+      "id": {
+        "title": "Dewan Keamanan mendukung rencana",
+        "body": "Resolusi 2803 memberi wewenang kepada Dewan Perdamaian untuk Gaza dan pasukan internasional sementara. 13 negara setuju, Tiongkok dan Rusia abstain."
+      }
+    }
+  },
+  {
+    "id": "phase-two",
+    "date": "2026-01-14",
+    "precision": "day",
+    "era": 6,
+    "sources": [
+      {
+        "org": "Gisha",
+        "ref": "23.12.2026",
+        "url": "https://gisha.org/en/gaza-now-facts-and-figures/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Phase two is announced",
+        "body": "The United States announced the move to the second phase of the ceasefire agreement."
+      },
+      "tr": {
+        "title": "İkinci aşama açıklandı",
+        "body": "ABD, ateşkes anlaşmasında ikinci aşamaya geçildiğini duyurdu."
+      },
+      "ar": {
+        "title": "إعلان المرحلة الثانية",
+        "body": "أعلنت الولايات المتحدة الانتقال إلى المرحلة الثانية من اتفاق وقف إطلاق النار."
+      },
+      "de": {
+        "title": "Phase zwei wird verkündet",
+        "body": "Die USA gaben den Übergang zur zweiten Phase des Waffenruheabkommens bekannt."
+      },
+      "fr": {
+        "title": "La phase deux est annoncée",
+        "body": "Les États-Unis ont annoncé le passage à la deuxième phase de l’accord de cessez-le-feu."
+      },
+      "es": {
+        "title": "Se anuncia la fase dos",
+        "body": "Estados Unidos anunció el paso a la segunda fase del acuerdo de alto el fuego."
+      },
+      "it": {
+        "title": "Annunciata la fase due",
+        "body": "Gli Stati Uniti hanno annunciato il passaggio alla seconda fase dell’accordo di cessate il fuoco."
+      },
+      "id": {
+        "title": "Tahap kedua diumumkan",
+        "body": "Amerika Serikat mengumumkan peralihan ke tahap kedua perjanjian gencatan senjata."
+      }
+    }
+  },
+  {
+    "id": "mortality-survey",
+    "date": "2026-02-18",
+    "precision": "day",
+    "era": 6,
+    "sources": [
+      {
+        "org": "The Lancet Global Health",
+        "ref": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41722607"
+      },
+      {
+        "org": "Al Jazeera",
+        "ref": "18.02.2026",
+        "url": "https://aljazeera.com/features/2026/2/18/gaza-death-toll-exceeds-75000-as-independent-data-verify-loss"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Independent study: the count is too low",
+        "body": "A household survey published in The Lancet Global Health estimated {surveyEstimate} violent deaths up to 5 January 2025. The ministry’s figure on that date was {surveyMinistry}."
+      },
+      "tr": {
+        "title": "Bağımsız araştırma: ölü sayısı eksik",
+        "body": "Lancet Global Health’te yayımlanan hane araştırması, 5 Ocak 2025’e kadar {surveyEstimate} kişinin şiddet sonucu öldüğünü tahmin etti. Bakanlığın o tarihteki sayısı {surveyMinistry} idi."
+      },
+      "ar": {
+        "title": "دراسة مستقلة: العدد أقل من الواقع",
+        "body": "قدّر مسح للأسر نُشر في «ذا لانسيت غلوبال هيلث» عدد الوفيات العنيفة حتى 5 كانون الثاني 2025 بـ{surveyEstimate}. وكان رقم الوزارة في ذلك التاريخ {surveyMinistry}."
+      },
+      "de": {
+        "title": "Unabhängige Studie: Zahl zu niedrig",
+        "body": "Eine Haushaltsbefragung in The Lancet Global Health schätzte bis zum 5. Januar 2025 {surveyEstimate} gewaltsame Todesfälle. Das Ministerium nannte damals {surveyMinistry}."
+      },
+      "fr": {
+        "title": "Étude indépendante : un bilan sous-estimé",
+        "body": "Une enquête auprès des ménages publiée dans The Lancet Global Health a estimé à {surveyEstimate} les morts violentes jusqu’au 5 janvier 2025. Le ministère en comptait alors {surveyMinistry}."
+      },
+      "es": {
+        "title": "Estudio independiente: la cifra se queda corta",
+        "body": "Una encuesta de hogares publicada en The Lancet Global Health estimó {surveyEstimate} muertes violentas hasta el 5 de enero de 2025. El ministerio contaba entonces {surveyMinistry}."
+      },
+      "it": {
+        "title": "Studio indipendente: il conteggio è per difetto",
+        "body": "Un’indagine sulle famiglie pubblicata su The Lancet Global Health ha stimato {surveyEstimate} morti violente fino al 5 gennaio 2025. Il ministero ne contava allora {surveyMinistry}."
+      },
+      "id": {
+        "title": "Studi independen: jumlahnya kurang",
+        "body": "Survei rumah tangga di The Lancet Global Health memperkirakan {surveyEstimate} kematian akibat kekerasan sampai 5 Januari 2025. Angka kementerian saat itu {surveyMinistry}."
+      }
+    }
+  },
+  {
+    "id": "recovery-plan",
+    "date": "2026-09-23",
+    "precision": "day",
+    "era": 6,
+    "sources": [
+      {
+        "org": "Gisha",
+        "ref": "23.12.2026",
+        "url": "https://gisha.org/en/gaza-now-facts-and-figures/"
+      },
+      {
+        "org": "Arab News",
+        "ref": "25.12.2026",
+        "url": "https://www.arabnews.com/middle-east/2026-year-in-review-how-political-and-security-obstacles-have-complicated-trumps-peace-plan-for-gaza-3017774"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "A six-month recovery plan",
+        "body": "The Board of Peace presented a six-month plan for Gaza. In August the then prime minister, Netanyahu, had rejected the 15-point plan setting out phase two."
+      },
+      "tr": {
+        "title": "Altı aylık toparlanma planı",
+        "body": "Barış Kurulu Gazze için altı aylık bir plan sundu. Dönemin başbakanı Netanyahu, ikinci aşamayı somutlaştıran 15 maddelik planı ağustosta reddetmişti."
+      },
+      "ar": {
+        "title": "خطة تعافٍ لستة أشهر",
+        "body": "قدّم مجلس السلام خطة لستة أشهر لغزة. وكان نتنياهو، رئيس الوزراء حينها، قد رفض في آب خطة من 15 نقطة تفصّل المرحلة الثانية."
+      },
+      "de": {
+        "title": "Ein Sechsmonatsplan",
+        "body": "Der Friedensrat legte einen Wiederaufbauplan für sechs Monate vor. Der damalige Regierungschef Netanjahu hatte den 15-Punkte-Plan für Phase zwei im August abgelehnt."
+      },
+      "fr": {
+        "title": "Un plan de relèvement de six mois",
+        "body": "Le Conseil de paix a présenté un plan de six mois pour Gaza. En août, Netanyahou, alors Premier ministre, avait rejeté le plan en 15 points qui précisait la phase deux."
+      },
+      "es": {
+        "title": "Un plan de seis meses",
+        "body": "La Junta de Paz presentó un plan de recuperación de seis meses para Gaza. En agosto Netanyahu, entonces primer ministro, había rechazado el plan de 15 puntos que concretaba la fase dos."
+      },
+      "it": {
+        "title": "Un piano di sei mesi",
+        "body": "Il Consiglio di pace ha presentato un piano di ripresa di sei mesi per Gaza. Ad agosto Netanyahu, allora primo ministro, aveva respinto il piano in 15 punti che definiva la fase due."
+      },
+      "id": {
+        "title": "Rencana pemulihan enam bulan",
+        "body": "Dewan Perdamaian menyampaikan rencana enam bulan untuk Gaza. Pada Agustus, Netanyahu yang saat itu perdana menteri menolak rencana 15 butir yang menjabarkan tahap kedua."
+      }
+    }
+  },
+  {
+    "id": "new-government",
+    "date": "2026-12-10",
+    "precision": "day",
+    "era": 6,
+    "sources": [
+      {
+        "org": "Gisha",
+        "ref": "23.12.2026",
+        "url": "https://gisha.org/en/gaza-now-facts-and-figures/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "A new government in Israel",
+        "body": "Gadi Eisenkot became prime minister. The government says it will carry out the plan and makes disarming Hamas a condition."
+      },
+      "tr": {
+        "title": "İsrail’de yeni hükümet",
+        "body": "Gadi Eisenkot başbakan oldu. Hükümet planı uygulayacağını, Hamas’ın silahsızlandırılmasını ise şart koştuğunu açıkladı."
+      },
+      "ar": {
+        "title": "حكومة جديدة في إسرائيل",
+        "body": "تولّى غادي آيزنكوت رئاسة الوزراء. تقول الحكومة إنها ستنفّذ الخطة وتشترط نزع سلاح حماس."
+      },
+      "de": {
+        "title": "Neue Regierung in Israel",
+        "body": "Gadi Eisenkot wurde Ministerpräsident. Die Regierung will den Plan umsetzen und macht die Entwaffnung der Hamas zur Bedingung."
+      },
+      "fr": {
+        "title": "Nouveau gouvernement en Israël",
+        "body": "Gadi Eisenkot est devenu Premier ministre. Le gouvernement dit vouloir appliquer le plan et pose le désarmement du Hamas comme condition."
+      },
+      "es": {
+        "title": "Nuevo Gobierno en Israel",
+        "body": "Gadi Eisenkot asumió como primer ministro. El Gobierno dice que aplicará el plan y pone como condición el desarme de Hamás."
+      },
+      "it": {
+        "title": "Nuovo governo in Israele",
+        "body": "Gadi Eisenkot è diventato primo ministro. Il governo dice che attuerà il piano e pone come condizione il disarmo di Hamas."
+      },
+      "id": {
+        "title": "Pemerintahan baru di Israel",
+        "body": "Gadi Eisenkot menjadi perdana menteri. Pemerintah menyatakan akan menjalankan rencana itu dengan syarat Hamas dilucuti."
+      }
+    }
+  },
+  {
+    "id": "line-moved",
+    "date": "2026-12-01",
+    "precision": "month",
+    "era": 6,
+    "sources": [
+      {
+        "org": "Next Century Foundation",
+        "ref": "Al Jazeera, OCHA",
+        "url": "https://www.nextcenturyfoundation.org/gaza-information-index-15-december-2026/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The line has moved, winter is here",
+        "body": "The area Israel holds has grown from 53 to {heldNow} percent since the ceasefire. About 1.4 million people live in tents or makeshift shelters, more than 950,000 of them in areas at risk of flooding."
+      },
+      "tr": {
+        "title": "Hat içeri kaydı, kış geldi",
+        "body": "İsrail’in tuttuğu alan ateşkesten beri yüzde 53’ten yüzde {heldNow} düzeyine çıktı. Yaklaşık 1,4 milyon kişi çadırda ya da derme çatma barınakta, 950.000’den fazlası su baskını riski olan yerlerde yaşıyor."
+      },
+      "ar": {
+        "title": "تحرّك الخط وحلّ الشتاء",
+        "body": "ارتفعت المساحة التي تسيطر عليها إسرائيل من 53 إلى {heldNow} بالمئة منذ وقف إطلاق النار. يعيش نحو 1.4 مليون شخص في خيام أو ملاجئ مؤقتة، أكثر من 950,000 منهم في مناطق مهددة بالفيضان."
+      },
+      "de": {
+        "title": "Die Linie ist verschoben, der Winter da",
+        "body": "Die von Israel gehaltene Fläche wuchs seit der Waffenruhe von 53 auf {heldNow} Prozent. Rund 1,4 Millionen Menschen leben in Zelten oder Notunterkünften, mehr als 950.000 davon in überflutungsgefährdeten Gebieten."
+      },
+      "fr": {
+        "title": "La ligne a bougé, l’hiver est là",
+        "body": "La zone tenue par Israël est passée de 53 à {heldNow} % depuis le cessez-le-feu. Environ 1,4 million de personnes vivent sous tente ou dans des abris de fortune, dont plus de 950 000 en zone inondable."
+      },
+      "es": {
+        "title": "La línea se ha movido y es invierno",
+        "body": "La zona que controla Israel ha pasado del 53 al {heldNow} % desde el alto el fuego. Cerca de 1,4 millones de personas viven en tiendas o refugios precarios, más de 950.000 en zonas inundables."
+      },
+      "it": {
+        "title": "La linea si è spostata, è inverno",
+        "body": "L’area in mano a Israele è passata dal 53 al {heldNow}% dal cessate il fuoco. Circa 1,4 milioni di persone vivono in tende o ripari di fortuna, oltre 950.000 in zone a rischio allagamento."
+      },
+      "id": {
+        "title": "Garis bergeser, musim dingin tiba",
+        "body": "Wilayah yang dikuasai Israel naik dari 53 menjadi {heldNow} persen sejak gencatan senjata. Sekitar 1,4 juta orang tinggal di tenda atau tempat darurat, lebih dari 950.000 di daerah rawan banjir."
+      }
+    }
+  }
+]
