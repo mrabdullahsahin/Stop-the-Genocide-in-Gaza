@@ -1,0 +1,15 @@
+---
+/** Injured, killed since the ceasefire, recovered bodies, West Bank. */
+import { n, texts } from '../lib/data';
+import type { Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang).now;
+const rows = [['injured', t.injured], ['sinceCeasefire', t.sinceCeasefire], ['recovered', t.recovered], ['westBankKilled', t.westBank]];
+---
+{rows.map(([key, label]) => <div class="total"><p class="value">{n(key, lang)}</p><p>{label}</p></div>)}
+
+<style>
+  .total { border-top: var(--rule, 1px solid #6b6b67); padding-top: 13px; }
+  .value { font: 900 34px/1.1 var(--display); letter-spacing: -0.02em; }
+</style>
