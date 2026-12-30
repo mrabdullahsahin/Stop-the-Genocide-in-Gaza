@@ -1,0 +1,131 @@
+---
+/** The opening: one stitch per person, zoomed by scrolling through seven steps. Drawn by scripts/cloth.ts. */
+import { n, stats, texts } from '../lib/data';
+import { dir, type Lang } from '../lib/i18n';
+import { path } from '../lib/paths';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang);
+const suggestions: Record<Lang, string[]> = {
+  tr: ['Meryem', 'Yusuf', 'Ömer', 'Fatma', 'Muhammed'], en: ['Maria', 'Joseph', 'Adam', 'Sarah', 'Mohammed'],
+  ar: ['محمد', 'مريم', 'يوسف', 'فاطمة', 'عمر'], de: ['Maria', 'Josef', 'Adam', 'Sarah', 'Mohammed'],
+  fr: ['Marie', 'Joseph', 'Adam', 'Sarah', 'Mohamed'], es: ['María', 'José', 'Adán', 'Sara', 'Mohamed'],
+  it: ['Maria', 'Giuseppe', 'Adamo', 'Sara', 'Mohamed'], id: ['Maryam', 'Yusuf', 'Umar', 'Fatimah', 'Muhammad'],
+};
+const config = { lang, total: stats.totals.killed, namesUrl: path('data/names.json'), search: t.search, cloth: { unnamed: t.cloth.unnamed, aged: t.cloth.aged, infant: t.cloth.infant } };
+const counted = [
+  [n('infants', lang), t.cloth.infantsTitle, t.cloth.infantsText], [n('children', lang), t.cloth.childrenTitle, t.cloth.childrenText],
+  [n('bornBefore1948', lang), t.cloth.nakbaTitle, t.cloth.nakbaText], [n('total', lang), t.cloth.allTitle, t.cloth.allText],
+];
+---
+<section id="cloth" class="scroll" aria-label={t.footer.cloth}>
+  <div id="find" class="find-anchor"></div>
+  <div class="stage" data-stage data-step="0">
+    <div class="panels">
+      <div class="panel open">
+        <h1 class="h1">{t.cloth.title}</h1>
+        <p class="text">{t.cloth.intro}</p>
+        <div class="focus">
+          {dir(lang) === 'rtl'
+            ? <><p class="display ar" lang="ar" dir="rtl">كارمل علاء وليد حمدان</p><p class="display latin" lang="en" dir="ltr">Carmel Alaa Walid Hamdan</p></>
+            : <><p class="display latin" lang="en" dir="ltr">Carmel Alaa Walid Hamdan</p><p class="display ar" lang="ar" dir="rtl">كارمل علاء وليد حمدان</p></>}
+          <p>{t.cloth.focus}</p>
+        </div>
+        <div class="actions"><a class="button" href="#find">{t.nav.find}</a><a class="button outline" href="#share">{t.nav.share}</a></div>
+      </div>
+      <div class="panel after"><h2 class="h1">{t.cloth.namesTitle}</h2><p class="text">{t.cloth.namesText}</p></div>
+      {counted.map(([value, title, text]) => <div class="panel after"><p class="number">{value}</p><h2 class="h2">{title}</h2><p class="text">{text}</p></div>)}
+      <div class="panel search after">
+        <h2 class="h1">{t.nav.find}</h2>
+        <form data-search class="stack">
+          <label for="name">{t.search.label}</label>
+          <input id="name" class="name" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" dir="auto" placeholder={t.search.placeholder} />
+        </form>
+        <div class="chips">{suggestions[lang].map((name) => <button type="button" class="chip" data-name={name}>{name}</button>)}</div>
+        <div class="result" aria-live="polite">
+          <p class="display headline" data-headline hidden></p>
+          <p data-detail hidden></p>
+          <button type="button" class="button" data-share-name hidden>{t.search.share}</button>
+        </div>
+      </div>
+    </div>
+    <div class="fabric">
+      <canvas role="img" aria-label={t.cloth.alt}></canvas>
+      <noscript><img src={path('cloth.png')} alt={t.cloth.alt} width="2160" height="2136" /></noscript>
+      <div class="tip" data-tip aria-hidden="true"><b class="display"></b><span class="display" lang="ar" dir="rtl"></span><span></span></div>
+    </div>
+  </div>
+  <script type="application/json" data-cloth-config is:inline set:html={JSON.stringify(config).replace(/</g, '\\u003c')} />
+</section>
+<script>
+  import { startCloth } from '../scripts/cloth';
+  startCloth(document.querySelector<HTMLElement>('#cloth')!);
+</script>
+
+<style>
+  .scroll { position: relative; height: 7200px; }
+  .find-anchor { position: absolute; top: calc(100% - max(560px, min(100vh - var(--header), 1200px)) - 1px); }
+  .stage { position: sticky; top: var(--header); height: min(calc(100vh - var(--header)), 1200px); min-height: 560px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.618fr); overflow: hidden; }
+  .panels { position: relative; transition: background-color 500ms var(--ease-out), color 500ms var(--ease-out); }
+  [data-step='2'] .panels, [data-step='3'] .panels { background: var(--red); color: #fff; }
+  [data-step='4'] .panels { background: var(--green); color: #fff; }
+  [data-step='5'] .panels { background: var(--ink); color: #fff; }
+  .panel {
+    position: absolute; inset: 0; padding: clamp(21px, 3.4vw, 55px); padding-inline-start: max(clamp(21px, 3.9vw, 55px), calc((100vw - 1328px) / 2 + 55px));
+    display: flex; flex-direction: column; justify-content: center; gap: 21px; opacity: 0; visibility: hidden; transform: translateY(-13px); filter: blur(3px);
+    transition: opacity 180ms ease, transform 180ms ease, filter 180ms ease, visibility 0s 180ms;
+  }
+  .panel > * { flex-shrink: 0; }
+  .panel.after { transform: translateY(21px); }
+  .panel.open { opacity: 1; visibility: visible; transform: none; filter: none; transition: opacity 420ms var(--ease-out) 120ms, transform 520ms var(--ease-out) 120ms, filter 420ms ease 120ms, visibility 0s; }
+  .text { max-width: 40ch; }
+  .number { font: 900 clamp(55px, 7.6vw, 116px) / 0.92 var(--display); letter-spacing: -0.04em; }
+  .focus .latin { font-weight: 800; font-size: 21px; line-height: 1.35; text-align: start; }
+  .focus .ar { font-weight: 500; font-size: 19px; line-height: 1.5; }
+  .focus p[dir] { text-align: left; }
+  [dir='rtl'] .focus p[dir] { text-align: right; }
+  .actions, .chips { display: flex; flex-wrap: wrap; gap: 13px; }
+  .chips { gap: 8px; }
+  form { --gap: 8px; }
+  label { font-weight: 600; }
+  .name { width: 100%; height: 64px; padding: 0 21px; font: 700 26px/1 var(--display); background: #fff; border: 0; box-shadow: inset 0 0 0 2px var(--ink); caret-color: var(--red); }
+  .name::placeholder { color: #6b6b67; font-weight: 500; }
+  .name:focus { outline: 3px solid var(--red); outline-offset: 0; }
+  .result { min-height: 144px; display: flex; flex-direction: column; gap: 13px; align-items: flex-start; }
+  .headline { font-weight: 800; font-size: 26px; line-height: 1.25; text-wrap: balance; }
+  .fabric { position: relative; overflow: hidden; background: var(--linen); }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; }
+  noscript img { width: 100%; height: 100%; object-fit: cover; }
+  .tip { position: absolute; left: 0; top: 0; z-index: 3; display: flex; flex-direction: column; max-width: 260px; padding: 8px 13px; background: var(--ink); color: #fff; font-size: 15px; line-height: 1.4; opacity: 0; pointer-events: none; transition: opacity 125ms ease; }
+  .tip.shown { opacity: 1; }
+  .tip [lang='ar'] { text-align: left; }
+  [dir='rtl'] .tip [lang='ar'] { text-align: right; }
+
+  @media (max-height: 760px) and (min-width: 861px) {
+    .panel { gap: 13px; padding-block: 21px; }
+    .panel :global(.h1) { font-size: clamp(34px, 3.9vw, 55px); }
+    .panel :global(.h2) { font-size: clamp(26px, 3vw, 42px); }
+    .number { font-size: clamp(55px, 5.6vw, 82px); }
+    .panel p:not([class]), .text { font-size: 16px; line-height: 1.5; }
+    .search { gap: 8px; padding-block: 13px; }
+  }
+  @media (max-width: 860px) {
+    .stage { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) minmax(0, 1.18fr); }
+    .panels { order: 2; }
+    .panel { padding: 21px; gap: 13px; justify-content: flex-start; }
+    .panel :global(.h1) { font-size: clamp(36px, 10.4vw, 55px); }
+    .number { font-size: clamp(55px, 16vw, 82px); }
+    .panel p:not([class]), .text { font-size: 16px; line-height: 1.5; }
+    .search { gap: 10px; }
+    .search :global(.h1) { font-size: 32px; }
+    .name { height: 52px; font-size: 21px; }
+    .chips { flex-wrap: nowrap; overflow-x: auto; margin-inline: -21px; padding-inline: 21px; scrollbar-width: none; }
+    .chips .chip { flex: none; }
+    .result { gap: 8px; min-height: 0; }
+    .headline { font-size: 20px; }
+    .search .button { min-height: 48px; }
+  }
+  @media (max-width: 860px) and (max-height: 790px) { .stage { grid-template-rows: minmax(0, 1fr) minmax(0, 1.85fr); } }
+  @media (max-width: 860px) and (max-height: 700px) { .stage { grid-template-rows: minmax(0, 1fr) minmax(0, 2.6fr); } }
+  @media (prefers-reduced-motion: reduce) { .panel, .panel.after { transform: none; filter: none; } }
+</style>
