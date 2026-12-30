@@ -1,0 +1,81 @@
+---
+/**
+ * Images for social media. scripts/render-cards.mjs photographs these pages after the build
+ * into dist/share/<lang>/ and then removes them, so they are never public.
+ *   1-4            1080 x 1350, to post and download
+ *   home, timeline 1200 x 630, link previews
+ */
+import Base from '../../../layouts/Base.astro';
+import Stitch from '../../../components/Stitch.astro';
+import { eventRecords, land, mapCells, n, stats, texts } from '../../../lib/data';
+import { date, number } from '../../../lib/format';
+import { dir, langs, type Lang } from '../../../lib/i18n';
+import { path } from '../../../lib/paths';
+import { cross, grid, hole } from '../../../lib/stitch';
+
+export const getStaticPaths = () => langs.flatMap((lang) => ['1', '2', '3', '4', 'home', 'timeline'].map((card) => ({ params: { lang, card } })));
+const { lang, card } = Astro.params as { lang: Lang; card: string };
+const t = texts(lang);
+const { daysCounted, daysWithAttacks } = stats.ceasefire;
+const columns = Math.ceil(Math.sqrt(daysCounted * 902 / 697));
+const days = grid(daysCounted, columns, 902 / columns, 902 / columns * 0.22, (i) => i < daysWithAttacks);
+const stitches = grid(eventRecords.length, 10, 10, 2.2, () => true);
+const comma = dir(lang) === 'rtl' ? '،' : ',';
+---
+<Base lang={lang} title={t.site.name}>
+  {card === '1' && (
+    <div class="card one"><img src={path('cloth.png')} alt="" />
+      <div class="rest"><div><p class="number" style="font-size: 178px">{n('total', lang)}</p><p class="title" style="font-size: 55px">{t.card.stitches}</p></div>
+      <div class="foot"><p>{t.widget.ministry}{comma} {date(stats.totals.date, lang)}</p><p class="brand"><Stitch size={55} /><span>{t.site.name}</span></p></div></div></div>
+  )}
+  {card === '2' && (
+    <div class="card two"><div><p class="number" style="font-size: 288px">{n('sinceCeasefire', lang)}</p><p class="title" style={`font-size: ${t.ceasefire.title.length > 52 ? 55 : 68}px`}>{t.ceasefire.title}</p></div>
+      <svg width="712" viewBox={`0 0 902 ${days.height}`} fill="none" stroke="#fff" stroke-width={902 / columns * 0.24} stroke-linecap="round"><path d={days.stitches}></path><path d={days.holes}></path></svg>
+      <div class="foot"><p>{t.card.days}</p><p class="brand"><Stitch size={55} color="#fff" gap="var(--red)" /><span>{t.site.name}</span></p></div></div>
+  )}
+  {card === '3' && (
+    <div class="card three"><svg viewBox="0 0 330 412" fill="none" stroke-linecap="round"><path d={mapCells.filter((c) => c[4]).map(([x, y]) => hole(x * 10, y * 10, 10)).join('')} stroke="#8A8A86" stroke-width="1.6"></path><path d={mapCells.filter((c) => !c[4]).map(([x, y]) => cross(x * 10, y * 10, 10, 2.3)).join('')} stroke="#007A3D" stroke-width="3.1"></path></svg>
+      <p class="title scale">{t.card.landScale}</p>
+      <div class="land"><p class="number" style="font-size: 233px; color: var(--green)">{number(land[2].perPerson, lang)} {dir(lang) === 'rtl' ? 'م²' : 'm²'}</p><p class="title" style="font-size: 55px; max-width: 860px">{t.card.landLeft}</p></div>
+      <div class="foot"><p>{t.widget.landSource}</p><p class="brand"><Stitch size={55} /><span>{t.site.name}</span></p></div></div>
+  )}
+  {card === '4' && (
+    <div class="card four"><div style="margin-inline-start: 233px"><Stitch size={668} gap="var(--ink)" /></div>
+      <div><p class="number" style="font-size: 233px">{n('infants', lang)}</p><p class="title" style="font-size: 68px">{t.cloth.infantsTitle}</p></div>
+      <div class="foot"><p>{t.card.names}</p><p class="brand"><Stitch size={55} gap="var(--ink)" /><span>{t.site.name}</span></p></div></div>
+  )}
+  {card === 'home' && (
+    <div class="wide"><div class="side"><p class="brand"><Stitch size={42} /><span>{t.site.name}</span></p><div><p class="number" style="font-size: 116px">{n('total', lang)}</p><p class="title" style="font-size: 42px">{t.card.stitches}</p></div><p class="source">{t.widget.ministry}{comma} {date(stats.totals.date, lang)}</p></div><img src={path('cloth.png')} alt="" /></div>
+  )}
+  {card === 'timeline' && (
+    <div class="wide dark"><div class="side"><p class="brand"><Stitch size={42} gap="var(--ink)" /><span>{t.site.name}</span></p><p class="title" style="font-size: 72px; line-height: 1.1">{t.history.pageTitle}</p><p class="source"><span dir="ltr" style="unicode-bidi: isolate">1917–{stats.totals.date.slice(0, 4)}</span></p></div>
+      <svg viewBox={`-8 -8 ${stitches.width + 16} ${stitches.height + 16}`} fill="none"><path d={stitches.stitches} stroke="#CE1126" stroke-width="2.7" stroke-linecap="round"></path></svg></div>
+  )}
+</Base>
+<style>
+  .card { position: relative; width: 1080px; height: 1350px; padding: 89px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; background: var(--linen); }
+  .number { font-family: var(--display); font-weight: 900; line-height: 0.92; letter-spacing: -0.04em; }
+  .title { font-family: var(--display); font-weight: 800; line-height: 1.09; letter-spacing: -0.02em; margin-top: 17px; text-wrap: balance; }
+  [dir='rtl'] .title { letter-spacing: 0; line-height: 1.25; }
+  .foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 34px; font-size: 24px; line-height: 1.4; }
+  .foot > p:first-child { max-width: 560px; }
+  .brand { display: flex; align-items: center; gap: 13px; font: 900 42px/1.2 var(--display); letter-spacing: -0.02em; white-space: nowrap; }
+  [dir='rtl'] .brand { letter-spacing: 0; }
+  .one { padding: 0; }
+  .one img { width: 1080px; height: 834px; object-fit: cover; object-position: 50% 100%; flex: none; }
+  .rest { flex: 1; padding: 34px 89px 72px; display: flex; flex-direction: column; justify-content: space-between; }
+  .two { background: var(--red); color: #fff; }
+  .two svg { direction: ltr; }
+  .three > svg { position: absolute; inset-inline-end: 89px; top: 72px; width: 507px; height: 630px; }
+  .scale { font-size: 40px; max-width: 370px; margin: 0; }
+  .land { margin-top: 520px; }
+  .four { background: var(--ink); color: #fff; }
+  .wide { width: 1200px; height: 630px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--linen); overflow: hidden; }
+  .wide .side { padding: 55px; display: flex; flex-direction: column; justify-content: space-between; }
+  .wide .brand { font-size: 34px; }
+  .wide .title { margin-top: 13px; }
+  .wide img { width: 100%; height: 630px; object-fit: cover; object-position: 50% 0; }
+  .wide .source { font-size: 21px; line-height: 1.4; }
+  .wide.dark { background: var(--ink); color: #fff; }
+  .wide.dark svg:not(.brand svg) { align-self: center; width: 100%; padding: 21px 55px 21px 0; }
+</style>
