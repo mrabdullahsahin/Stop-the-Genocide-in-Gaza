@@ -1,0 +1,50 @@
+---
+import { texts } from '../lib/data';
+import { embedCode } from '../lib/embeds';
+import { langs, languages, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang);
+const codes = Object.fromEntries(langs.map((l) => [l, embedCode(l, texts(l).embed.callToAction)]));
+const pieces = [
+  ['cloth', t.embed.cloth, t.embed.clothText], ['banner', t.embed.banner, t.embed.bannerText], ['name', t.embed.name, t.embed.nameText],
+  ['map', t.embed.map, t.embed.mapText], ['corner', t.embed.corner, t.embed.cornerText], ['badge', t.embed.badge, t.embed.badgeText],
+];
+---
+<section id="embed" class="band">
+  <div class="wrap stack" style="--gap: 55px" data-embed data-lang={lang} data-copied={t.share.copied} data-failed={t.embed.copyFailed}>
+    <div class="golden end"><h2 class="h2">{t.embed.title}</h2><p class="measure">{t.embed.text}</p></div>
+    <div class="golden">
+      <div class="stack" style="--gap: 34px">
+        <div class="langs" role="group" aria-label={t.site.language}>{langs.map((l) => <button type="button" class="chip" lang={l} data-embed-lang={l} aria-pressed={l === lang ? 'true' : 'false'}>{languages[l]}</button>)}</div>
+        <div class="pieces" role="group" aria-label={t.embed.title}>{pieces.map(([id, name, text], i) => <button type="button" data-piece={id} aria-pressed={i ? 'false' : 'true'}><b class="display">{name}</b><span>{text}</span></button>)}</div>
+      </div>
+      <div class="stack right">
+        <div class="preview" data-preview></div>
+        <p data-hint="banner" hidden>{t.embed.atTop}</p><p data-hint="corner" hidden>{t.embed.inCorner}</p>
+        <pre tabindex="0" dir="ltr" aria-label={t.embed.copy} data-code>{codes[lang].cloth}</pre>
+        <div><button type="button" class="button" data-copy-code>{t.embed.copy}</button></div>
+      </div>
+    </div>
+    <script type="application/json" data-codes is:inline set:html={JSON.stringify(codes).replace(/</g, '\\u003c')} />
+  </div>
+</section>
+<script>
+  import { startEmbed } from '../scripts/embed';
+  startEmbed(document.querySelector<HTMLElement>('[data-embed]')!);
+</script>
+<style>
+  .langs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(144px, 100%), 1fr)); gap: 8px; }
+  .pieces { border-bottom: 2px solid var(--ink); }
+  .pieces button { width: 100%; min-height: 72px; padding: 13px 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; text-align: start; border: 0; border-top: 2px solid var(--ink); background: transparent; cursor: pointer; transition: background-color 160ms ease, color 160ms ease, padding 220ms var(--ease-out); }
+  .pieces button[aria-pressed='true'] { background: var(--ink); color: #fff; padding-inline: 21px; }
+  .pieces b { font-weight: 800; font-size: 21px; line-height: 1.25; }
+  .pieces span { font-size: 16px; line-height: 1.4; }
+  .right { min-width: 0; }
+  .preview { position: relative; min-height: 652px; padding: 21px; background: #e2e2dd; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .preview[data-now='banner'] { align-items: flex-start; padding: 0; }
+  .preview :global(iframe) { background: #fff; }
+  pre { margin: 0; padding: 21px; background: #fff; box-shadow: inset 0 0 0 2px var(--ink); font: 500 14px/1.618 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; user-select: all; max-height: 233px; overflow-y: auto; }
+  @media (hover: hover) and (pointer: fine) { .pieces button:not([aria-pressed='true']):hover { padding-inline: 13px; } }
+  @media (max-width: 860px) { .preview { min-height: 419px; padding: 13px; } }
+</style>
