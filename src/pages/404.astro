@@ -1,0 +1,20 @@
+---
+/** GitHub Pages shows this one page for every missing address, so it speaks all eight languages. */
+import Base from '../layouts/Base.astro';
+import Stitch from '../components/Stitch.astro';
+import { dir, langs, messages } from '../lib/i18n';
+import { homePath, path } from '../lib/paths';
+---
+<Base lang="en" title="404">
+  <main class="wrap">
+    <Stitch size={144} color="var(--hole)" />
+    <h1 class="h1">404</h1>
+    <ul>{langs.map((l) => <li lang={l} dir={dir(l)}><p>{messages[l].site.notFound}</p><a href={path(homePath(l))}>{messages[l].site.backHome}</a></li>)}</ul>
+  </main>
+</Base>
+<style>
+  main { padding-block: 89px; display: flex; flex-direction: column; gap: 34px; }
+  ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(233px, 100%), 1fr)); gap: 34px; }
+  li { border-top: 2px solid var(--ink); padding-top: 13px; }
+  a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-underline-offset: 4px; }
+</style>
