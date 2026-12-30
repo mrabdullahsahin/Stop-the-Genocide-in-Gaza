@@ -1,0 +1,45 @@
+name: Update data
+
+# Reads the daily totals from Tech for Palestine. If a figure looks wrong the job fails,
+# nothing is published and GitHub sends an email. See docs/DATA.md.
+on:
+  schedule:
+    - cron: '23 14 * * *' # 17:23 in Gaza in summer, 16:23 in winter
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: update-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - id: stats
+        run: node scripts/update-stats.mjs
+      - if: steps.stats.outputs.changed == 'true'
+        run: node scripts/validate.mjs
+      - if: steps.stats.outputs.changed == 'true'
+        env:
+          DATE: ${{ steps.stats.outputs.date }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/stats.json
+          git commit -m "chore(data): update totals to $DATE"
+          git push
+      # A push made with this token does not start other workflows, so start the deployment here
+      - if: steps.stats.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main
