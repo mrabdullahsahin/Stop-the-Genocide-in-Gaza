@@ -1,0 +1,45 @@
+---
+import { sectionSources, stats, texts } from '../lib/data';
+import { date, number } from '../lib/format';
+import type { Lang } from '../lib/i18n';
+import { grid } from '../lib/stitch';
+import Sources from './Sources.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang);
+const studies = [stats.studies.lancet, stats.studies.survey].map((s) => {
+  const counted = Math.round(s.ministry / 100), estimated = Math.round(s.estimate / 100);
+  const all = grid(estimated, 50, 10, 2.2, (i) => i < counted);
+  const missed = grid(estimated, 50, 10, 2.2, (i) => i >= counted);
+  return {
+    period: `${date('2023-10-07', lang)} – ${date(s.until, lang)}`,
+    estimate: number(s.estimate, lang),
+    ministry: t.undercount.ministry.replace('{count}', number(s.ministry, lang)),
+    counted: all.stitches, missed: missed.stitches, height: all.height,
+  };
+});
+---
+<section id="undercount" class="band white">
+  <div class="wrap golden start">
+    <div class="stack"><h2 class="h2">{t.undercount.title}</h2><p class="narrow">{t.undercount.text}</p></div>
+    <div class="stack" style="--gap: 55px">
+      {studies.map((s) => (
+        <div data-sew>
+          <p class="period">{s.period}</p>
+          <p class="line"><span class="figure">{s.estimate}</span> <b>{t.undercount.estimate}</b></p>
+          <svg class="sew across" viewBox={`0 0 500 ${s.height}`} aria-hidden="true" fill="none" stroke-width="2.7" stroke-linecap="round"><path d={s.counted} stroke="#111111"></path><path d={s.missed} stroke="#CE1126"></path></svg>
+          <p class="ministry">{s.ministry}</p>
+        </div>
+      ))}
+      <div><p class="note">{t.undercount.note}</p><Sources list={sectionSources('undercount', lang)} label={t.history.source} /></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .period, b { font-weight: 600; }
+  .line { line-height: 1.2; margin-bottom: 13px; }
+  .figure { color: var(--red); }
+  .ministry { margin-top: 8px; }
+  svg { width: 100%; }
+</style>

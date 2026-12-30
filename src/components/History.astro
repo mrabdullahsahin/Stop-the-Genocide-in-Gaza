@@ -1,0 +1,64 @@
+---
+/** Four wars on one scale, then where things stand today. */
+import { n, sectionSources, stats, texts, timeline } from '../lib/data';
+import { date, number } from '../lib/format';
+import type { Lang } from '../lib/i18n';
+import { path, timelinePath } from '../lib/paths';
+import EventList from './EventList.astro';
+import Sources from './Sources.astro';
+import Totals from './Totals.astro';
+import YearStrip from './YearStrip.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang);
+const total = stats.totals.killed;
+const wars = [
+  { killed: stats.wars['2008'], more: true, label: t.wars.w2008 }, { killed: stats.wars['2012'], label: t.wars.w2012 },
+  { killed: stats.wars['2014'], label: t.wars.w2014 }, { killed: total, label: t.wars.w2023 },
+];
+const latest = timeline(lang).slice(-5).reverse();
+---
+<section id="history" class="band">
+  <div class="wrap stack" style="--gap: 89px">
+    <div class="stack" style="--gap: 55px">
+      <div class="golden end"><h2 class="h2">{t.wars.title}</h2><p class="measure">{t.wars.text}</p></div>
+      <div class="wars" data-sew>
+        {wars.map((w) => (
+          <div>
+            <div class="sew piece" style={`--share: ${Math.sqrt(w.killed / total).toFixed(4)}; background-image: url(${path('cloth.png')})`}></div>
+            <p><b class="display">{number(w.killed, lang)}{w.more ? '+' : ''}</b><br />{w.label}</p>
+          </div>
+        ))}
+      </div>
+      <Sources list={sectionSources('wars', lang)} label={t.history.source} />
+    </div>
+    <div class="stack" style="--gap: 55px">
+      <div class="golden end"><h2 class="h2">{t.history.title}</h2><p class="measure">{t.history.strip}</p></div>
+      <YearStrip label={t.history.strip} />
+      <div class="golden start">
+        <div class="today stack">
+          <h3 class="h3">{t.history.now}</h3>
+          <p>{date(stats.totals.date, lang)}</p>
+          <div><p class="display total">{n('total', lang)}</p><p class="label">{t.now.killed}</p></div>
+          <Totals lang={lang} />
+          <Sources list={sectionSources('now', lang)} label={t.history.source} />
+        </div>
+        <div>
+          <EventList events={latest} sourceLabel={t.history.source} />
+          <a class="button all" href={path(timelinePath(lang))}>{t.history.all}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .wars { --side: min(610px, 82vw); display: flex; flex-wrap: wrap; align-items: flex-end; gap: 34px clamp(34px, 5vw, 72px); }
+  .wars > div { display: flex; flex-direction: column; gap: 13px; }
+  .piece { width: calc(var(--side) * var(--share)); aspect-ratio: 1; background-size: var(--side) auto; background-repeat: no-repeat; }
+  .wars b { font-weight: 900; font-size: 26px; line-height: 1.1; direction: ltr; unicode-bidi: isolate; }
+  .today { background: var(--ink); color: #fff; padding: clamp(21px, 2.6vw, 34px); }
+  .total { font-weight: 900; font-size: clamp(55px, 6vw, 82px); line-height: 0.95; letter-spacing: -0.035em; }
+  .label { font-size: 21px; line-height: 1.382; margin-top: 8px; }
+  .all { margin-top: 55px; margin-inline-start: 55px; }
+  @media (max-width: 860px) { .all { margin-inline-start: 47px; } }
+</style>

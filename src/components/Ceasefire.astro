@@ -1,0 +1,23 @@
+---
+import { n, sectionSources, stats, texts } from '../lib/data';
+import type { Lang } from '../lib/i18n';
+import { grid } from '../lib/stitch';
+import Sources from './Sources.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang);
+const days = grid(stats.ceasefire.daysCounted, 31, 10, 2.3, (i) => i < stats.ceasefire.daysWithAttacks);
+---
+<section id="ceasefire" class="band red">
+  <div class="wrap golden end">
+    <div class="stack"><p class="giant">{n('sinceCeasefire', lang)}</p><h2 class="h2">{t.ceasefire.title}</h2><p class="narrow">{t.ceasefire.text}</p></div>
+    <div data-sew>
+      <svg class="sew across" viewBox={`0 0 310 ${days.height + 2}`} role="img" aria-label={t.ceasefire.text} fill="none" stroke="#fff" stroke-linecap="round"><path d={days.stitches} stroke-width="2.6"></path><path d={days.holes} stroke-width="2"></path></svg>
+      <p class="note" style="margin-top: 21px">{t.ceasefire.note}</p>
+      <Sources list={sectionSources('ceasefire', lang)} label={t.history.source} />
+    </div>
+  </div>
+</section>
+<style>
+  .giant { white-space: nowrap; }
+</style>

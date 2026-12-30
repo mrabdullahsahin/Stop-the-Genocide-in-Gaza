@@ -1,0 +1,24 @@
+---
+import { sectionSources, texts } from '../lib/data';
+import type { Lang } from '../lib/i18n';
+import Sources from './Sources.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang);
+const findings = [
+  [t.law.coi, t.law.coiText, 'coi'], [t.law.amnesty, t.law.amnestyText, 'amnesty'],
+  ['B’Tselem', t.law.btselemText, 'btselem'], [t.law.icj, t.law.icjText, 'icj'],
+] as const;
+---
+<section id="law" class="band white">
+  <div class="wrap golden">
+    <div class="stack"><h2 class="h2">{t.law.title}</h2><p class="narrow">{t.law.text}</p></div>
+    <ul>{findings.map(([name, text, key]) => <li><h3 class="h3">{name}</h3><p class="measure">{text}</p><Sources list={sectionSources(key, lang)} label={t.history.source} /></li>)}</ul>
+  </div>
+</section>
+<style>
+  li { padding-block: 34px; border-top: 2px solid var(--ink); }
+  li:first-child { padding-top: 0; border: 0; }
+  li:last-child { padding-bottom: 0; }
+  h3 { margin-bottom: 8px; }
+</style>
