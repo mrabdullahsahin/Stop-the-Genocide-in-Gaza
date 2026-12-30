@@ -1,0 +1,37 @@
+{
+  "name": "stop-the-genocide-in-gaza",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bear Witness: one stitch for every person killed in Gaza. A static, sourced awareness site in eight languages.",
+  "license": "MIT",
+  "author": "Abdullah Şahin",
+  "homepage": "https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrabdullahsahin/Stop-the-Genocide-in-Gaza.git"
+  },
+  "bugs": "https://github.com/mrabdullahsahin/Stop-the-Genocide-in-Gaza/issues",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "validate": "node scripts/validate.mjs",
+    "check": "astro check",
+    "build": "npm run validate && astro build && node scripts/render-cards.mjs",
+    "preview": "astro preview",
+    "test": "npm run check && npm run build && node scripts/check-links.mjs",
+    "update-stats": "node scripts/update-stats.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/albert-sans": "^6.0.0",
+    "@fontsource-variable/kufam": "^6.0.1",
+    "astro": "^7.5.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "playwright-core": "^1.66.1",
+    "typescript": "^6.0.3"
+  }
+}

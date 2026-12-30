@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+public/data/*.json -diff linguist-generated
+package-lock.json -diff linguist-generated
