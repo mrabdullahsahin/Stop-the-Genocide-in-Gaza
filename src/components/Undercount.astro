@@ -31,7 +31,7 @@ const studies = [stats.studies.lancet, stats.studies.survey].map((s) => {
           <p class="ministry">{s.ministry}</p>
         </div>
       ))}
-      <div><p class="note">{t.undercount.note}</p><Sources list={sectionSources('undercount', lang)} label={t.history.source} /></div>
+      <p class="note">{t.undercount.note} <Sources list={sectionSources('undercount', lang)} label={t.history.source} /></p>
     </div>
   </div>
 </section>

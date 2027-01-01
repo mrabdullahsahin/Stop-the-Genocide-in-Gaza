@@ -52,7 +52,7 @@ const places: [number, number, string, string][] = [
         <g class="places">{places.map(([x, y, anchor, name], i) => <text x={x} y={y} text-anchor={anchor} fill={i < 3 ? '#5C5C58' : '#111'}>{name}</text>)}</g>
       </svg>
     </div>
-    <div><p class="note">{t.land.note}</p><Sources list={sectionSources('land', lang)} label={t.history.source} /></div>
+    <p class="note">{t.land.note} <Sources list={sectionSources('land', lang)} label={t.history.source} /></p>
   </div>
 </section>
 <script>

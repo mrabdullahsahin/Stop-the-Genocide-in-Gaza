@@ -116,7 +116,7 @@
     "today": "Today",
     "all": "The full timeline",
     "pageTitle": "Palestine, year by year.",
-    "pageIntro": "{count} events from Gaza’s first settlement to today. Each one names its source. Open the link and read the document yourself.",
+    "pageIntro": "{count} events from Gaza’s first settlement to today. The icon after each text opens its source. Read the document yourself.",
     "scale": "In the rows of red stitches, each stitch stands for about 100 deaths.",
     "source": "Source",
     "killed": "Palestinians killed",

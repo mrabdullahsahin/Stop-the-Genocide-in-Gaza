@@ -59,8 +59,9 @@ const jsonLd = {
   <Footer lang={lang} page="timeline" />
 </Base>
 <script>
-  import { startLanguagePicker, startReveal } from '../../scripts/reveal';
+  import { startLanguagePicker, startReveal, startSources } from '../../scripts/reveal';
   startReveal();
+  startSources();
   startLanguagePicker();
   const bar = document.querySelector<HTMLElement>('[data-eras]')!;
   const links = [...bar.querySelectorAll('a')], eras = [...document.querySelectorAll<HTMLElement>('[data-era]')];

@@ -13,7 +13,7 @@ const findings = [
 <section id="law" class="band white">
   <div class="wrap golden">
     <div class="stack"><h2 class="h2">{t.law.title}</h2><p class="narrow">{t.law.text}</p></div>
-    <ul>{findings.map(([name, text, key]) => <li><h3 class="h3">{name}</h3><p class="measure">{text}</p><Sources list={sectionSources(key, lang)} label={t.history.source} /></li>)}</ul>
+    <ul>{findings.map(([name, text, key]) => <li><h3 class="h3">{name}</h3><p class="measure">{text} <Sources list={sectionSources(key, lang)} label={t.history.source} /></p></li>)}</ul>
   </div>
 </section>
 <style>

@@ -1,9 +1,9 @@
 ---
+/** One icon per source, to put at the end of a text. Sources without an address get a page icon and only show their name. */
 import type { SourceLink } from '../lib/data';
 interface Props { list: SourceLink[]; label: string }
 const { list, label } = Astro.props;
 ---
-<p class="sources">
-  <span>{label}:</span>
-  {list.map((s) => s.url ? <a href={s.url} target="_blank" rel="noopener">{s.label}</a> : <span>{s.label}</span>)}
-</p>
+<span class="sources">{list.map((s) => s.url
+  ? <a class="cite" href={s.url} target="_blank" rel="noopener" aria-label={`${label}: ${s.label}`}><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 11.5a3.5 3.5 0 0 0 5 0l3-3a3.5 3.5 0 0 0-5-5l-1 1M11.5 8.5a3.5 3.5 0 0 0-5 0l-3 3a3.5 3.5 0 0 0 5 5l1-1" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"></path></svg><span>{s.label}</span></a>
+  : <button type="button" class="cite" aria-label={`${label}: ${s.label}`}><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l3.5 3.5v11.5H5zM8 9.5h5M8 13h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"></path></svg><span>{s.label}</span></button>)}</span>
