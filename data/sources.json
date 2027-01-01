@@ -126,5 +126,86 @@
       "ref": "{namesDate}",
       "url": "https://data.techforpalestine.org/"
     }
+  ],
+  "actConvention": [
+    {
+      "org": "ICJ",
+      "ref": "26.01.2024",
+      "url": "https://www.icj-cij.org/node/203454"
+    }
+  ],
+  "actFound": [
+    {
+      "org": "COI",
+      "ref": "16.09.2025",
+      "url": "https://www.ohchr.org/en/press-releases/2025/09/israel-has-committed-genocide-gaza-strip-un-commission-finds"
+    },
+    {
+      "org": "Vatican News",
+      "ref": "16.09.2025",
+      "url": "https://www.vaticannews.va/en/world/news/2025-09/u-n-report-accuses-israel-of-genocide-in-gaza.print.html"
+    }
+  ],
+  "actGuide": [
+    {
+      "org": "BDS",
+      "ref": "2024",
+      "url": "https://bdsmovement.net/Guide-to-BDS-Boycott"
+    },
+    {
+      "org": "Al Jazeera",
+      "ref": "16.02.2026",
+      "url": "https://www.aljazeera.com/news/2026/2/16/europes-growing-fight-over-israeli-goods-boycott-movements-mushroom"
+    }
+  ],
+  "mcdonalds": [
+    {
+      "org": "CBS News",
+      "ref": "05.04.2024",
+      "url": "https://www.cbsnews.com/news/mcdonalds-israel-gaza-war-franchiss-buyback-alonyal"
+    },
+    {
+      "org": "Fortune",
+      "ref": "30.07.2024",
+      "url": "https://fortune.com/2024/07/30/mcdonalds-gaza-boycott-israel-muslims-france-quarterly-sales-kempczinski/"
+    }
+  ],
+  "norway": [
+    {
+      "org": "Reuters",
+      "ref": "18.08.2025",
+      "url": "https://finance.yahoo.com/news/norway-wealth-fund-excludes-six-135551402.html"
+    },
+    {
+      "org": "Times of Israel",
+      "ref": "18.08.2025",
+      "url": "https://www.timesofisrael.com/norways-wealth-fund-excludes-6-more-israeli-companies-linked-to-west-bank-gaza/"
+    }
+  ],
+  "carrefour": [
+    {
+      "org": "Khaleej Times",
+      "ref": "18.09.2025",
+      "url": "https://www.khaleejtimes.com/business/carrefour-exits-4-countries-hypermax-expands"
+    },
+    {
+      "org": "Al-Monitor",
+      "ref": "2025",
+      "url": "https://www.al-monitor.com/originals/2025/10/carrefour-name-disappears-arab-stores-israel-boycotters-claim-victory"
+    }
+  ],
+  "starbucks": [
+    {
+      "org": "NBC News, AP",
+      "ref": "06.03.2024",
+      "url": "https://www.nbcnews.com/news/world/mideast-starbucks-franchisee-firing-2000-workers-targeted-israel-hamas-rcna142017"
+    }
+  ],
+  "bans": [
+    {
+      "org": "Al Jazeera",
+      "ref": "16.02.2026",
+      "url": "https://www.aljazeera.com/news/2026/2/16/europes-growing-fight-over-israeli-goods-boycott-movements-mushroom"
+    }
   ]
 }

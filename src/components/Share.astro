@@ -2,8 +2,8 @@
 import { texts } from '../lib/data';
 import type { Lang } from '../lib/i18n';
 import { absolute, homePath, path } from '../lib/paths';
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+interface Props { lang: Lang; search?: boolean }
+const { lang, search = false } = Astro.props;
 const t = texts(lang);
 const url = absolute(homePath(lang)), text = t.share.messageTotal;
 // {text} and {url} are filled here, and again in the browser when a name has been searched.
@@ -18,7 +18,7 @@ const cards = [t.card.stitches, t.ceasefire.title, t.card.landLeft, t.cloth.infa
 <section id="share" class="band green">
   <div class="wrap stack" style="--gap: 89px" data-share data-url={url} data-text={text} data-name-text={t.share.messageName} data-copied={t.share.copied} data-failed={t.search.copyFailed}>
     <div class="golden end">
-      <div class="stack left"><h2 class="h1">{t.share.title}</h2><p class="narrow">{t.share.text}</p><button type="button" class="button white" data-copy>{t.share.copy}</button></div>
+      <div class="stack left"><h2 class="h1">{t.share.title}</h2><p class="narrow">{t.share.text}{search && ` ${t.share.textName}`}</p><button type="button" class="button white" data-copy>{t.share.copy}</button></div>
       <ul>{networks.map(([name, template]) => <li><a href={link(template)} data-template={template} target="_blank" rel="noopener">{name}<svg width="21" height="21" viewBox="0 0 21 21" aria-hidden="true"><path d="M5 16L16 5M7 5h9v9" fill="none" stroke="currentColor" stroke-width="2.4"></path></svg></a></li>)}</ul>
     </div>
     <div class="cards">

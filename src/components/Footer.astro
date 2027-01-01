@@ -2,7 +2,7 @@
 import { langs, languages, type Lang } from '../lib/i18n';
 import { stats, texts } from '../lib/data';
 import { date } from '../lib/format';
-import { homePath, namesPath, pagePaths, path, reportUrl, repository, timelinePath, type Page } from '../lib/paths';
+import { actPath, homePath, namesPath, pagePaths, path, reportUrl, repository, timelinePath, type Page } from '../lib/paths';
 import { cross } from '../lib/stitch';
 import Stitch from './Stitch.astro';
 
@@ -20,7 +20,7 @@ const site = [
   [path(timelinePath(lang)), t.nav.history], [`${home}#law`, t.nav.law],
 ];
 const join = [
-  [`${home}#find`, t.nav.find], [`${home}#share`, t.nav.share], [`${home}#embed`, t.footer.embed],
+  [path(actPath(lang)), t.nav.act], [`${home}#find`, t.nav.find], [`${home}#share`, t.nav.share], [`${home}#embed`, t.footer.embed],
   [repository, 'GitHub'], [reportUrl, t.footer.report],
 ];
 const sources = [

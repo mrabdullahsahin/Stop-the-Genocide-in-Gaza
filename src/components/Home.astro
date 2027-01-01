@@ -15,6 +15,7 @@ import LandMap from './LandMap.astro';
 import Destruction from './Destruction.astro';
 import History from './History.astro';
 import Law from './Law.astro';
+import ActIntro from './ActIntro.astro';
 import Share from './Share.astro';
 import Embed from './Embed.astro';
 interface Props { lang: Lang }
@@ -43,7 +44,8 @@ const jsonLd = {
     <Destruction lang={lang} />
     <History lang={lang} />
     <Law lang={lang} />
-    <Share lang={lang} />
+    <ActIntro lang={lang} />
+    <Share lang={lang} search />
     <Embed lang={lang} />
   </main>
   <Footer lang={lang} page="home" />

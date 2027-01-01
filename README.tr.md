@@ -6,6 +6,8 @@
 
 Tatreez, Filistin'in nakışı. Burada her ilmek bir insan: kırmızılar çocuk, siyahlar yetişkin, yeşiller 14 Mayıs 1948'den önce doğanlar. Kumaşta gezin, kendi adını ara, o adı taşıyan kaç kişinin öldürüldüğünü gör. Listedeki herkesi adı, yaşı ve cinsiyetiyle tek bir sayfada okuyabilir, arayabilir ve süzebilirsin.
 
+[Harekete geç](https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/tr/act/) sayfası soykırımın ne demek olduğunu, boykotun bugüne kadarki etkisini kaynaklarıyla ve yapabileceğin altı şeyi anlatıyor.
+
 ## Çalıştır
 
 Node 22.23.4 veya üstü, paylaşım görselleri için de Chrome gerekiyor.
