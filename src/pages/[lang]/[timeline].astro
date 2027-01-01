@@ -41,7 +41,7 @@ const jsonLd = {
       <section id={`era-${i}`} class:list={['era', { dark: i === eras.length - 1 }]} data-era={i}>
         <div class="wrap golden">
           <div><div class="name"><h2 class="h2">{e.name}</h2><p><span dir="ltr">{e.years}</span></p></div></div>
-          <EventList events={e.events} sourceLabel={t.history.source} figures />
+          <EventList events={e.events} sourceLabel={t.history.source} />
         </div>
       </section>
     ))}

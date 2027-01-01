@@ -128,7 +128,7 @@ interface EventRecord {
 export const eventRecords = eventsJson as unknown as EventRecord[];
 
 export interface TimelineEvent {
-  id: string; era: number; date: string; title: string; body: string; sources: SourceLink[];
+  id: string; era: number; year: number; date: string; title: string; body: string; sources: SourceLink[];
   figure?: { text: string; label: string; stitches: number };
 }
 
@@ -139,6 +139,7 @@ export function timeline(lang: Lang): TimelineEvent[] {
     return {
       id: e.id,
       era: e.era,
+      year: Number(e.date.slice(0, 4)),
       date: e.precision === 'long-ago' ? t.history.longAgo : date(e.date, lang, e.precision),
       title: fill(e.text[lang].title, lang),
       body: fill(e.text[lang].body, lang),
@@ -154,16 +155,19 @@ export function timeline(lang: Lang): TimelineEvent[] {
   });
 }
 
-/** One stitch per year since 1917, in rows of ten. Years with an event are sewn. */
-export function yearStrip() {
+/** Every year since 1917. Years with an event are sewn. */
+export function years() {
   const last = Number(stats.totals.date.slice(0, 4));
   const documented = new Set([...eventRecords.map((e) => Number(e.date.slice(0, 4))), last]);
+  return Array.from({ length: last - 1917 + 1 }, (_, i) => ({ year: 1917 + i, sewn: documented.has(1917 + i) }));
+}
+
+/** The same years as stitches, in rows of ten. */
+export function yearStrip() {
+  const all = years();
   const decades: { start: number; years: { x: number; sewn: boolean }[] }[] = [];
-  for (let start = 1917; start <= last; start += 10) {
-    decades.push({
-      start,
-      years: Array.from({ length: Math.min(10, last - start + 1) }, (_, i) => ({ x: i * 10, sewn: documented.has(start + i) })),
-    });
+  for (let i = 0; i < all.length; i += 10) {
+    decades.push({ start: all[i].year, years: all.slice(i, i + 10).map(({ sewn }, x) => ({ x: x * 10, sewn })) });
   }
   return decades;
 }

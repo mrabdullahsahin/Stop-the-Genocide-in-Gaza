@@ -3,23 +3,23 @@ import type { TimelineEvent } from '../lib/data';
 import { grid } from '../lib/stitch';
 import Sources from './Sources.astro';
 
-interface Props { events: TimelineEvent[]; sourceLabel: string; figures?: boolean }
-const { events, sourceLabel, figures = false } = Astro.props;
+interface Props { events: TimelineEvent[]; sourceLabel: string }
+const { events, sourceLabel } = Astro.props;
 ---
 <ol class="events">
   {events.map((e) => {
     const g = e.figure?.stitches ? grid(e.figure.stitches, 50, 10, 2.2, () => true) : null;
     const columns = Math.min(50, e.figure?.stitches ?? 0);
     return (
-      <li id={figures ? e.id : undefined} data-sew>
+      <li id={e.id} data-sew>
         <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="#CE1126" stroke-width="8" stroke-linecap="round">
           <path class="thread" d="M7 27 27 7"></path><path class="thread" d="m7 7 20 20"></path>
         </svg>
         <div>
           <p class="date">{e.date}</p>
           <h3 class="h3">{e.title}</h3>
-          <p class="measure body">{e.body}</p>
-          {figures && e.figure && (
+          <p class="measure body">{e.body} <Sources list={e.sources} label={sourceLabel} /></p>
+          {e.figure && (
             <div class="count">
               <p><span class="figure">{e.figure.text}</span> <strong>{e.figure.label}</strong></p>
               {g && (
@@ -29,7 +29,6 @@ const { events, sourceLabel, figures = false } = Astro.props;
               )}
             </div>
           )}
-          <Sources list={e.sources} label={sourceLabel} />
         </div>
       </li>
     );
