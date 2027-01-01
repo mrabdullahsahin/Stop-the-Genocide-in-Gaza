@@ -39,6 +39,7 @@
     "unnamed": "El nombre aún no está en la lista",
     "aged": "{age} años",
     "infant": "Menos de un año",
+    "craft": "Tatreez, bordado palestino",
     "drag": "Arrastra para moverte entre los nombres"
   },
   "search": {
@@ -54,6 +55,12 @@
     "share": "Compartir este nombre",
     "copied": "Texto copiado",
     "copyFailed": "No se pudo copiar"
+  },
+  "why": {
+    "title": "¿Por qué un bordado?",
+    "text1": "El tatreez es el punto de cruz que las palestinas bordan en sus vestidos. Sus colores y dibujos decían de qué región venía una mujer. En 2021 la UNESCO lo incluyó en la lista del patrimonio cultural de la humanidad.",
+    "text2": "Así se llora ya a las personas muertas en Gaza. En 2023 la artista Maya Amer usó estas puntadas para mostrar a las más de 8.000 personas muertas hasta entonces. En Míchigan un grupo se reúne cada semana para bordar una puntada por cada persona muerta.",
+    "text3": "Esta tela hace lo mismo: cada puntada es una persona."
   },
   "undercount": {
     "title": "Es probable que la cifra real sea mayor.",

@@ -39,6 +39,7 @@
     "unnamed": "Name not on the list yet",
     "aged": "Aged {age}",
     "infant": "Not yet one year old",
+    "craft": "Tatreez, Palestinian embroidery",
     "drag": "Drag to move among the names"
   },
   "search": {
@@ -54,6 +55,12 @@
     "share": "Share this name",
     "copied": "Text copied",
     "copyFailed": "Could not copy"
+  },
+  "why": {
+    "title": "Why embroidery?",
+    "text1": "Tatreez is the cross-stitch Palestinian women sew onto their dresses. Its colours and patterns told where a woman came from. In 2021 UNESCO added it to the list of humanity’s cultural heritage.",
+    "text2": "The people killed in Gaza are already being mourned this way. In 2023 the artist Maya Amer used its stitches to show the more than 8,000 people killed by then. In Michigan a group meets every week to sew a stitch for each person killed.",
+    "text3": "This cloth does the same: every stitch is a person."
   },
   "undercount": {
     "title": "The real number is probably higher.",

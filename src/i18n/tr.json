@@ -39,6 +39,7 @@
     "unnamed": "Adı henüz listede yok",
     "aged": "{age} yaşında",
     "infant": "Bir yaşına girmemişti",
+    "craft": "Tatreez, Filistin nakışı",
     "drag": "Sürükle, isimler arasında gez"
   },
   "search": {
@@ -54,6 +55,12 @@
     "share": "Bu adı paylaş",
     "copied": "Metin kopyalandı",
     "copyFailed": "Kopyalanamadı"
+  },
+  "why": {
+    "title": "Neden nakış?",
+    "text1": "Tatreez, Filistinli kadınların elbiselerine işlediği çarpı işi. Renk ve desen, kadının hangi bölgeden geldiğini anlatırdı. UNESCO 2021’de insanlığın kültürel mirası listesine aldı.",
+    "text2": "Gazze’de öldürülenler zaten bu nakışla anılıyor. Sanatçı Maya Amer, 2023’te o güne dek öldürülen 8.000’den fazla kişiyi bu nakışın ilmekleriyle gösterdi. Michigan’da bir grup her hafta buluşup öldürülen her kişi için bir ilmek işliyor.",
+    "text3": "Bu kumaş da aynı şeyi yapıyor: her ilmek bir insan."
   },
   "undercount": {
     "title": "Gerçek sayı büyük olasılıkla daha yüksek.",

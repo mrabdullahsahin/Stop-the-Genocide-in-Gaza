@@ -39,6 +39,7 @@
     "unnamed": "Nom pas encore sur la liste",
     "aged": "{age} ans",
     "infant": "Moins d’un an",
+    "craft": "Tatreez, broderie palestinienne",
     "drag": "Fais glisser pour parcourir les noms"
   },
   "search": {
@@ -54,6 +55,12 @@
     "share": "Partager ce prénom",
     "copied": "Texte copié",
     "copyFailed": "Échec de la copie"
+  },
+  "why": {
+    "title": "Pourquoi la broderie ?",
+    "text1": "Le tatreez est le point de croix que les Palestiniennes brodent sur leurs robes. Ses couleurs et ses motifs disaient de quelle région venait une femme. L’UNESCO l’a inscrit en 2021 au patrimoine culturel de l’humanité.",
+    "text2": "C’est déjà ainsi que l’on pleure les morts de Gaza. En 2023, l’artiste Maya Amer a utilisé ces points pour montrer les plus de 8 000 personnes tuées jusque-là. Dans le Michigan, un groupe se réunit chaque semaine pour broder un point par personne tuée.",
+    "text3": "Ce tissu fait la même chose : chaque point est une personne."
   },
   "undercount": {
     "title": "Le vrai bilan est sans doute plus lourd.",

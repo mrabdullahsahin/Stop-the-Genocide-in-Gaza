@@ -39,6 +39,7 @@
     "unnamed": "Name steht noch nicht auf der Liste",
     "aged": "{age} Jahre alt",
     "infant": "Kein Jahr alt",
+    "craft": "Tatreez, palästinensische Stickerei",
     "drag": "Ziehen, um dich zwischen den Namen zu bewegen"
   },
   "search": {
@@ -54,6 +55,12 @@
     "share": "Diesen Namen teilen",
     "copied": "Text kopiert",
     "copyFailed": "Kopieren fehlgeschlagen"
+  },
+  "why": {
+    "title": "Warum Stickerei?",
+    "text1": "Tatreez ist der Kreuzstich, mit dem palästinensische Frauen ihre Kleider besticken. Farben und Muster verrieten, aus welcher Gegend eine Frau kam. 2021 nahm die UNESCO ihn in die Liste des Kulturerbes der Menschheit auf.",
+    "text2": "Um die Getöteten von Gaza wird längst auf diese Weise getrauert. 2023 zeigte die Künstlerin Maya Amer mit diesen Stichen die mehr als 8.000 Menschen, die bis dahin getötet worden waren. In Michigan trifft sich jede Woche eine Gruppe und stickt für jeden getöteten Menschen einen Stich.",
+    "text3": "Dieses Tuch tut dasselbe: Jeder Stich ist ein Mensch."
   },
   "undercount": {
     "title": "Die wahre Zahl liegt wahrscheinlich höher.",

@@ -7,6 +7,7 @@ import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
 import Footer from './Footer.astro';
 import Cloth from './Cloth.astro';
+import Why from './Why.astro';
 import Undercount from './Undercount.astro';
 import Ceasefire from './Ceasefire.astro';
 import LandMap from './LandMap.astro';
@@ -29,10 +30,11 @@ const jsonLd = {
 ---
 <Base lang={lang} title={t.seo.homeTitle} description={t.seo.homeDescription} alternates={homePath} image={`share/${lang}/home.jpg`} jsonLd={jsonLd}>
   <slot name="head" slot="head" />
-  <a class="skip" href="#undercount">{t.site.skip}</a>
+  <a class="skip" href="#why">{t.site.skip}</a>
   <Header lang={lang} page="home" />
   <main dir={dir(lang)}>
     <Cloth lang={lang} />
+    <Why lang={lang} />
     <Undercount lang={lang} />
     <Ceasefire lang={lang} />
     <LandMap lang={lang} />

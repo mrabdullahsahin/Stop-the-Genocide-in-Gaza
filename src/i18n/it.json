@@ -39,6 +39,7 @@
     "unnamed": "Nome non ancora nella lista",
     "aged": "{age} anni",
     "infant": "Meno di un anno",
+    "craft": "Tatreez, ricamo palestinese",
     "drag": "Trascina per muoverti tra i nomi"
   },
   "search": {
@@ -54,6 +55,12 @@
     "share": "Condividi questo nome",
     "copied": "Testo copiato",
     "copyFailed": "Copia non riuscita"
+  },
+  "why": {
+    "title": "Perché il ricamo?",
+    "text1": "Il tatreez è il punto croce che le donne palestinesi ricamano sui loro abiti. Colori e motivi dicevano da quale zona veniva una donna. Nel 2021 l’UNESCO lo ha inserito nella lista del patrimonio culturale dell’umanità.",
+    "text2": "Le persone uccise a Gaza vengono già piante così. Nel 2023 l’artista Maya Amer ha usato questi punti per mostrare le oltre 8.000 persone uccise fino ad allora. In Michigan un gruppo si ritrova ogni settimana per ricamare un punto per ogni persona uccisa.",
+    "text3": "Questa stoffa fa lo stesso: ogni punto è una persona."
   },
   "undercount": {
     "title": "Il numero reale è probabilmente più alto.",

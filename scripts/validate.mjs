@@ -34,7 +34,7 @@ const checkSources = (list, where) => {
   for (const s of list ?? []) {
     check(s.org, `${where}: source without an organisation`);
     if (s.url) check(/^https:\/\//.test(s.url), `${where}: ${s.url} is not an https address`);
-    if (/^[A-Z]{2,5}$/.test(s.org) && !['AP', 'AFP', 'LSHTM'].includes(s.org)) check(organisations.has(s.org), `${where}: organisation ${s.org} has no name in src/i18n`);
+    if (/^[A-Z]{2,5}$/.test(s.org) && !['AP', 'AFP', 'LSHTM', 'NPR'].includes(s.org)) check(organisations.has(s.org), `${where}: organisation ${s.org} has no name in src/i18n`);
   }
 };
 const ids = new Set();

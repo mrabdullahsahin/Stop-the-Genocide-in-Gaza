@@ -39,6 +39,7 @@
     "unnamed": "Namanya belum ada di daftar",
     "aged": "{age} tahun",
     "infant": "Belum genap setahun",
+    "craft": "Tatreez, sulaman Palestina",
     "drag": "Geser untuk menjelajahi nama-nama"
   },
   "search": {
@@ -54,6 +55,12 @@
     "share": "Bagikan nama ini",
     "copied": "Teks disalin",
     "copyFailed": "Gagal menyalin"
+  },
+  "why": {
+    "title": "Mengapa sulaman?",
+    "text1": "Tatreez adalah tusuk silang yang disulam perempuan Palestina pada gaun mereka. Warna dan motifnya menunjukkan asal daerah seorang perempuan. Pada 2021 UNESCO memasukkannya ke daftar warisan budaya umat manusia.",
+    "text2": "Mereka yang dibunuh di Gaza sudah dikenang dengan cara ini. Pada 2023 seniman Maya Amer memakai jahitan ini untuk menunjukkan lebih dari 8.000 orang yang telah dibunuh saat itu. Di Michigan, sebuah kelompok berkumpul tiap minggu untuk menyulam satu jahitan bagi setiap orang yang dibunuh.",
+    "text3": "Kain ini melakukan hal yang sama: setiap jahitan adalah satu orang."
   },
   "undercount": {
     "title": "Angka sebenarnya kemungkinan lebih tinggi.",

@@ -25,6 +25,7 @@ const steps = [t.cloth.title, t.cloth.namesTitle, ...counted.map(([value, title]
   <div class="stage" data-stage data-step="0">
     <div class="panels">
       <div class="panel open">
+        <p class="craft">{t.cloth.craft}</p>
         <h1 class="h1">{t.cloth.title}</h1>
         <p class="text">{t.cloth.intro}</p>
         <div class="focus">
@@ -83,6 +84,7 @@ const steps = [t.cloth.title, t.cloth.namesTitle, ...counted.map(([value, title]
   .panel > * { flex-shrink: 0; }
   .panel.after { transform: translateY(21px); }
   .panel.open { opacity: 1; visibility: visible; transform: none; filter: none; transition: opacity 420ms var(--ease-out) 120ms, transform 520ms var(--ease-out) 120ms, filter 420ms ease 120ms, visibility 0s; }
+  .craft { font-weight: 700; color: var(--red); }
   .text { max-width: 40ch; }
   .number { font: 900 clamp(55px, 7.6vw, 116px) / 0.92 var(--display); letter-spacing: -0.04em; }
   .focus .latin { font-weight: 800; font-size: 21px; line-height: 1.35; text-align: start; }
