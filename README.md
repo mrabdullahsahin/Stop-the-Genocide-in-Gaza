@@ -68,4 +68,4 @@ Correct a figure, improve a translation, add a source: [CONTRIBUTING.md](CONTRIB
 
 ## Licence
 
-Code: [MIT](LICENSE). Texts and translations in `src/i18n` and `data`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figures and names belong to the sources named on the site. The fonts Kufam and Albert Sans are under the SIL Open Font License.
+Code: [MIT](LICENSE). Texts and translations in `src/i18n` and `data`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figures and names belong to the sources named on the site. The fonts Archivo and Noto Kufi Arabic are under the SIL Open Font License.
