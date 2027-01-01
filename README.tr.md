@@ -1,4 +1,4 @@
-# Tanık Ol
+# StopGenocideinGAZA
 
 **Tek bir kumaş. Gazze'de öldürülen her insan için bir ilmek.**
 

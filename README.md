@@ -1,6 +1,6 @@
 <div align="center">
 
-# Bear Witness
+# StopGenocideinGAZA
 
 **One cloth. One stitch for every person killed in Gaza.**
 
@@ -27,7 +27,7 @@ Tatreez is the embroidery of Palestine. Here every stitch is a person: red for c
 Six pieces, from a full cloth to a small badge. Pick one [on the site](https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/en/#embed) and copy the code. For example a strip for the top of every page:
 
 ```html
-<iframe src="https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/en/embed/banner/" title="Bear witness for Gaza" loading="lazy" style="border:0;display:block;width:100%;height:55px"></iframe>
+<iframe src="https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/en/embed/banner/" title="StopGenocideinGAZA" loading="lazy" style="border:0;display:block;width:100%;height:55px"></iframe>
 ```
 
 ## Where the figures come from

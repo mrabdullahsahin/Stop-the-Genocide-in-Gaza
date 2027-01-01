@@ -86,6 +86,9 @@ const held = mapCells.filter((c) => !c[4]);
   :global([dir='rtl']) .side { padding: 26px 26px 26px 13px; }
   .number { font: 900 49px/0.92 var(--display); letter-spacing: -0.04em; }
   .side .small { margin-top: 5px; }
+  .cloth .brand { gap: 6px; }
+  .cloth .brand :global(svg) { width: 21px; height: 21px; }
+  .cloth .brand span { font-size: 14px; }
   .find { display: flex; align-items: center; justify-content: center; background: var(--red); color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; text-align: center; line-height: 1.2; }
   .cloth img { width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 50% 100%; }
 
@@ -105,6 +108,7 @@ const held = mapCells.filter((c) => !c[4]);
   .name button { padding: 0 17px; border: 0; background: #fff; color: var(--ink); font: 700 15px/1 var(--body); cursor: pointer; white-space: nowrap; }
 
   .map { max-width: 377px; height: 610px; padding: 26px; background: #fff; display: flex; flex-direction: column; justify-content: space-between; gap: 13px; overflow: hidden; }
+  .map .bottom { flex-direction: column; align-items: flex-start; gap: 0; }
   .map svg[role] { width: 100%; height: 340px; }
   .unpicked { opacity: 0; animation: unpick 1.6s ease backwards; }
   @keyframes unpick { from, 60% { opacity: 1; } }
@@ -112,7 +116,7 @@ const held = mapCells.filter((c) => !c[4]);
   .area span { font-size: 24px; letter-spacing: 0; }
 
   @media (max-width: 759px) { .banner span { display: none; } .banner div { font-size: 14px; } }
-  @media (max-width: 479px) {
+  @media (max-width: 599px) {
     .cloth { grid-template-columns: minmax(0, 1fr); grid-template-rows: 110px minmax(0, 1fr); }
     .cloth .side, :global([dir='rtl']) .cloth .side { order: 2; padding: 13px 21px 21px; }
   }

@@ -15,7 +15,7 @@ const links = [
 ---
 <header class="site-header">
   <nav class="wrap" aria-label={t.site.name}>
-    <a class="brand" href={page === 'home' ? '#cloth' : path(homePath(lang))}><Stitch /><span class="display">{t.site.name}</span></a>
+    <a class="brand" href={page === 'home' ? '#cloth' : path(homePath(lang))}><Stitch /><span class="display" dir="ltr">StopGenocide<wbr />inGAZA</span></a>
     <div class="right">
       {links.map(([href, label]) => <a class="link" href={href}>{label}</a>)}
       <label class="language">
@@ -51,13 +51,25 @@ const links = [
     .share:hover { background: var(--red-dark); }
     .language:hover { background: var(--ink); color: #fff; }
   }
-  @media (max-width: 1320px) { .link { display: none; } }
+  @media (max-width: 1380px) { .link { display: none; } }
   @media (max-width: 860px) {
     nav, .right { gap: 10px; }
     .brand { gap: 8px; }
     .brand :global(svg) { width: 26px; height: 26px; }
-    .brand span { font-size: clamp(17px, 4.6vw, 24px); }
+    .brand span { font-size: clamp(14px, 3.9vw, 24px); }
     .share, .language { padding: 0 11px; }
     .language { gap: 5px; }
+  }
+  @media (max-width: 480px) {
+    /* The long name takes two lines so that the buttons keep their size. */
+    nav, .right { gap: 8px; }
+    .brand { gap: 6px; }
+    .brand span { width: min-content; font-size: 16px; line-height: 1.05; white-space: normal; }
+    :global([dir='rtl']) .brand span { text-align: right; }
+    .share, .language { padding: 0 9px; font-size: 15px; }
+  }
+  @media (max-width: 350px) {
+    .brand :global(svg) { display: none; }
+    .share, .language { padding: 0 7px; font-size: 14px; }
   }
 </style>

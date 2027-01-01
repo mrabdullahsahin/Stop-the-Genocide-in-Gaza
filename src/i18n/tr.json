@@ -1,6 +1,6 @@
 {
   "seo": {
-    "homeTitle": "Tanık Ol: Her ilmek bir isim",
+    "homeTitle": "StopGenocideinGAZA: Her ilmek bir isim",
     "homeDescription": "Gazze’de {total} kişi öldürüldü. Tek bir kumaş, her biri için bir ilmek. Kendi adını kumaşta bul, kaynakları oku, paylaş.",
     "timelineTitle": "Filistin, yıl yıl: kaynaklı zaman çizelgesi",
     "timelineDescription": "Gazze’nin ilk yerleşiminden bugüne Filistin’in zaman çizelgesi. Her olayın altında kaynağı var, sekiz dilde.",
@@ -8,7 +8,7 @@
     "namesDescription": "Gazze Sağlık Bakanlığı listesinden, Gazze’de öldürülen {namedRecords} kişinin adı ve yaşı. Oku, ara, süz."
   },
   "site": {
-    "name": "Tanık Ol",
+    "name": "StopGenocideinGAZA",
     "tagline": "Her ilmek bir isim.",
     "language": "Dil",
     "notFound": "Böyle bir sayfa yok.",
@@ -187,8 +187,8 @@
     "text": "Kumaşı bir kişiye daha göster. Yukarıda bir ad aradıysan, paylaşım metni o adla hazırlanır.",
     "copy": "Metni ve bağlantıyı kopyala",
     "copied": "Kopyalandı",
-    "messageName": "Gazze’de {name} adını taşıyan {count} kişi öldürüldü. Her ilmek bir isim. #TanıkOl",
-    "messageTotal": "Gazze’de {total} kişi öldürüldü. Her ilmek bir isim. #TanıkOl",
+    "messageName": "Gazze’de {name} adını taşıyan {count} kişi öldürüldü. Her ilmek bir isim. #StopGenocideinGAZA",
+    "messageTotal": "Gazze’de {total} kişi öldürüldü. Her ilmek bir isim. #StopGenocideinGAZA",
     "download": "İndir"
   },
   "embed": {
@@ -210,7 +210,7 @@
     "inCorner": "Sayfanın sağ alt köşesinde, kaydırırken de durur.",
     "copy": "Kodu kopyala",
     "copyFailed": "Kopyalanamadı, kodu elle seç",
-    "callToAction": "Gazze için tanık ol"
+    "callToAction": "StopGenocideinGAZA"
   },
   "widget": {
     "people": "kişi öldürüldü. Kumaşta her biri bir ilmek.",
@@ -218,7 +218,7 @@
     "find": "Adını kumaşta bul",
     "banner": "Gazze’de {total} kişi öldürüldü.",
     "bannerExtra": "Her ilmek bir isim.",
-    "witness": "Tanık ol",
+    "witness": "StopGenocideinGAZA",
     "today": "Bugünün ismi",
     "another": "Bir isim daha",
     "oneOf": "Gazze’de öldürülen {children} çocuktan biri",

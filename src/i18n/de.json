@@ -1,6 +1,6 @@
 {
   "seo": {
-    "homeTitle": "Sei Zeuge: Jeder Stich ein Name",
+    "homeTitle": "StopGenocideinGAZA: Jeder Stich ein Name",
     "homeDescription": "In Gaza wurden {total} Menschen getötet. Ein Tuch, ein Stich für jeden von ihnen. Finde deinen Namen darin, lies die Quellen und teile es.",
     "timelineTitle": "Palästina, Jahr für Jahr: Chronik mit Quellen",
     "timelineDescription": "Von der ersten Siedlung in Gaza bis heute: eine Chronik Palästinas mit einer Quelle unter jedem Ereignis, in acht Sprachen.",
@@ -8,7 +8,7 @@
     "namesDescription": "Namen und Alter von {namedRecords} in Gaza getöteten Menschen, aus der Liste des Gesundheitsministeriums in Gaza. Lesen, suchen, filtern."
   },
   "site": {
-    "name": "Sei Zeuge",
+    "name": "StopGenocideinGAZA",
     "tagline": "Jeder Stich ein Name.",
     "language": "Sprache",
     "notFound": "Diese Seite gibt es nicht.",
@@ -187,8 +187,8 @@
     "text": "Zeig das Tuch einem weiteren Menschen. Wenn du oben einen Namen gesucht hast, wird dein Beitrag um ihn herum geschrieben.",
     "copy": "Text und Link kopieren",
     "copied": "Kopiert",
-    "messageName": "In Gaza wurden {count} Menschen mit dem Namen {name} getötet. Jeder Stich ein Name. #SeiZeuge",
-    "messageTotal": "In Gaza wurden {total} Menschen getötet. Jeder Stich ein Name. #SeiZeuge",
+    "messageName": "In Gaza wurden {count} Menschen mit dem Namen {name} getötet. Jeder Stich ein Name. #StopGenocideinGAZA",
+    "messageTotal": "In Gaza wurden {total} Menschen getötet. Jeder Stich ein Name. #StopGenocideinGAZA",
     "download": "Herunterladen"
   },
   "embed": {
@@ -210,7 +210,7 @@
     "inCorner": "Bleibt beim Scrollen unten rechts stehen.",
     "copy": "Code kopieren",
     "copyFailed": "Kopieren fehlgeschlagen, bitte von Hand markieren",
-    "callToAction": "Sei Zeuge für Gaza"
+    "callToAction": "StopGenocideinGAZA"
   },
   "widget": {
     "people": "Menschen in Gaza getötet. Jeder ist ein Stich in diesem Tuch.",
@@ -218,7 +218,7 @@
     "find": "Finde deinen Namen",
     "banner": "{total} Menschen in Gaza getötet.",
     "bannerExtra": "Jeder Stich ein Name.",
-    "witness": "Sei Zeuge",
+    "witness": "StopGenocideinGAZA",
     "today": "Der Name von heute",
     "another": "Noch ein Name",
     "oneOf": "Eines von {children} getöteten Kindern in Gaza",

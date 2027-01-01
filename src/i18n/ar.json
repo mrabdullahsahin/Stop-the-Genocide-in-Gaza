@@ -1,6 +1,6 @@
 {
   "seo": {
-    "homeTitle": "كن شاهدًا: كل غرزة اسم",
+    "homeTitle": "StopGenocideinGAZA: كل غرزة اسم",
     "homeDescription": "قُتل في غزة {total} إنسان. قماش واحد وغرزة لكل واحد منهم. ابحث عن اسمك فيه واقرأ المصادر وشاركه.",
     "timelineTitle": "فلسطين، عامًا بعد عام: خط زمني موثّق",
     "timelineDescription": "خط زمني لفلسطين من أول استيطان في غزة حتى اليوم، وتحت كل حدث مصدره، بثماني لغات.",
@@ -8,7 +8,7 @@
     "namesDescription": "أسماء وأعمار {namedRecords} شخصًا قُتلوا في غزة، من قائمة وزارة الصحة في غزة. اقرأ وابحث ورشّح."
   },
   "site": {
-    "name": "كن شاهدًا",
+    "name": "StopGenocideinGAZA",
     "tagline": "كل غرزة اسم.",
     "language": "اللغة",
     "notFound": "هذه الصفحة غير موجودة.",
@@ -187,8 +187,8 @@
     "text": "أرِ القماش لشخص آخر. إن بحثت عن اسم أعلاه فسيُكتب منشورك حوله.",
     "copy": "انسخ النص والرابط",
     "copied": "نُسخ",
-    "messageName": "عدد من قُتلوا في غزة واسمهم {name}: {count}. كل غرزة اسم. #كن_شاهدًا",
-    "messageTotal": "عدد القتلى في غزة: {total}. كل غرزة اسم. #كن_شاهدًا",
+    "messageName": "عدد من قُتلوا في غزة واسمهم {name}: {count}. كل غرزة اسم. #StopGenocideinGAZA",
+    "messageTotal": "عدد القتلى في غزة: {total}. كل غرزة اسم. #StopGenocideinGAZA",
     "download": "تنزيل"
   },
   "embed": {
@@ -210,7 +210,7 @@
     "inCorner": "تبقى في الزاوية اليمنى السفلى أثناء التمرير.",
     "copy": "انسخ الشيفرة",
     "copyFailed": "تعذّر النسخ، حدّد الشيفرة يدويًا",
-    "callToAction": "كن شاهدًا على غزة"
+    "callToAction": "StopGenocideinGAZA"
   },
   "widget": {
     "people": "قُتلوا في غزة. لكل واحد منهم غرزة في هذا القماش.",
@@ -218,7 +218,7 @@
     "find": "ابحث عن اسمك",
     "banner": "عدد القتلى في غزة: {total}.",
     "bannerExtra": "كل غرزة اسم.",
-    "witness": "كن شاهدًا",
+    "witness": "StopGenocideinGAZA",
     "today": "اسم اليوم",
     "another": "اسم آخر",
     "oneOf": "من بين {children} طفلًا قُتلوا في غزة",

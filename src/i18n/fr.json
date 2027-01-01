@@ -1,6 +1,6 @@
 {
   "seo": {
-    "homeTitle": "Sois témoin : Chaque point est un nom",
+    "homeTitle": "StopGenocideinGAZA : Chaque point est un nom",
     "homeDescription": "{total} personnes ont été tuées à Gaza. Un seul tissu, un point pour chacune. Trouve ton prénom, lis les sources et partage.",
     "timelineTitle": "La Palestine, année par année : chronologie sourcée",
     "timelineDescription": "Du premier peuplement de Gaza à aujourd’hui : une chronologie de la Palestine avec une source sous chaque événement, en huit langues.",
@@ -8,7 +8,7 @@
     "namesDescription": "Noms et âges de {namedRecords} personnes tuées à Gaza, d’après la liste du ministère de la Santé de Gaza. À lire, chercher et filtrer."
   },
   "site": {
-    "name": "Sois témoin",
+    "name": "StopGenocideinGAZA",
     "tagline": "Chaque point est un nom.",
     "language": "Langue",
     "notFound": "Cette page n’existe pas.",
@@ -187,8 +187,8 @@
     "text": "Montre le tissu à une personne de plus. Si tu as cherché un prénom plus haut, ton message sera écrit autour de lui.",
     "copy": "Copier le texte et le lien",
     "copied": "Copié",
-    "messageName": "{count} personnes prénommées {name} ont été tuées à Gaza. Chaque point est un nom. #SoisTémoin",
-    "messageTotal": "{total} personnes ont été tuées à Gaza. Chaque point est un nom. #SoisTémoin",
+    "messageName": "{count} personnes prénommées {name} ont été tuées à Gaza. Chaque point est un nom. #StopGenocideinGAZA",
+    "messageTotal": "{total} personnes ont été tuées à Gaza. Chaque point est un nom. #StopGenocideinGAZA",
     "download": "Télécharger"
   },
   "embed": {
@@ -210,7 +210,7 @@
     "inCorner": "Reste en bas à droite pendant le défilement.",
     "copy": "Copier le code",
     "copyFailed": "Échec de la copie, sélectionne le code à la main",
-    "callToAction": "Sois témoin pour Gaza"
+    "callToAction": "StopGenocideinGAZA"
   },
   "widget": {
     "people": "personnes tuées à Gaza. Chacune est un point de ce tissu.",
@@ -218,7 +218,7 @@
     "find": "Trouve ton prénom",
     "banner": "{total} personnes tuées à Gaza.",
     "bannerExtra": "Chaque point est un nom.",
-    "witness": "Sois témoin",
+    "witness": "StopGenocideinGAZA",
     "today": "Le nom du jour",
     "another": "Un autre nom",
     "oneOf": "L’un des {children} enfants tués à Gaza",

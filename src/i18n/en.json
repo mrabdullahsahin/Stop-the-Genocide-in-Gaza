@@ -1,6 +1,6 @@
 {
   "seo": {
-    "homeTitle": "Bear Witness: Every stitch is a name",
+    "homeTitle": "StopGenocideinGAZA: Every stitch is a name",
     "homeDescription": "{total} people have been killed in Gaza. One cloth, one stitch for each of them. Find your own name in it, read the sources and share it.",
     "timelineTitle": "Palestine, year by year: a sourced timeline",
     "timelineDescription": "From Gaza’s first settlement to today: a timeline of Palestine with a source under every event, in eight languages.",
@@ -8,7 +8,7 @@
     "namesDescription": "Read, search and filter the names and ages of {namedRecords} people killed in Gaza, from the list of the Gaza Health Ministry."
   },
   "site": {
-    "name": "Bear Witness",
+    "name": "StopGenocideinGAZA",
     "tagline": "Every stitch is a name.",
     "language": "Language",
     "notFound": "This page does not exist.",
@@ -187,8 +187,8 @@
     "text": "Show the cloth to one more person. If you looked up a name above, your post will be written around it.",
     "copy": "Copy text and link",
     "copied": "Copied",
-    "messageName": "{count} people named {name} have been killed in Gaza. Every stitch is a name. #BearWitness",
-    "messageTotal": "{total} people have been killed in Gaza. Every stitch is a name. #BearWitness",
+    "messageName": "{count} people named {name} have been killed in Gaza. Every stitch is a name. #StopGenocideinGAZA",
+    "messageTotal": "{total} people have been killed in Gaza. Every stitch is a name. #StopGenocideinGAZA",
     "download": "Download"
   },
   "embed": {
@@ -210,7 +210,7 @@
     "inCorner": "Stays in the bottom right corner while the page scrolls.",
     "copy": "Copy code",
     "copyFailed": "Could not copy, select the code by hand",
-    "callToAction": "Bear witness for Gaza"
+    "callToAction": "StopGenocideinGAZA"
   },
   "widget": {
     "people": "people killed in Gaza. Each one is a stitch in this cloth.",
@@ -218,7 +218,7 @@
     "find": "Find your name",
     "banner": "{total} people killed in Gaza.",
     "bannerExtra": "Every stitch is a name.",
-    "witness": "Bear witness",
+    "witness": "StopGenocideinGAZA",
     "today": "Today’s name",
     "another": "Another name",
     "oneOf": "One of {children} children killed in Gaza",

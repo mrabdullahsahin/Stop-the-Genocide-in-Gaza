@@ -1,6 +1,6 @@
 {
   "seo": {
-    "homeTitle": "Jadilah Saksi: Setiap jahitan adalah nama",
+    "homeTitle": "StopGenocideinGAZA: Setiap jahitan adalah nama",
     "homeDescription": "{total} orang telah dibunuh di Gaza. Satu kain, satu jahitan untuk setiap orang. Temukan namamu, baca sumbernya, dan bagikan.",
     "timelineTitle": "Palestina, tahun demi tahun: linimasa bersumber",
     "timelineDescription": "Dari permukiman pertama di Gaza sampai hari ini: linimasa Palestina dengan sumber di bawah setiap peristiwa, dalam delapan bahasa.",
@@ -8,7 +8,7 @@
     "namesDescription": "Nama dan usia {namedRecords} orang yang dibunuh di Gaza, dari daftar Kementerian Kesehatan Gaza. Baca, cari, dan saring."
   },
   "site": {
-    "name": "Jadilah Saksi",
+    "name": "StopGenocideinGAZA",
     "tagline": "Setiap jahitan adalah nama.",
     "language": "Bahasa",
     "notFound": "Halaman ini tidak ada.",
@@ -187,8 +187,8 @@
     "text": "Tunjukkan kain ini kepada satu orang lagi. Jika kamu mencari nama di atas, teks unggahanmu akan memakai nama itu.",
     "copy": "Salin teks dan tautan",
     "copied": "Disalin",
-    "messageName": "{count} orang bernama {name} telah dibunuh di Gaza. Setiap jahitan adalah nama. #JadilahSaksi",
-    "messageTotal": "{total} orang telah dibunuh di Gaza. Setiap jahitan adalah nama. #JadilahSaksi",
+    "messageName": "{count} orang bernama {name} telah dibunuh di Gaza. Setiap jahitan adalah nama. #StopGenocideinGAZA",
+    "messageTotal": "{total} orang telah dibunuh di Gaza. Setiap jahitan adalah nama. #StopGenocideinGAZA",
     "download": "Unduh"
   },
   "embed": {
@@ -210,7 +210,7 @@
     "inCorner": "Tetap di kanan bawah saat halaman digulir.",
     "copy": "Salin kode",
     "copyFailed": "Gagal menyalin, pilih kodenya secara manual",
-    "callToAction": "Jadilah saksi untuk Gaza"
+    "callToAction": "StopGenocideinGAZA"
   },
   "widget": {
     "people": "orang dibunuh di Gaza. Setiap orang adalah satu jahitan di kain ini.",
@@ -218,7 +218,7 @@
     "find": "Cari namamu",
     "banner": "{total} orang dibunuh di Gaza.",
     "bannerExtra": "Setiap jahitan adalah nama.",
-    "witness": "Jadilah saksi",
+    "witness": "StopGenocideinGAZA",
     "today": "Nama hari ini",
     "another": "Nama lain",
     "oneOf": "Satu dari {children} anak yang dibunuh di Gaza",

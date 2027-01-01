@@ -1,6 +1,6 @@
 {
   "seo": {
-    "homeTitle": "Sé testigo: Cada puntada es un nombre",
+    "homeTitle": "StopGenocideinGAZA: Cada puntada es un nombre",
     "homeDescription": "Han matado a {total} personas en Gaza. Una sola tela, una puntada por cada una. Busca tu nombre, lee las fuentes y compártela.",
     "timelineTitle": "Palestina, año por año: cronología con fuentes",
     "timelineDescription": "Del primer asentamiento de Gaza a hoy: una cronología de Palestina con una fuente bajo cada hecho, en ocho idiomas.",
@@ -8,7 +8,7 @@
     "namesDescription": "Nombres y edades de {namedRecords} personas muertas en Gaza, de la lista del Ministerio de Salud de Gaza. Lee, busca y filtra."
   },
   "site": {
-    "name": "Sé testigo",
+    "name": "StopGenocideinGAZA",
     "tagline": "Cada puntada es un nombre.",
     "language": "Idioma",
     "notFound": "Esta página no existe.",
@@ -187,8 +187,8 @@
     "text": "Enseña la tela a una persona más. Si buscaste un nombre arriba, tu mensaje se escribirá en torno a él.",
     "copy": "Copiar texto y enlace",
     "copied": "Copiado",
-    "messageName": "En Gaza han matado a {count} personas llamadas {name}. Cada puntada es un nombre. #SéTestigo",
-    "messageTotal": "En Gaza han matado a {total} personas. Cada puntada es un nombre. #SéTestigo",
+    "messageName": "En Gaza han matado a {count} personas llamadas {name}. Cada puntada es un nombre. #StopGenocideinGAZA",
+    "messageTotal": "En Gaza han matado a {total} personas. Cada puntada es un nombre. #StopGenocideinGAZA",
     "download": "Descargar"
   },
   "embed": {
@@ -210,7 +210,7 @@
     "inCorner": "Se queda abajo a la derecha al desplazarse.",
     "copy": "Copiar código",
     "copyFailed": "No se pudo copiar, selecciona el código a mano",
-    "callToAction": "Sé testigo por Gaza"
+    "callToAction": "StopGenocideinGAZA"
   },
   "widget": {
     "people": "personas muertas en Gaza. Cada una es una puntada de esta tela.",
@@ -218,7 +218,7 @@
     "find": "Busca tu nombre",
     "banner": "{total} personas muertas en Gaza.",
     "bannerExtra": "Cada puntada es un nombre.",
-    "witness": "Sé testigo",
+    "witness": "StopGenocideinGAZA",
     "today": "El nombre de hoy",
     "another": "Otro nombre",
     "oneOf": "De los {children} niños muertos en Gaza",
