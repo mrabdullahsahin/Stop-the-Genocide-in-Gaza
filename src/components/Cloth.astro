@@ -83,7 +83,7 @@ const counted = [
   .focus .latin { font-weight: 800; font-size: 21px; line-height: 1.35; text-align: start; }
   .focus .ar { font-weight: 500; font-size: 19px; line-height: 1.5; }
   .focus p[dir] { text-align: left; }
-  [dir='rtl'] .focus p[dir] { text-align: right; }
+  :global([dir='rtl']) .focus p[dir] { text-align: right; }
   .actions, .chips { display: flex; flex-wrap: wrap; gap: 13px; }
   .chips { gap: 8px; }
   form { --gap: 8px; }
@@ -99,7 +99,7 @@ const counted = [
   .tip { position: absolute; left: 0; top: 0; z-index: 3; display: flex; flex-direction: column; max-width: 260px; padding: 8px 13px; background: var(--ink); color: #fff; font-size: 15px; line-height: 1.4; opacity: 0; pointer-events: none; transition: opacity 125ms ease; }
   .tip.shown { opacity: 1; }
   .tip [lang='ar'] { text-align: left; }
-  [dir='rtl'] .tip [lang='ar'] { text-align: right; }
+  :global([dir='rtl']) .tip [lang='ar'] { text-align: right; }
 
   @media (max-height: 760px) and (min-width: 861px) {
     .panel { gap: 13px; padding-block: 21px; }

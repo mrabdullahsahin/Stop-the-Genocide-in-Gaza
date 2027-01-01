@@ -69,8 +69,8 @@ const places: [number, number, string, string][] = [
   [data-period='0'] .cover { clip-path: inset(0 66.667% 0 0); }
   [data-period='1'] .cover { clip-path: inset(0 33.333% 0 33.333%); }
   [data-period='2'] .cover { clip-path: inset(0 0 0 66.667%); }
-  [dir='rtl'] [data-period='0'] .cover { clip-path: inset(0 0 0 66.667%); }
-  [dir='rtl'] [data-period='2'] .cover { clip-path: inset(0 66.667% 0 0); }
+  :global([dir='rtl']) [data-period='0'] .cover { clip-path: inset(0 0 0 66.667%); }
+  :global([dir='rtl']) [data-period='2'] .cover { clip-path: inset(0 66.667% 0 0); }
   .giant { color: var(--green); white-space: nowrap; }
   .giant span { font-size: 0.236em; letter-spacing: 0; }
   .explain { margin-top: 13px; font-weight: 600; font-size: 21px; line-height: 1.382; max-width: 34ch; }

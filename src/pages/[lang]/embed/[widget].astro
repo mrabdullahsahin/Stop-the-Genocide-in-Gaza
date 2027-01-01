@@ -83,7 +83,7 @@ const held = mapCells.filter((c) => !c[4]);
 
   .cloth { max-width: 610px; height: 377px; background: var(--linen); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.618fr); overflow: hidden; }
   .side { padding: 26px 13px 26px 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
-  [dir='rtl'] .side { padding: 26px 26px 26px 13px; }
+  :global([dir='rtl']) .side { padding: 26px 26px 26px 13px; }
   .number { font: 900 49px/0.92 var(--display); letter-spacing: -0.04em; }
   .side .small { margin-top: 5px; }
   .find { display: flex; align-items: center; justify-content: center; background: var(--red); color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; text-align: center; line-height: 1.2; }
@@ -100,7 +100,7 @@ const held = mapCells.filter((c) => !c[4]);
   .first { font: 900 30px/1.15 var(--display); letter-spacing: -0.02em; text-wrap: balance; }
   .second { margin-block: 5px; font: 500 19px/1.5 var(--display); }
   .name p[dir] { text-align: left; }
-  [dir='rtl'] .name p[dir] { text-align: right; }
+  :global([dir='rtl']) .name p[dir] { text-align: right; }
   .name .bottom a { display: flex; align-items: center; max-width: 172px; font-size: 14px; text-underline-offset: 3px; }
   .name button { padding: 0 17px; border: 0; background: #fff; color: var(--ink); font: 700 15px/1 var(--body); cursor: pointer; white-space: nowrap; }
 
@@ -114,6 +114,6 @@ const held = mapCells.filter((c) => !c[4]);
   @media (max-width: 759px) { .banner span { display: none; } .banner div { font-size: 14px; } }
   @media (max-width: 479px) {
     .cloth { grid-template-columns: minmax(0, 1fr); grid-template-rows: 110px minmax(0, 1fr); }
-    .cloth .side, [dir='rtl'] .cloth .side { order: 2; padding: 13px 21px 21px; }
+    .cloth .side, :global([dir='rtl']) .cloth .side { order: 2; padding: 13px 21px 21px; }
   }
 </style>

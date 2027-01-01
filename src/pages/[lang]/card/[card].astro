@@ -57,11 +57,11 @@ const comma = dir(lang) === 'rtl' ? '،' : ',';
   .number { font-family: var(--display); font-weight: 900; line-height: 0.92; letter-spacing: -0.04em; }
   .title, .brand { word-spacing: 0.08em; }
   .title { font-family: var(--display); font-weight: 800; line-height: 1.09; letter-spacing: -0.02em; margin-top: 17px; text-wrap: balance; }
-  [dir='rtl'] .title { letter-spacing: 0; line-height: 1.25; }
+  :global([dir='rtl']) .title { letter-spacing: 0; line-height: 1.25; }
   .foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 34px; font-size: 24px; line-height: 1.4; }
   .foot > p:first-child { max-width: 560px; }
   .brand { display: flex; align-items: center; gap: 13px; font: 900 42px/1.2 var(--display); letter-spacing: -0.02em; white-space: nowrap; }
-  [dir='rtl'] .brand { letter-spacing: 0; }
+  :global([dir='rtl']) .brand { letter-spacing: 0; }
   .one { padding: 0; }
   .one img { width: 1080px; height: 834px; object-fit: cover; object-position: 50% 100%; flex: none; }
   .rest { flex: 1; padding: 34px 89px 72px; display: flex; flex-direction: column; justify-content: space-between; }
