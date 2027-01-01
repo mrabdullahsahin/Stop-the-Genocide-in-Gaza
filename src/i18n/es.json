@@ -206,11 +206,18 @@
     "cornerText": "Abajo a la derecha. Solo HTML.",
     "badge": "Insignia",
     "badgeText": "Para el pie o la firma. Solo HTML.",
-    "atTop": "Se queda en lo más alto de la página.",
+    "atTop": "Pégalo justo después de <body>. Se queda arriba al desplazarse.",
     "inCorner": "Se queda abajo a la derecha al desplazarse.",
     "copy": "Copiar código",
     "copyFailed": "No se pudo copiar, selecciona el código a mano",
-    "callToAction": "StopGenocideinGAZA"
+    "callToAction": "StopGenocideinGAZA",
+    "ribbon": "Cinta bandera",
+    "ribbonText": "En el borde derecho, con los colores de la bandera.",
+    "label": "Etiqueta negra",
+    "labelText": "En el borde derecho, más discreta.",
+    "sash": "Banda de esquina",
+    "sashText": "Cruza la esquina inferior derecha.",
+    "atSide": "Se queda en el borde derecho al desplazarse. Pégalo en cualquier parte de la página."
   },
   "widget": {
     "people": "personas muertas en Gaza. Cada una es una puntada de esta tela.",

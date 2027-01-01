@@ -206,11 +206,18 @@
     "cornerText": "Bottom right corner. Plain HTML.",
     "badge": "Badge",
     "badgeText": "For a footer or signature. Plain HTML.",
-    "atTop": "Sits at the very top of the page.",
+    "atTop": "Paste it right after <body>. It stays at the top while the page scrolls.",
     "inCorner": "Stays in the bottom right corner while the page scrolls.",
     "copy": "Copy code",
     "copyFailed": "Could not copy, select the code by hand",
-    "callToAction": "StopGenocideinGAZA"
+    "callToAction": "StopGenocideinGAZA",
+    "ribbon": "Flag ribbon",
+    "ribbonText": "On the right edge, in the colours of the flag.",
+    "label": "Black label",
+    "labelText": "On the right edge, quieter.",
+    "sash": "Corner sash",
+    "sashText": "Across the bottom right corner.",
+    "atSide": "Stays on the right edge while the page scrolls. Paste it anywhere in the page."
   },
   "widget": {
     "people": "people killed in Gaza. Each one is a stitch in this cloth.",

@@ -15,7 +15,7 @@ export function startEmbed(root: HTMLElement) {
     preview.innerHTML = html.replace(/src="https?:\/\/[^/"]+/, `src="${location.origin}`).replace('position:fixed', 'position:absolute');
     root.querySelectorAll('[data-embed-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.getAttribute('data-embed-lang') === lang)));
     root.querySelectorAll('[data-piece]').forEach((b) => b.setAttribute('aria-pressed', String(b.getAttribute('data-piece') === piece)));
-    root.querySelectorAll<HTMLElement>('[data-hint]').forEach((h) => { h.hidden = h.dataset.hint !== piece; });
+    root.querySelectorAll<HTMLElement>('[data-hint]').forEach((h) => { h.hidden = !h.dataset.hint!.split(' ').includes(piece); });
   };
   root.querySelectorAll('[data-embed-lang]').forEach((b) => b.addEventListener('click', () => { lang = b.getAttribute('data-embed-lang')!; show(); }));
   root.querySelectorAll('[data-piece]').forEach((b) => b.addEventListener('click', () => { piece = b.getAttribute('data-piece')!; show(); }));

@@ -206,11 +206,18 @@
     "cornerText": "Di kanan bawah. Hanya HTML.",
     "badge": "Lencana",
     "badgeText": "Untuk kaki halaman atau tanda tangan. Hanya HTML.",
-    "atTop": "Berada di bagian paling atas halaman.",
+    "atTop": "Tempel tepat setelah <body>. Tetap di atas saat halaman digulir.",
     "inCorner": "Tetap di kanan bawah saat halaman digulir.",
     "copy": "Salin kode",
     "copyFailed": "Gagal menyalin, pilih kodenya secara manual",
-    "callToAction": "StopGenocideinGAZA"
+    "callToAction": "StopGenocideinGAZA",
+    "ribbon": "Pita bendera",
+    "ribbonText": "Di tepi kanan, dengan warna bendera.",
+    "label": "Label hitam",
+    "labelText": "Di tepi kanan, lebih tenang.",
+    "sash": "Selempang sudut",
+    "sashText": "Melintang di sudut kanan bawah.",
+    "atSide": "Tetap di tepi kanan saat halaman digulir. Tempel di mana saja di halaman."
   },
   "widget": {
     "people": "orang dibunuh di Gaza. Setiap orang adalah satu jahitan di kain ini.",

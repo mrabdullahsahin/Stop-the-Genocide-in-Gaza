@@ -206,11 +206,18 @@
     "cornerText": "In basso a destra. Solo HTML.",
     "badge": "Distintivo",
     "badgeText": "Per piè di pagina o firma. Solo HTML.",
-    "atTop": "Sta in cima alla pagina.",
+    "atTop": "Incollalo subito dopo <body>. Resta in alto durante lo scorrimento.",
     "inCorner": "Resta in basso a destra durante lo scorrimento.",
     "copy": "Copia il codice",
     "copyFailed": "Copia non riuscita, seleziona il codice a mano",
-    "callToAction": "StopGenocideinGAZA"
+    "callToAction": "StopGenocideinGAZA",
+    "ribbon": "Nastro bandiera",
+    "ribbonText": "Sul bordo destro, nei colori della bandiera.",
+    "label": "Etichetta nera",
+    "labelText": "Sul bordo destro, più discreta.",
+    "sash": "Fascia d’angolo",
+    "sashText": "Attraversa l’angolo in basso a destra.",
+    "atSide": "Resta sul bordo destro durante lo scorrimento. Incollalo in qualsiasi punto della pagina."
   },
   "widget": {
     "people": "persone uccise a Gaza. Ognuna è un punto di questa stoffa.",

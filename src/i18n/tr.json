@@ -206,11 +206,18 @@
     "cornerText": "Sağ alt köşeye. Yalnızca HTML.",
     "badge": "Rozet",
     "badgeText": "Altbilgiye ya da imzaya. Yalnızca HTML.",
-    "atTop": "Sayfanın en üstünde durur.",
+    "atTop": "<body> etiketinin hemen altına yapıştır. Sayfa kayarken en üstte kalır.",
     "inCorner": "Sayfanın sağ alt köşesinde, kaydırırken de durur.",
     "copy": "Kodu kopyala",
     "copyFailed": "Kopyalanamadı, kodu elle seç",
-    "callToAction": "StopGenocideinGAZA"
+    "callToAction": "StopGenocideinGAZA",
+    "ribbon": "Bayrak şerit",
+    "ribbonText": "Sağ kenarda, bayrağın renklerinde.",
+    "label": "Siyah etiket",
+    "labelText": "Sağ kenarda, daha sade.",
+    "sash": "Köşe kurdelesi",
+    "sashText": "Sağ alt köşeyi çapraz geçer.",
+    "atSide": "Sayfa kayarken sağ kenarda kalır. Sayfanın herhangi bir yerine yapıştırabilirsin."
   },
   "widget": {
     "people": "kişi öldürüldü. Kumaşta her biri bir ilmek.",

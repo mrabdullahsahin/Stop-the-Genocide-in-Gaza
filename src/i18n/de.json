@@ -206,11 +206,18 @@
     "cornerText": "Unten rechts. Reines HTML.",
     "badge": "Plakette",
     "badgeText": "Für Fußzeile oder Signatur. Reines HTML.",
-    "atTop": "Sitzt ganz oben auf der Seite.",
+    "atTop": "Direkt nach <body> einfügen. Bleibt beim Scrollen oben.",
     "inCorner": "Bleibt beim Scrollen unten rechts stehen.",
     "copy": "Code kopieren",
     "copyFailed": "Kopieren fehlgeschlagen, bitte von Hand markieren",
-    "callToAction": "StopGenocideinGAZA"
+    "callToAction": "StopGenocideinGAZA",
+    "ribbon": "Flaggenband",
+    "ribbonText": "Am rechten Rand, in den Farben der Flagge.",
+    "label": "Schwarzes Etikett",
+    "labelText": "Am rechten Rand, zurückhaltender.",
+    "sash": "Eckschärpe",
+    "sashText": "Quer über die Ecke unten rechts.",
+    "atSide": "Bleibt beim Scrollen am rechten Rand. Füg es irgendwo in die Seite ein."
   },
   "widget": {
     "people": "Menschen in Gaza getötet. Jeder ist ein Stich in diesem Tuch.",
