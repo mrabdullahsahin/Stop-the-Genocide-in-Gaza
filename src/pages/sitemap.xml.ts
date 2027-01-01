@@ -1,11 +1,11 @@
 import type { APIRoute } from 'astro';
 import { stats } from '../lib/data';
 import { langs } from '../lib/i18n';
-import { absolute, homePath, timelinePath } from '../lib/paths';
+import { absolute, pagePaths } from '../lib/paths';
 
 /** Every indexable page, with its versions in the other languages. */
 export const GET: APIRoute = () => {
-  const entries = [homePath, timelinePath].flatMap((page) => {
+  const entries = Object.values(pagePaths).flatMap((page) => {
     const alternates = [
       ...langs.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${absolute(page(l))}"/>`),
       `    <xhtml:link rel="alternate" hreflang="x-default" href="${absolute(page('en'))}"/>`,

@@ -1,0 +1,14 @@
+---
+import { sectionSources, texts } from '../lib/data';
+import type { Lang } from '../lib/i18n';
+import Sources from './Sources.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang);
+---
+<section id="why" class="band white">
+  <div class="wrap golden start">
+    <h2 class="h2">{t.why.title}</h2>
+    <div class="stack"><p class="measure">{t.why.text1}</p><p class="measure">{t.why.text2}</p><p class="measure"><strong>{t.why.text3}</strong> <Sources list={sectionSources('why', lang)} label={t.history.source} /></p></div>
+  </div>
+</section>

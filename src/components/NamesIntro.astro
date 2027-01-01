@@ -1,0 +1,16 @@
+---
+/** The way from the main page to the page with all the names. */
+import { texts } from '../lib/data';
+import type { Lang } from '../lib/i18n';
+import { namesPath, path } from '../lib/paths';
+import Sexes from './Sexes.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang).people;
+---
+<section id="names" class="band">
+  <div class="wrap golden start">
+    <div class="stack" style="--gap: 34px"><div class="stack"><h2 class="h2">{t.title}</h2><p class="narrow">{t.text}</p></div><div><a class="button" href={path(namesPath(lang))}>{t.open}</a></div></div>
+    <Sexes lang={lang} />
+  </div>
+</section>

@@ -1,0 +1,109 @@
+---
+/** What genocide means, what the boycott has done, and what one person can do. */
+import Base from '../../layouts/Base.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+import Share from '../../components/Share.astro';
+import Sources from '../../components/Sources.astro';
+import Stitch from '../../components/Stitch.astro';
+import { sectionSources, stats, texts } from '../../lib/data';
+import { number } from '../../lib/format';
+import { langs, type Lang } from '../../lib/i18n';
+import { absolute, actPath, homePath, namesPath, path } from '../../lib/paths';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
+const lang = Astro.params.lang as Lang;
+const t = texts(lang), a = t.act;
+const url = absolute(actPath(lang));
+const home = path(homePath(lang));
+const guide = 'https://bdsmovement.net/Guide-to-BDS-Boycott';
+// Consumer boycott targets as listed in the guide. Compare with the guide when it changes.
+const targets = ['Chevron', 'Intel', 'Dell', 'Siemens', 'HP', 'Microsoft', 'Carrefour', 'AXA', 'Reebok', 'Disney+', 'Teva', 'SodaStream', 'RE/MAX'];
+const acts = [a.act1, a.act2, a.act3, a.act4, a.act5];
+const effects = (['mcdonalds', 'norway', 'carrefour', 'starbucks', 'bans'] as const).map((key) => ({ key, value: number(stats.boycott[key], lang), title: a[key], text: a[`${key}Text`] }));
+const steps: { title: string; text: string; links: [string, string][] }[] = [
+  { title: a.do1, text: a.do1Text, links: [[guide, a.guide]] },
+  { title: a.do2, text: a.do2Text, links: [] },
+  { title: a.do3, text: a.do3Text, links: [['https://www.pcrf.net/', 'PCRF'], ['https://www.doctorswithoutborders.org/', 'MSF']] },
+  { title: a.do4, text: a.do4Text, links: [] },
+  { title: a.do5, text: a.do5Text, links: [[`${home}#embed`, a.embed]] },
+  { title: a.do6, text: a.do6Text, links: [[path(namesPath(lang)), a.names]] },
+];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebPage', '@id': url, url, name: t.seo.actTitle, description: t.seo.actDescription, inLanguage: lang },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.site.name, item: absolute(homePath(lang)) }, { '@type': 'ListItem', position: 2, name: a.title, item: url }] },
+  ],
+};
+---
+<Base lang={lang} title={t.seo.actTitle} description={t.seo.actDescription} alternates={actPath} image={`share/${lang}/home.jpg`} jsonLd={jsonLd}>
+  <a class="skip" href="#genocide">{t.site.skip}</a>
+  <Header lang={lang} page="act" />
+  <main>
+    <section class="wrap intro stack" style="--gap: 34px">
+      <h1 class="h1">{a.title}</h1>
+      <div class="stack" style="--gap: 21px"><p class="lead">{a.intro}</p><p class="jump"><a href="#genocide">{a.what}</a><a href="#boycott">{a.boycott}</a><a href="#start">{a.do}</a><a href="#share">{t.nav.share}</a></p></div>
+    </section>
+    <section id="genocide" class="band black">
+      <div class="wrap golden start">
+        <div class="stack"><h2 class="h2">{a.what}</h2><p class="narrow">{a.whatText} <Sources list={sectionSources('actConvention', lang)} label={t.history.source} /></p></div>
+        <div>
+          <ol class="acts">{acts.map((text, i) => <li class="h3"><Stitch color={i < 4 ? 'var(--red)' : '#55554f'} gap="var(--ink)" /><span>{text}</span></li>)}</ol>
+          <div class="stack after"><p class="measure"><strong>{a.found}</strong> <Sources list={sectionSources('actFound', lang)} label={t.history.source} /></p><p class="measure">{a.reply}</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="boycott" class="band white">
+      <div class="wrap stack" style="--gap: 89px">
+        <div class="golden start">
+          <h2 class="h2">{a.boycott}</h2>
+          <div class="stack" style="--gap: 21px"><p class="measure">{a.boycottText} <Sources list={sectionSources('actGuide', lang)} label={t.history.source} /></p><p class="measure"><b>{a.guideList}</b> <bdi>{targets.join(', ')}</bdi></p><div><a class="button" href={guide} target="_blank" rel="noopener">{a.guide}</a></div></div>
+        </div>
+        <div>
+          <div class="golden end effect"><h3 class="h2">{a.effect}</h3><p class="measure">{a.effectText}</p></div>
+          <ul>{effects.map((e) => (
+            <li class="golden"><p class="giant">{e.value}</p><div><h4 class="h3">{e.title}</h4><p class="measure">{e.text} <Sources list={sectionSources(e.key, lang)} label={t.history.source} /></p></div></li>
+          ))}</ul>
+          <div class="limit"><p class="measure">{a.limit}</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="start" class="band">
+      <div class="wrap stack" style="--gap: 55px">
+        <h2 class="h2">{a.do}</h2>
+        <ol class="steps">{steps.map((s) => (
+          <li><h3 class="h3">{s.title}</h3><p>{s.text}</p>{s.links.length > 0 && <p class="links">{s.links.map(([href, label]) => <a href={href} {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {})}>{label}</a>)}</p>}</li>
+        ))}</ol>
+      </div>
+    </section>
+    <Share lang={lang} />
+  </main>
+  <Footer lang={lang} page="act" />
+</Base>
+<script>
+  import { startLanguagePicker, startReveal, startSources } from '../../scripts/reveal';
+  startReveal();
+  startSources();
+  startLanguagePicker();
+</script>
+<style>
+  .intro { padding-block: clamp(55px, 7vw, 110px); }
+  .intro h1 { max-width: 17ch; }
+  .lead { font-size: 21px; line-height: 1.5; max-width: 44ch; }
+  .jump, .links { display: flex; flex-wrap: wrap; gap: 0 21px; }
+  .jump a, .links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-underline-offset: 4px; }
+  .acts li { display: flex; align-items: center; gap: 21px; padding-block: 17px; border-top: 1px solid #55554f; }
+  .acts span { min-width: 0; hyphens: auto; }
+  .acts li:first-child { padding-top: 0; border: 0; }
+  .after { margin-top: 34px; }
+  .effect { margin-bottom: 55px; }
+  ul li { align-items: start; padding-block: 34px; border-top: 2px solid var(--ink); }
+  ul .giant { font-size: clamp(72px, 9vw, 130px); color: var(--red); direction: ltr; justify-self: start; }
+  ul .measure { margin-top: 8px; }
+  ul li.golden { row-gap: 13px; }
+  .limit { padding-top: 34px; border-top: 2px solid var(--ink); font-weight: 600; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 55px clamp(34px, 5vw, 72px); }
+  .steps li { border-top: 2px solid var(--ink); padding-top: 17px; }
+  .steps p { margin-top: 8px; max-width: 48ch; text-wrap: pretty; }
+</style>

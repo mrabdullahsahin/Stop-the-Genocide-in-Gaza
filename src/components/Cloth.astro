@@ -1,5 +1,5 @@
 ---
-/** The opening: one stitch per person, zoomed by scrolling through seven steps. Drawn by scripts/cloth.ts. */
+/** The opening: one stitch per person, zoomed in seven steps, one per scroll gesture. Drawn by scripts/cloth.ts. */
 import { n, stats, texts } from '../lib/data';
 import { dir, type Lang } from '../lib/i18n';
 import { path } from '../lib/paths';
@@ -17,12 +17,15 @@ const counted = [
   [n('infants', lang), t.cloth.infantsTitle, t.cloth.infantsText], [n('children', lang), t.cloth.childrenTitle, t.cloth.childrenText],
   [n('bornBefore1948', lang), t.cloth.nakbaTitle, t.cloth.nakbaText], [n('total', lang), t.cloth.allTitle, t.cloth.allText],
 ];
+const steps = [t.cloth.title, t.cloth.namesTitle, ...counted.map(([value, title]) => `${value} ${title}`), t.nav.find];
 ---
 <section id="cloth" class="scroll" aria-label={t.footer.cloth}>
   <div id="find" class="find-anchor"></div>
+  {steps.map((_, i) => <div class="stop" style={`top: ${i * 320}px`}></div>)}
   <div class="stage" data-stage data-step="0">
     <div class="panels">
       <div class="panel open">
+        <p class="craft">{t.cloth.craft}</p>
         <h1 class="h1">{t.cloth.title}</h1>
         <p class="text">{t.cloth.intro}</p>
         <div class="focus">
@@ -52,6 +55,8 @@ const counted = [
     <div class="fabric">
       <canvas role="img" aria-label={t.cloth.alt}></canvas>
       <noscript><img src={path('cloth.png')} alt={t.cloth.alt} width="2160" height="2136" /></noscript>
+      <p class="hint" aria-hidden="true">{t.cloth.drag}</p>
+      <div class="rail">{steps.map((name, i) => <button type="button" data-go={i} aria-label={name} aria-current={i ? undefined : 'true'}><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M7 27 27 7M7 7l20 20" stroke="currentColor" stroke-width="9" stroke-linecap="round"></path></svg></button>)}</div>
       <div class="tip" data-tip aria-hidden="true"><b class="display"></b><span class="display" lang="ar" dir="rtl"></span><span></span></div>
     </div>
   </div>
@@ -63,9 +68,10 @@ const counted = [
 </script>
 
 <style>
-  .scroll { position: relative; height: 7200px; }
-  .find-anchor { position: absolute; top: calc(100% - max(560px, min(100vh - var(--header), 1200px)) - 1px); }
-  .stage { position: sticky; top: var(--header); height: min(calc(100vh - var(--header)), 1200px); min-height: 560px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.618fr); overflow: hidden; }
+  .scroll { --stage: max(560px, min(100vh - var(--header), 1200px)); position: relative; height: calc(var(--stage) + 6 * 320px); }
+  .stop { position: absolute; width: 1px; height: 1px; scroll-snap-align: start; scroll-snap-stop: always; }
+  .find-anchor { position: absolute; top: calc(100% - var(--stage) - 1px); }
+  .stage { position: sticky; top: var(--header); height: var(--stage); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.618fr); overflow: hidden; }
   .panels { position: relative; transition: background-color 500ms var(--ease-out), color 500ms var(--ease-out); }
   [data-step='2'] .panels, [data-step='3'] .panels { background: var(--red); color: #fff; }
   [data-step='4'] .panels { background: var(--green); color: #fff; }
@@ -78,12 +84,13 @@ const counted = [
   .panel > * { flex-shrink: 0; }
   .panel.after { transform: translateY(21px); }
   .panel.open { opacity: 1; visibility: visible; transform: none; filter: none; transition: opacity 420ms var(--ease-out) 120ms, transform 520ms var(--ease-out) 120ms, filter 420ms ease 120ms, visibility 0s; }
+  .craft { font-weight: 700; color: var(--red); }
   .text { max-width: 40ch; }
   .number { font: 900 clamp(55px, 7.6vw, 116px) / 0.92 var(--display); letter-spacing: -0.04em; }
   .focus .latin { font-weight: 800; font-size: 21px; line-height: 1.35; text-align: start; }
   .focus .ar { font-weight: 500; font-size: 19px; line-height: 1.5; }
   .focus p[dir] { text-align: left; }
-  [dir='rtl'] .focus p[dir] { text-align: right; }
+  :global([dir='rtl']) .focus p[dir] { text-align: right; }
   .actions, .chips { display: flex; flex-wrap: wrap; gap: 13px; }
   .chips { gap: 8px; }
   form { --gap: 8px; }
@@ -95,11 +102,19 @@ const counted = [
   .headline { font-weight: 800; font-size: 26px; line-height: 1.25; text-wrap: balance; }
   .fabric { position: relative; overflow: hidden; background: var(--linen); }
   canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; }
+  .stage:not([data-step='0']) canvas { cursor: grab; }
+  .stage.dragging canvas { cursor: grabbing; }
+  .hint { position: absolute; inset-inline-start: 21px; bottom: 21px; padding: 8px 13px; background: var(--ink); color: #fff; font-weight: 600; font-size: 15px; line-height: 1.4; opacity: 0; pointer-events: none; transition: opacity 200ms ease; }
+  .stage[data-step='1']:not(.dragged) .hint { opacity: 1; transition-delay: 900ms; }
+  .rail { position: absolute; inset-inline-end: 8px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; background: var(--linen); }
+  .rail button { width: 36px; height: 36px; padding: 11px; border: 0; background: none; color: var(--hole); cursor: pointer; }
+  .rail button[aria-current] { padding: 6px; color: var(--red); }
+  .rail svg { width: 100%; height: 100%; }
   noscript img { width: 100%; height: 100%; object-fit: cover; }
   .tip { position: absolute; left: 0; top: 0; z-index: 3; display: flex; flex-direction: column; max-width: 260px; padding: 8px 13px; background: var(--ink); color: #fff; font-size: 15px; line-height: 1.4; opacity: 0; pointer-events: none; transition: opacity 125ms ease; }
   .tip.shown { opacity: 1; }
   .tip [lang='ar'] { text-align: left; }
-  [dir='rtl'] .tip [lang='ar'] { text-align: right; }
+  :global([dir='rtl']) .tip [lang='ar'] { text-align: right; }
 
   @media (max-height: 760px) and (min-width: 861px) {
     .panel { gap: 13px; padding-block: 21px; }
@@ -112,6 +127,8 @@ const counted = [
   @media (max-width: 860px) {
     .stage { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) minmax(0, 1.18fr); }
     .panels { order: 2; }
+    .rail { display: none; }
+    .hint { inset-inline-start: 13px; bottom: 13px; }
     .panel { padding: 21px; gap: 13px; justify-content: flex-start; }
     .panel :global(.h1) { font-size: clamp(36px, 10.4vw, 55px); }
     .number { font-size: clamp(55px, 16vw, 82px); }

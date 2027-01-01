@@ -1,0 +1,19 @@
+---
+/** The way from the main page to the page about what people can do. */
+import { texts } from '../lib/data';
+import type { Lang } from '../lib/i18n';
+import { actPath, path } from '../lib/paths';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = texts(lang).act;
+---
+<section id="act" class="band red">
+  <div class="wrap golden start">
+    <div class="stack" style="--gap: 34px"><h2 class="h2">{t.title}</h2><p class="narrow">{t.intro}</p><div><a class="button white" href={path(actPath(lang))}>{t.open}</a></div></div>
+    <ol>{[t.do1, t.do2, t.do3, t.do4, t.do5, t.do6].map((name) => <li class="h3">{name}</li>)}</ol>
+  </div>
+</section>
+<style>
+  li { padding-block: 17px; border-top: 2px solid #fff; }
+  li:last-child { border-bottom: 2px solid #fff; }
+</style>

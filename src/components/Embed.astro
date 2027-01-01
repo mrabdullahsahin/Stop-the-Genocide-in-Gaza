@@ -7,7 +7,9 @@ const { lang } = Astro.props;
 const t = texts(lang);
 const codes = Object.fromEntries(langs.map((l) => [l, embedCode(l, texts(l).embed.callToAction)]));
 const pieces = [
-  ['cloth', t.embed.cloth, t.embed.clothText], ['banner', t.embed.banner, t.embed.bannerText], ['name', t.embed.name, t.embed.nameText],
+  ['cloth', t.embed.cloth, t.embed.clothText], ['banner', t.embed.banner, t.embed.bannerText],
+  ['ribbon', t.embed.ribbon, t.embed.ribbonText], ['label', t.embed.label, t.embed.labelText], ['sash', t.embed.sash, t.embed.sashText],
+  ['name', t.embed.name, t.embed.nameText],
   ['map', t.embed.map, t.embed.mapText], ['corner', t.embed.corner, t.embed.cornerText], ['badge', t.embed.badge, t.embed.badgeText],
 ];
 ---
@@ -21,7 +23,7 @@ const pieces = [
       </div>
       <div class="stack right">
         <div class="preview" data-preview></div>
-        <p data-hint="banner" hidden>{t.embed.atTop}</p><p data-hint="corner" hidden>{t.embed.inCorner}</p>
+        <p data-hint="banner" hidden>{t.embed.atTop}</p><p data-hint="ribbon label" hidden>{t.embed.atSide}</p><p data-hint="corner sash" hidden>{t.embed.inCorner}</p>
         <pre tabindex="0" dir="ltr" aria-label={t.embed.copy} data-code>{codes[lang].cloth}</pre>
         <div><button type="button" class="button" data-copy-code>{t.embed.copy}</button></div>
       </div>
@@ -36,7 +38,7 @@ const pieces = [
 <style>
   .langs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(144px, 100%), 1fr)); gap: 8px; }
   .pieces { border-bottom: 2px solid var(--ink); }
-  .pieces button { width: 100%; min-height: 72px; padding: 13px 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; text-align: start; border: 0; border-top: 2px solid var(--ink); background: transparent; cursor: pointer; transition: background-color 160ms ease, color 160ms ease, padding 220ms var(--ease-out); }
+  .pieces button { width: 100%; min-height: 64px; padding: 8px 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; text-align: start; border: 0; border-top: 2px solid var(--ink); background: transparent; cursor: pointer; transition: background-color 160ms ease, color 160ms ease, padding 220ms var(--ease-out); }
   .pieces button[aria-pressed='true'] { background: var(--ink); color: #fff; padding-inline: 21px; }
   .pieces b { font-weight: 800; font-size: 21px; line-height: 1.25; }
   .pieces span { font-size: 16px; line-height: 1.4; }

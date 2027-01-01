@@ -1,0 +1,21 @@
+---
+/** One line from 1917 to today that stays in view and follows the events next to it. Moved by scripts/follow.ts. */
+import { years } from '../lib/data';
+interface Props { label: string; today: string }
+const { label, today } = Astro.props;
+---
+<div class="ruler" role="img" aria-label={label} dir="ltr">
+  <div class="years">{years().map((y) => <i data-year={y.year} class:list={{ sewn: y.sewn }}>{y.sewn && <svg viewBox="0 0 34 34"><path d="M7 27 27 7M7 7l20 20" stroke="currentColor" stroke-width="9" stroke-linecap="round"></path></svg>}</i>)}</div>
+  <p><span>{years()[0].year}</span><span dir="auto">{today}</span></p>
+</div>
+<style>
+  .ruler { position: sticky; top: var(--header); z-index: 5; padding-block: 21px 13px; background: var(--linen); border-bottom: 2px solid var(--ink); }
+  .years { display: flex; align-items: center; height: 34px; }
+  i { flex: 1; min-width: 0; height: 100%; display: flex; align-items: center; justify-content: center; color: var(--hole); }
+  i:not(.sewn)::after { content: ''; flex: none; width: 3px; height: 3px; border-radius: 50%; background: currentColor; }
+  svg { flex: none; width: 11px; transition: width 260ms var(--ease-out); }
+  i.past { color: var(--red); }
+  i.now svg { width: 30px; }
+  p { display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; line-height: 1.4; }
+  @media (max-width: 860px) { .ruler { padding-block: 13px 8px; } i:not(.sewn)::after { width: 2px; height: 2px; } svg { width: 7px; } i.now svg { width: 21px; } }
+</style>

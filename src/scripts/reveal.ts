@@ -15,6 +15,19 @@ export function startReveal() {
   });
 }
 
+/** Keeps the name of a source inside the window when its icon is near an edge. */
+export function startSources() {
+  const place = (e: Event) => {
+    const source = (e.target as Element).closest?.<HTMLElement>('.cite'), name = source?.querySelector('span');
+    if (!source || !name) return;
+    const icon = source.getBoundingClientRect(), middle = icon.left + icon.width / 2, half = name.offsetWidth / 2 + 8;
+    const edge = document.documentElement.clientWidth;
+    source.style.setProperty('--shift', `${Math.max(0, half - middle) - Math.max(0, middle + half - edge)}px`);
+  };
+  document.addEventListener('pointerover', place);
+  document.addEventListener('focusin', place);
+}
+
 /** Remembers the language and follows the choice in the header. */
 export function startLanguagePicker() {
   const select = document.querySelector<HTMLSelectElement>('[data-language]');

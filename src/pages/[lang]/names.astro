@@ -1,0 +1,94 @@
+---
+/** Every person on the list. Drawn by scripts/names.ts, only the rows in view exist in the page. */
+import Base from '../../layouts/Base.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+import Sexes from '../../components/Sexes.astro';
+import Sources from '../../components/Sources.astro';
+import { sectionSources, stats, texts } from '../../lib/data';
+import { langs, type Lang } from '../../lib/i18n';
+import { absolute, homePath, namesPath, path } from '../../lib/paths';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
+const lang = Astro.params.lang as Lang;
+const t = texts(lang), p = t.people;
+const url = absolute(namesPath(lang));
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebPage', '@id': url, url, name: t.seo.namesTitle, description: t.seo.namesDescription, inLanguage: lang, dateModified: stats.names.date },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.site.name, item: absolute(homePath(lang)) }, { '@type': 'ListItem', position: 2, name: p.title, item: url }] },
+  ],
+};
+const config = { lang, url: path('data/names.json'), girl: p.girl, boy: p.boy, woman: p.woman, man: p.man, aged: t.cloth.aged, infant: t.cloth.infant, count: p.count, failed: p.failed };
+const filters = [
+  { key: 'sex', label: '', options: [['', p.everyone], ['f', p.women], ['m', p.men]] },
+  { key: 'age', label: p.age, options: [['', p.allAges], ['0-0', '0'], ['1-17', '1–17'], ['18-59', '18–59'], ['60-200', '60+']] },
+  { key: 'order', label: p.order, options: [['', p.byAge], ['name', p.byName]] },
+];
+---
+<Base lang={lang} title={t.seo.namesTitle} description={t.seo.namesDescription} alternates={namesPath} image={`share/${lang}/home.jpg`} jsonLd={jsonLd}>
+  <a class="skip" href="#list">{t.site.skip}</a>
+  <Header lang={lang} page="names" />
+  <main>
+    <section class="wrap intro golden end">
+      <div class="stack"><h1 class="h1">{p.title}</h1><p class="narrow">{p.text} <Sources list={sectionSources('names', lang)} label={t.history.source} /></p></div>
+      <Sexes lang={lang} />
+    </section>
+    <section id="list" class="wrap list" data-names>
+      <div class="filters">
+        {filters.map((f) => (
+          <div class="filter" role="group" aria-label={f.label || p.everyone}>
+            {f.label && <span aria-hidden="true">{f.label}</span>}
+            {f.options.map(([value, label], i) => <button type="button" class="chip" data-filter={f.key} data-value={value} dir={/^\d/.test(label) ? 'ltr' : undefined} aria-pressed={i ? 'false' : 'true'}>{label}</button>)}
+          </div>
+        ))}
+      </div>
+      <div class="bar">
+        <input type="search" aria-label={p.search} placeholder={p.search} autocomplete="off" spellcheck="false" dir="auto" data-query />
+        <p aria-live="polite" data-count></p>
+      </div>
+      <p class="message" data-message>{p.loading}</p>
+      <p class="message" data-none hidden>{p.none}</p>
+      <ul data-rows></ul>
+      <template>
+        <li>
+          <svg width="26" height="26" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" aria-hidden="true"><path d="M7 27 27 7M7 7l20 20"></path></svg>
+          <div><p class="main"></p><p class="other"></p><p class="who"><b></b><span></span></p></div>
+        </li>
+      </template>
+      <p class="note">{p.note} {t.footer.method1}</p>
+      <script type="application/json" data-config is:inline set:html={JSON.stringify(config).replace(/</g, '\\u003c')} />
+    </section>
+  </main>
+  <Footer lang={lang} page="names" />
+</Base>
+<script>
+  import { startLanguagePicker, startReveal, startSources } from '../../scripts/reveal';
+  import { startNames } from '../../scripts/names';
+  startReveal();
+  startSources();
+  startLanguagePicker();
+  startNames(document.querySelector<HTMLElement>('[data-names]')!);
+</script>
+<style>
+  .intro { padding-block: clamp(55px, 7vw, 110px); }
+  .list { padding-bottom: clamp(55px, 7vw, 110px); scroll-margin-top: 21px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 13px 34px; padding-bottom: 21px; }
+  .filter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .filter span { font-weight: 600; margin-inline-end: 5px; }
+  .bar { position: sticky; top: var(--header); z-index: 3; display: flex; align-items: center; gap: 21px; padding-block: 13px; background: var(--linen); box-shadow: 0 2px 0 var(--ink); }
+  .bar p { flex: none; font-weight: 700; }
+  input { flex: 1; min-width: 0; height: 55px; padding: 0 21px; font: 600 19px/1 var(--body); background: #fff; border: 0; box-shadow: inset 0 0 0 2px var(--ink); appearance: none; }
+  input::placeholder { color: #6b6b67; font-weight: 500; }
+  input:focus { outline: 3px solid var(--red); outline-offset: 0; }
+  .message { padding-block: 55px; font-size: 21px; max-width: 44ch; }
+  ul { position: relative; margin-block: 8px 55px; }
+  li { position: absolute; height: 104px; display: grid; grid-template-columns: 26px minmax(0, 1fr); align-content: center; align-items: start; gap: 13px; border-bottom: 1px solid #d3d3ce; line-height: 1.3; }
+  li svg { color: var(--tone); }
+  .main { font-weight: 700; text-wrap: balance; }
+  .other { font-size: 15px; color: #4f4f4b; }
+  .who { display: flex; flex-wrap: wrap; gap: 0 8px; font-size: 14px; }
+  .who b { color: var(--tone); font-weight: 700; }
+  @media (max-width: 860px) { .bar { gap: 13px; } input { height: 48px; padding: 0 13px; font-size: 16px; } .bar p { font-size: 15px; } }
+</style>

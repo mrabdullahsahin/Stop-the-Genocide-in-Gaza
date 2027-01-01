@@ -1,10 +1,12 @@
-# Tanık Ol
+# StopGenocideinGAZA
 
 **Tek bir kumaş. Gazze'de öldürülen her insan için bir ilmek.**
 
 [Siteyi aç](https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/tr/) · [Zaman çizelgesi](https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/tr/zaman-cizelgesi/) · [Hata bildir](https://github.com/mrabdullahsahin/Stop-the-Genocide-in-Gaza/issues/new?template=data-correction.yml) · [English](README.md)
 
-Tatreez, Filistin'in nakışı. Burada her ilmek bir insan: kırmızılar çocuk, siyahlar yetişkin, yeşiller 14 Mayıs 1948'den önce doğanlar. Kumaşta gezin, kendi adını ara, o adı taşıyan kaç kişinin öldürüldüğünü gör.
+Tatreez, Filistin'in nakışı. Burada her ilmek bir insan: kırmızılar çocuk, siyahlar yetişkin, yeşiller 14 Mayıs 1948'den önce doğanlar. Kumaşta gezin, kendi adını ara, o adı taşıyan kaç kişinin öldürüldüğünü gör. Listedeki herkesi adı, yaşı ve cinsiyetiyle tek bir sayfada okuyabilir, arayabilir ve süzebilirsin.
+
+[Harekete geç](https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/tr/act/) sayfası soykırımın ne demek olduğunu, boykotun bugüne kadarki etkisini kaynaklarıyla ve yapabileceğin altı şeyi anlatıyor.
 
 ## Çalıştır
 

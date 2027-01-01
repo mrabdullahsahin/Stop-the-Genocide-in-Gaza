@@ -21,6 +21,7 @@ GitHub pauses scheduled workflows in public repositories after 60 days without a
 | `names` | The list of names and the cloth | [Tech for Palestine updates](https://data.techforpalestine.org/updates/) | when a new list appears |
 | `land` | How much of Gaza is held | OCHA, Al Jazeera | when the line moves |
 | `destruction` | Hospitals, schools, water, homes | OCHA, WHO, UNRWA | every few months |
+| `boycott` | The figures on the “What you can do” page | The sources on that page. Compare the company list in `act.astro` with the [BDS guide](https://bdsmovement.net/Guide-to-BDS-Boycott) at the same time | every few months |
 | `studies`, `wars`, `october7` | Studies and earlier wars | the sources on the site | rarely |
 
 Each block has its own date. Change it together with the figure. If the source changed too, edit `data/sources.json`.
@@ -68,6 +69,7 @@ Use these in `src/i18n` and in the texts of events instead of typing a number.
 | `{westBankKilled}` `{westBankChildren}` | West Bank |
 | `{israeliSideKilled}` | Killed on the Israeli side on 7 October 2023 |
 | `{children}` `{infants}` `{adults}` `{bornBefore1948}` `{classrooms}` | From the list of names |
+| `{women}` `{men}` | Women and girls, men and boys on the list, counted from `names.json` |
 | `{namedRecords}` `{unnamed}` | On the list, and not yet on it |
 | `{sinceCeasefire}` `{recovered}` `{daysCounted}` `{daysWithAttacks}` `{daysWithout}` | Ceasefire |
 | `{heldAtCeasefire}` `{heldNow}` `{areaNow}` `{populationMillions}` | Land |

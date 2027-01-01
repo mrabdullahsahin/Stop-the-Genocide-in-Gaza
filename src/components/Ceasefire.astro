@@ -13,8 +13,7 @@ const days = grid(stats.ceasefire.daysCounted, 31, 10, 2.3, (i) => i < stats.cea
     <div class="stack"><p class="giant">{n('sinceCeasefire', lang)}</p><h2 class="h2">{t.ceasefire.title}</h2><p class="narrow">{t.ceasefire.text}</p></div>
     <div data-sew>
       <svg class="sew across" viewBox={`0 0 310 ${days.height + 2}`} role="img" aria-label={t.ceasefire.text} fill="none" stroke="#fff" stroke-linecap="round"><path d={days.stitches} stroke-width="2.6"></path><path d={days.holes} stroke-width="2"></path></svg>
-      <p class="note" style="margin-top: 21px">{t.ceasefire.note}</p>
-      <Sources list={sectionSources('ceasefire', lang)} label={t.history.source} />
+      <p class="note" style="margin-top: 21px">{t.ceasefire.note} <Sources list={sectionSources('ceasefire', lang)} label={t.history.source} /></p>
     </div>
   </div>
 </section>

@@ -1,6 +1,6 @@
 <div align="center">
 
-# Bear Witness
+# StopGenocideinGAZA
 
 **One cloth. One stitch for every person killed in Gaza.**
 
@@ -16,6 +16,8 @@
 Tatreez is the embroidery of Palestine. Here every stitch is a person: red for children, black for adults, green for those born before 14 May 1948. Scroll through the cloth, search for your own name in it, and see how many people who carried it were killed.
 
 - **The cloth**: names and ages from the list of the Gaza Health Ministry
+- **All the names**: every person on the list, with age and sex, to read, search and filter
+- **What you can do**: what genocide means, what the boycott has achieved with sources, and six ways to act
 - **The map**: Gaza's 365 square kilometres and what is left of them
 - **The destruction**: hospitals, schools, water, homes
 - **The timeline**: 50 events with a source under every one
@@ -23,10 +25,10 @@ Tatreez is the embroidery of Palestine. Here every stitch is a person: red for c
 
 ## Put it on your site
 
-Six pieces, from a full cloth to a small badge. Pick one [on the site](https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/en/#embed) and copy the code. For example a strip for the top of every page:
+Nine pieces, from a full cloth to a flag ribbon for the edge of the page. Pick one [on the site](https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/en/#embed) and copy the code. For example a strip for the top of every page:
 
 ```html
-<iframe src="https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/en/embed/banner/" title="Bear witness for Gaza" loading="lazy" style="border:0;display:block;width:100%;height:55px"></iframe>
+<iframe src="https://mrabdullahsahin.github.io/Stop-the-Genocide-in-Gaza/en/embed/banner/" title="StopGenocideinGAZA" loading="lazy" style="border:0;position:sticky;top:0;z-index:9999;display:block;width:100%;height:55px"></iframe>
 ```
 
 ## Where the figures come from
@@ -68,4 +70,4 @@ Correct a figure, improve a translation, add a source: [CONTRIBUTING.md](CONTRIB
 
 ## Licence
 
-Code: [MIT](LICENSE). Texts and translations in `src/i18n` and `data`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figures and names belong to the sources named on the site. The fonts Kufam and Albert Sans are under the SIL Open Font License.
+Code: [MIT](LICENSE). Texts and translations in `src/i18n` and `data`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figures and names belong to the sources named on the site. The fonts Archivo and Noto Kufi Arabic are under the SIL Open Font License.

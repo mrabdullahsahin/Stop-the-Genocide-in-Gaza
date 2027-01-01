@@ -30,8 +30,9 @@ const held = mapCells.filter((c) => !c[4]);
   )}
   {widget === 'banner' && (
     <div class="banner">
+      <b></b>
       <div><p>{t.widget.banner}<span> {t.widget.bannerExtra}</span></p><a href={home} target="_blank" rel="noopener">{t.widget.witness}</a></div>
-      <svg width="100%" height="11" aria-hidden="true"><defs><pattern id="stitches" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M3 8L8 3M3 3L8 8" stroke="#CE1126" stroke-width="2.8" stroke-linecap="round"></path></pattern></defs><rect width="100%" height="11" fill="url(#stitches)"></rect></svg>
+      <i></i>
     </div>
   )}
   {widget === 'name' && (
@@ -83,16 +84,20 @@ const held = mapCells.filter((c) => !c[4]);
 
   .cloth { max-width: 610px; height: 377px; background: var(--linen); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.618fr); overflow: hidden; }
   .side { padding: 26px 13px 26px 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
-  [dir='rtl'] .side { padding: 26px 26px 26px 13px; }
+  :global([dir='rtl']) .side { padding: 26px 26px 26px 13px; }
   .number { font: 900 49px/0.92 var(--display); letter-spacing: -0.04em; }
   .side .small { margin-top: 5px; }
+  .cloth .brand { gap: 6px; }
+  .cloth .brand :global(svg) { width: 21px; height: 21px; }
+  .cloth .brand span { font-size: 14px; }
   .find { display: flex; align-items: center; justify-content: center; background: var(--red); color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; text-align: center; line-height: 1.2; }
   .cloth img { width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 50% 100%; }
 
-  .banner { height: 55px; display: flex; flex-direction: column; background: var(--ink); color: #fff; overflow: hidden; }
-  .banner div { flex: 1; min-height: 0; padding: 0 21px; display: flex; align-items: center; justify-content: center; gap: 21px; white-space: nowrap; font-weight: 600; }
+  .banner { position: relative; height: 55px; display: flex; flex-direction: column; background: var(--ink); color: #fff; overflow: hidden; }
+  .banner div { flex: 1; min-height: 0; padding: 0 42px; display: flex; align-items: center; justify-content: center; gap: 21px; white-space: nowrap; font-weight: 600; }
   .banner a { display: flex; align-items: center; font-weight: 700; text-underline-offset: 4px; }
-  .banner svg { flex: none; background: var(--linen); }
+  .banner b { position: absolute; left: 0; top: 0; width: 34px; height: 100%; background: var(--red); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+  .banner i { flex: none; height: 8px; background: linear-gradient(#fff 50%, var(--green) 50%); }
 
   .name { max-width: 377px; height: 305px; padding: 26px; background: var(--red); color: #fff; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; line-height: 1.4; }
   .top, .bottom { display: flex; align-items: center; justify-content: space-between; gap: 13px; }
@@ -100,11 +105,12 @@ const held = mapCells.filter((c) => !c[4]);
   .first { font: 900 30px/1.15 var(--display); letter-spacing: -0.02em; text-wrap: balance; }
   .second { margin-block: 5px; font: 500 19px/1.5 var(--display); }
   .name p[dir] { text-align: left; }
-  [dir='rtl'] .name p[dir] { text-align: right; }
+  :global([dir='rtl']) .name p[dir] { text-align: right; }
   .name .bottom a { display: flex; align-items: center; max-width: 172px; font-size: 14px; text-underline-offset: 3px; }
   .name button { padding: 0 17px; border: 0; background: #fff; color: var(--ink); font: 700 15px/1 var(--body); cursor: pointer; white-space: nowrap; }
 
   .map { max-width: 377px; height: 610px; padding: 26px; background: #fff; display: flex; flex-direction: column; justify-content: space-between; gap: 13px; overflow: hidden; }
+  .map .bottom { flex-direction: column; align-items: flex-start; gap: 0; }
   .map svg[role] { width: 100%; height: 340px; }
   .unpicked { opacity: 0; animation: unpick 1.6s ease backwards; }
   @keyframes unpick { from, 60% { opacity: 1; } }
@@ -112,8 +118,9 @@ const held = mapCells.filter((c) => !c[4]);
   .area span { font-size: 24px; letter-spacing: 0; }
 
   @media (max-width: 759px) { .banner span { display: none; } .banner div { font-size: 14px; } }
-  @media (max-width: 479px) {
+  @media (max-width: 479px) { .banner div { padding: 0 13px 0 42px; gap: 13px; font-size: 13px; line-height: 1.25; } .banner p { white-space: normal; text-wrap: balance; } }
+  @media (max-width: 599px) {
     .cloth { grid-template-columns: minmax(0, 1fr); grid-template-rows: 110px minmax(0, 1fr); }
-    .cloth .side, [dir='rtl'] .cloth .side { order: 2; padding: 13px 21px 21px; }
+    .cloth .side, :global([dir='rtl']) .cloth .side { order: 2; padding: 13px 21px 21px; }
   }
 </style>

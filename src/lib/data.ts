@@ -2,8 +2,10 @@ import eventsJson from '../../data/events.json';
 import mapCells from '../../data/map-cells.json';
 import sourcesJson from '../../data/sources.json';
 import stats from '../../data/stats.json';
+import namesJson from '../../public/data/names.json?raw';
 import { date, number, turkishSuffix, type Precision } from './format';
 import { messages, type Lang, type Messages } from './i18n';
+import { readPeople } from './names';
 
 export { mapCells, stats };
 
@@ -22,6 +24,10 @@ export const land = [
   })),
 ];
 
+const women = readPeople(JSON.parse(namesJson)).filter((p) => p.female).length;
+/** Women and girls out of every 100 people on the list. */
+export const womenOf100 = Math.round(women / stats.names.records * 100);
+
 const d = stats.destruction;
 const numbers: Record<string, number> = {
   total: stats.totals.killed,
@@ -34,6 +40,8 @@ const numbers: Record<string, number> = {
   bornBefore1948: stats.names.bornBefore1948,
   adults: stats.totals.killed - stats.names.children - stats.names.bornBefore1948,
   namedRecords: stats.names.records,
+  women: women,
+  men: stats.names.records - women,
   unnamed: Math.max(0, stats.totals.killed - stats.names.records),
   classrooms: Math.floor(stats.names.children / 30),
   sinceCeasefire: stats.ceasefire.killed,
@@ -128,7 +136,7 @@ interface EventRecord {
 export const eventRecords = eventsJson as unknown as EventRecord[];
 
 export interface TimelineEvent {
-  id: string; era: number; date: string; title: string; body: string; sources: SourceLink[];
+  id: string; era: number; year: number; date: string; title: string; body: string; sources: SourceLink[];
   figure?: { text: string; label: string; stitches: number };
 }
 
@@ -139,6 +147,7 @@ export function timeline(lang: Lang): TimelineEvent[] {
     return {
       id: e.id,
       era: e.era,
+      year: Number(e.date.slice(0, 4)),
       date: e.precision === 'long-ago' ? t.history.longAgo : date(e.date, lang, e.precision),
       title: fill(e.text[lang].title, lang),
       body: fill(e.text[lang].body, lang),
@@ -154,16 +163,19 @@ export function timeline(lang: Lang): TimelineEvent[] {
   });
 }
 
-/** One stitch per year since 1917, in rows of ten. Years with an event are sewn. */
-export function yearStrip() {
+/** Every year since 1917. Years with an event are sewn. */
+export function years() {
   const last = Number(stats.totals.date.slice(0, 4));
   const documented = new Set([...eventRecords.map((e) => Number(e.date.slice(0, 4))), last]);
+  return Array.from({ length: last - 1917 + 1 }, (_, i) => ({ year: 1917 + i, sewn: documented.has(1917 + i) }));
+}
+
+/** The same years as stitches, in rows of ten. */
+export function yearStrip() {
+  const all = years();
   const decades: { start: number; years: { x: number; sewn: boolean }[] }[] = [];
-  for (let start = 1917; start <= last; start += 10) {
-    decades.push({
-      start,
-      years: Array.from({ length: Math.min(10, last - start + 1) }, (_, i) => ({ x: i * 10, sewn: documented.has(start + i) })),
-    });
+  for (let i = 0; i < all.length; i += 10) {
+    decades.push({ start: all[i].year, years: all.slice(i, i + 10).map(({ sewn }, x) => ({ x: x * 10, sewn })) });
   }
   return decades;
 }
