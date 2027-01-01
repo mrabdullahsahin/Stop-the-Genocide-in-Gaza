@@ -3,7 +3,9 @@
     "homeTitle": "Sei Zeuge: Jeder Stich ein Name",
     "homeDescription": "In Gaza wurden {total} Menschen getötet. Ein Tuch, ein Stich für jeden von ihnen. Finde deinen Namen darin, lies die Quellen und teile es.",
     "timelineTitle": "Palästina, Jahr für Jahr: Chronik mit Quellen",
-    "timelineDescription": "Von der ersten Siedlung in Gaza bis heute: eine Chronik Palästinas mit einer Quelle unter jedem Ereignis, in acht Sprachen."
+    "timelineDescription": "Von der ersten Siedlung in Gaza bis heute: eine Chronik Palästinas mit einer Quelle unter jedem Ereignis, in acht Sprachen.",
+    "namesTitle": "Alle Namen: die Getöteten von Gaza",
+    "namesDescription": "Namen und Alter von {namedRecords} in Gaza getöteten Menschen, aus der Liste des Gesundheitsministeriums in Gaza. Lesen, suchen, filtern."
   },
   "site": {
     "name": "Sei Zeuge",
@@ -15,6 +17,7 @@
   },
   "nav": {
     "find": "Finde deinen Namen",
+    "names": "Namen",
     "map": "Karte",
     "destruction": "Zerstörung",
     "history": "Geschichte",
@@ -61,6 +64,29 @@
     "text1": "Tatreez ist der Kreuzstich, mit dem palästinensische Frauen ihre Kleider besticken. Farben und Muster verrieten, aus welcher Gegend eine Frau kam. 2021 nahm die UNESCO ihn in die Liste des Kulturerbes der Menschheit auf.",
     "text2": "Um die Getöteten von Gaza wird längst auf diese Weise getrauert. 2023 zeigte die Künstlerin Maya Amer mit diesen Stichen die mehr als 8.000 Menschen, die bis dahin getötet worden waren. In Michigan trifft sich jede Woche eine Gruppe und stickt für jeden getöteten Menschen einen Stich.",
     "text3": "Dieses Tuch tut dasselbe: Jeder Stich ist ein Mensch."
+  },
+  "people": {
+    "title": "Alle Namen.",
+    "text": "{namedRecords} Menschen stehen auf der Liste des Gesundheitsministeriums in Gaza. Hier kannst du jeden Namen lesen, einen suchen oder ein einzelnes Alter ansehen.",
+    "open": "Alle Namen öffnen",
+    "women": "Frauen und Mädchen",
+    "men": "Männer und Jungen",
+    "girl": "Mädchen",
+    "boy": "Junge",
+    "woman": "Frau",
+    "man": "Mann",
+    "search": "Nach Vor- oder Nachname suchen",
+    "everyone": "Alle",
+    "age": "Alter",
+    "allAges": "Jedes Alter",
+    "order": "Reihenfolge",
+    "byAge": "Nach Alter",
+    "byName": "Nach Name",
+    "count": "{count} Menschen",
+    "none": "Niemand auf der Liste passt dazu. Versuch eine andere Schreibweise oder entferne einen Filter.",
+    "loading": "Die Namen werden geladen…",
+    "failed": "Die Namen konnten nicht geladen werden. Lade die Seite neu.",
+    "note": "Die Liste führt jeden Menschen als weiblich oder männlich. {women} sind Frauen und Mädchen, {men} sind Männer und Jungen."
   },
   "undercount": {
     "title": "Die wahre Zahl liegt wahrscheinlich höher.",

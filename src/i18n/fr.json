@@ -3,7 +3,9 @@
     "homeTitle": "Sois témoin : Chaque point est un nom",
     "homeDescription": "{total} personnes ont été tuées à Gaza. Un seul tissu, un point pour chacune. Trouve ton prénom, lis les sources et partage.",
     "timelineTitle": "La Palestine, année par année : chronologie sourcée",
-    "timelineDescription": "Du premier peuplement de Gaza à aujourd’hui : une chronologie de la Palestine avec une source sous chaque événement, en huit langues."
+    "timelineDescription": "Du premier peuplement de Gaza à aujourd’hui : une chronologie de la Palestine avec une source sous chaque événement, en huit langues.",
+    "namesTitle": "Tous les noms : les personnes tuées à Gaza",
+    "namesDescription": "Noms et âges de {namedRecords} personnes tuées à Gaza, d’après la liste du ministère de la Santé de Gaza. À lire, chercher et filtrer."
   },
   "site": {
     "name": "Sois témoin",
@@ -15,6 +17,7 @@
   },
   "nav": {
     "find": "Trouve ton prénom",
+    "names": "Noms",
     "map": "Carte",
     "destruction": "Destruction",
     "history": "Histoire",
@@ -61,6 +64,29 @@
     "text1": "Le tatreez est le point de croix que les Palestiniennes brodent sur leurs robes. Ses couleurs et ses motifs disaient de quelle région venait une femme. L’UNESCO l’a inscrit en 2021 au patrimoine culturel de l’humanité.",
     "text2": "C’est déjà ainsi que l’on pleure les morts de Gaza. En 2023, l’artiste Maya Amer a utilisé ces points pour montrer les plus de 8 000 personnes tuées jusque-là. Dans le Michigan, un groupe se réunit chaque semaine pour broder un point par personne tuée.",
     "text3": "Ce tissu fait la même chose : chaque point est une personne."
+  },
+  "people": {
+    "title": "Tous les noms.",
+    "text": "{namedRecords} personnes figurent sur la liste du ministère de la Santé de Gaza. Ici, tu peux lire chaque nom, en chercher un ou regarder une seule tranche d’âge.",
+    "open": "Ouvrir tous les noms",
+    "women": "Femmes et filles",
+    "men": "Hommes et garçons",
+    "girl": "Fille",
+    "boy": "Garçon",
+    "woman": "Femme",
+    "man": "Homme",
+    "search": "Cherche un prénom ou un nom",
+    "everyone": "Tout le monde",
+    "age": "Âge",
+    "allAges": "Tous les âges",
+    "order": "Ordre",
+    "byAge": "Par âge",
+    "byName": "Par nom",
+    "count": "{count} personnes",
+    "none": "Personne ne correspond dans la liste. Essaie une autre graphie ou retire un filtre.",
+    "loading": "Chargement des noms…",
+    "failed": "Les noms n’ont pas pu être chargés. Recharge la page pour réessayer.",
+    "note": "La liste enregistre chaque personne comme femme ou homme. {women} sont des femmes et des filles, {men} sont des hommes et des garçons."
   },
   "undercount": {
     "title": "Le vrai bilan est sans doute plus lourd.",

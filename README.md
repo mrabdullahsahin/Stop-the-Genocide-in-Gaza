@@ -16,6 +16,7 @@
 Tatreez is the embroidery of Palestine. Here every stitch is a person: red for children, black for adults, green for those born before 14 May 1948. Scroll through the cloth, search for your own name in it, and see how many people who carried it were killed.
 
 - **The cloth**: names and ages from the list of the Gaza Health Ministry
+- **All the names**: every person on the list, with age and sex, to read, search and filter
 - **The map**: Gaza's 365 square kilometres and what is left of them
 - **The destruction**: hospitals, schools, water, homes
 - **The timeline**: 50 events with a source under every one

@@ -3,7 +3,9 @@
     "homeTitle": "Jadilah Saksi: Setiap jahitan adalah nama",
     "homeDescription": "{total} orang telah dibunuh di Gaza. Satu kain, satu jahitan untuk setiap orang. Temukan namamu, baca sumbernya, dan bagikan.",
     "timelineTitle": "Palestina, tahun demi tahun: linimasa bersumber",
-    "timelineDescription": "Dari permukiman pertama di Gaza sampai hari ini: linimasa Palestina dengan sumber di bawah setiap peristiwa, dalam delapan bahasa."
+    "timelineDescription": "Dari permukiman pertama di Gaza sampai hari ini: linimasa Palestina dengan sumber di bawah setiap peristiwa, dalam delapan bahasa.",
+    "namesTitle": "Semua nama: mereka yang dibunuh di Gaza",
+    "namesDescription": "Nama dan usia {namedRecords} orang yang dibunuh di Gaza, dari daftar Kementerian Kesehatan Gaza. Baca, cari, dan saring."
   },
   "site": {
     "name": "Jadilah Saksi",
@@ -15,6 +17,7 @@
   },
   "nav": {
     "find": "Cari namamu",
+    "names": "Nama",
     "map": "Peta",
     "destruction": "Kehancuran",
     "history": "Sejarah",
@@ -61,6 +64,29 @@
     "text1": "Tatreez adalah tusuk silang yang disulam perempuan Palestina pada gaun mereka. Warna dan motifnya menunjukkan asal daerah seorang perempuan. Pada 2021 UNESCO memasukkannya ke daftar warisan budaya umat manusia.",
     "text2": "Mereka yang dibunuh di Gaza sudah dikenang dengan cara ini. Pada 2023 seniman Maya Amer memakai jahitan ini untuk menunjukkan lebih dari 8.000 orang yang telah dibunuh saat itu. Di Michigan, sebuah kelompok berkumpul tiap minggu untuk menyulam satu jahitan bagi setiap orang yang dibunuh.",
     "text3": "Kain ini melakukan hal yang sama: setiap jahitan adalah satu orang."
+  },
+  "people": {
+    "title": "Semua nama.",
+    "text": "{namedRecords} orang ada di daftar Kementerian Kesehatan Gaza. Di sini kamu bisa membaca setiap nama, mencari satu nama, atau melihat satu kelompok usia.",
+    "open": "Buka semua nama",
+    "women": "Perempuan dewasa dan anak",
+    "men": "Laki-laki dewasa dan anak",
+    "girl": "Anak perempuan",
+    "boy": "Anak laki-laki",
+    "woman": "Perempuan",
+    "man": "Laki-laki",
+    "search": "Cari nama depan atau nama keluarga",
+    "everyone": "Semua orang",
+    "age": "Usia",
+    "allAges": "Semua usia",
+    "order": "Urutan",
+    "byAge": "Menurut usia",
+    "byName": "Menurut nama",
+    "count": "{count} orang",
+    "none": "Tak ada yang cocok di daftar. Coba ejaan lain atau hapus satu saringan.",
+    "loading": "Memuat nama-nama…",
+    "failed": "Nama-nama gagal dimuat. Muat ulang halaman untuk mencoba lagi.",
+    "note": "Daftar ini mencatat setiap orang sebagai perempuan atau laki-laki. {women} perempuan dewasa dan anak, {men} laki-laki dewasa dan anak."
   },
   "undercount": {
     "title": "Angka sebenarnya kemungkinan lebih tinggi.",

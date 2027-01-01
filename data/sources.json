@@ -119,5 +119,12 @@
       "ref": "12.11.2024",
       "url": "https://www.wusf.org/2024-11-12/embroiderers-gather-for-peace-each-stitch-represents-a-person-killed-in-gaza"
     }
+  ],
+  "names": [
+    {
+      "org": "Tech for Palestine",
+      "ref": "{namesDate}",
+      "url": "https://data.techforpalestine.org/"
+    }
   ]
 }

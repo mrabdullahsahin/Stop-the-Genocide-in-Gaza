@@ -2,8 +2,10 @@ import eventsJson from '../../data/events.json';
 import mapCells from '../../data/map-cells.json';
 import sourcesJson from '../../data/sources.json';
 import stats from '../../data/stats.json';
+import namesJson from '../../public/data/names.json?raw';
 import { date, number, turkishSuffix, type Precision } from './format';
 import { messages, type Lang, type Messages } from './i18n';
+import { readPeople } from './names';
 
 export { mapCells, stats };
 
@@ -22,6 +24,10 @@ export const land = [
   })),
 ];
 
+const women = readPeople(JSON.parse(namesJson)).filter((p) => p.female).length;
+/** Women and girls out of every 100 people on the list. */
+export const womenOf100 = Math.round(women / stats.names.records * 100);
+
 const d = stats.destruction;
 const numbers: Record<string, number> = {
   total: stats.totals.killed,
@@ -34,6 +40,8 @@ const numbers: Record<string, number> = {
   bornBefore1948: stats.names.bornBefore1948,
   adults: stats.totals.killed - stats.names.children - stats.names.bornBefore1948,
   namedRecords: stats.names.records,
+  women: women,
+  men: stats.names.records - women,
   unnamed: Math.max(0, stats.totals.killed - stats.names.records),
   classrooms: Math.floor(stats.names.children / 30),
   sinceCeasefire: stats.ceasefire.killed,

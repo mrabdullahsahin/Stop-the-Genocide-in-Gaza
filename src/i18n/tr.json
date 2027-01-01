@@ -3,7 +3,9 @@
     "homeTitle": "Tanık Ol: Her ilmek bir isim",
     "homeDescription": "Gazze’de {total} kişi öldürüldü. Tek bir kumaş, her biri için bir ilmek. Kendi adını kumaşta bul, kaynakları oku, paylaş.",
     "timelineTitle": "Filistin, yıl yıl: kaynaklı zaman çizelgesi",
-    "timelineDescription": "Gazze’nin ilk yerleşiminden bugüne Filistin’in zaman çizelgesi. Her olayın altında kaynağı var, sekiz dilde."
+    "timelineDescription": "Gazze’nin ilk yerleşiminden bugüne Filistin’in zaman çizelgesi. Her olayın altında kaynağı var, sekiz dilde.",
+    "namesTitle": "Bütün isimler: Gazze’de öldürülenler",
+    "namesDescription": "Gazze Sağlık Bakanlığı listesinden, Gazze’de öldürülen {namedRecords} kişinin adı ve yaşı. Oku, ara, süz."
   },
   "site": {
     "name": "Tanık Ol",
@@ -15,6 +17,7 @@
   },
   "nav": {
     "find": "Adını yaz",
+    "names": "İsimler",
     "map": "Harita",
     "destruction": "Yıkım",
     "history": "Tarih",
@@ -61,6 +64,29 @@
     "text1": "Tatreez, Filistinli kadınların elbiselerine işlediği çarpı işi. Renk ve desen, kadının hangi bölgeden geldiğini anlatırdı. UNESCO 2021’de insanlığın kültürel mirası listesine aldı.",
     "text2": "Gazze’de öldürülenler zaten bu nakışla anılıyor. Sanatçı Maya Amer, 2023’te o güne dek öldürülen 8.000’den fazla kişiyi bu nakışın ilmekleriyle gösterdi. Michigan’da bir grup her hafta buluşup öldürülen her kişi için bir ilmek işliyor.",
     "text3": "Bu kumaş da aynı şeyi yapıyor: her ilmek bir insan."
+  },
+  "people": {
+    "title": "Bütün isimler.",
+    "text": "Gazze Sağlık Bakanlığı listesinde {namedRecords} kişi var. Burada her adı okuyabilir, birini arayabilir ya da tek bir yaş grubuna bakabilirsin.",
+    "open": "Bütün isimleri aç",
+    "women": "Kadınlar ve kız çocukları",
+    "men": "Erkekler ve erkek çocukları",
+    "girl": "Kız çocuk",
+    "boy": "Erkek çocuk",
+    "woman": "Kadın",
+    "man": "Erkek",
+    "search": "Ad ya da soyadla ara",
+    "everyone": "Herkes",
+    "age": "Yaş",
+    "allAges": "Tüm yaşlar",
+    "order": "Sıralama",
+    "byAge": "Yaşa göre",
+    "byName": "Ada göre",
+    "count": "{count} kişi",
+    "none": "Listede eşleşen kimse yok. Başka bir yazım dene ya da bir süzgeci kaldır.",
+    "loading": "İsimler yükleniyor…",
+    "failed": "İsimler yüklenemedi. Yeniden denemek için sayfayı yenile.",
+    "note": "Listede herkes kadın ya da erkek olarak kayıtlı. {women} kişi kadın ya da kız çocuğu, {men} kişi erkek ya da erkek çocuğu."
   },
   "undercount": {
     "title": "Gerçek sayı büyük olasılıkla daha yüksek.",

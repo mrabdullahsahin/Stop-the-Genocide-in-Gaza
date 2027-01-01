@@ -7,6 +7,8 @@
   --hole: #8a8a86;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --woman: #b0307a;
+  --man: #1b5fa8;
   --body: 'Archivo Variable', 'Noto Kufi Arabic Variable', 'Segoe UI', Tahoma, sans-serif;
   --display: var(--body);
   --header: 64px;

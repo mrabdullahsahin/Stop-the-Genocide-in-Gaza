@@ -68,6 +68,7 @@ Use these in `src/i18n` and in the texts of events instead of typing a number.
 | `{westBankKilled}` `{westBankChildren}` | West Bank |
 | `{israeliSideKilled}` | Killed on the Israeli side on 7 October 2023 |
 | `{children}` `{infants}` `{adults}` `{bornBefore1948}` `{classrooms}` | From the list of names |
+| `{women}` `{men}` | Women and girls, men and boys on the list, counted from `names.json` |
 | `{namedRecords}` `{unnamed}` | On the list, and not yet on it |
 | `{sinceCeasefire}` `{recovered}` `{daysCounted}` `{daysWithAttacks}` `{daysWithout}` | Ceasefire |
 | `{heldAtCeasefire}` `{heldNow}` `{areaNow}` `{populationMillions}` | Land |

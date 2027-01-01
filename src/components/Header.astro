@@ -1,15 +1,15 @@
 ---
 import { langs, languages, type Lang } from '../lib/i18n';
 import { texts } from '../lib/data';
-import { homePath, path, timelinePath } from '../lib/paths';
+import { homePath, namesPath, pagePaths, path, timelinePath, type Page } from '../lib/paths';
 import Stitch from './Stitch.astro';
 
-interface Props { lang: Lang; page: 'home' | 'timeline' }
+interface Props { lang: Lang; page: Page }
 const { lang, page } = Astro.props;
 const t = texts(lang);
 const home = page === 'home' ? '' : path(homePath(lang));
 const links = [
-  [`${home}#find`, t.nav.find], [`${home}#map`, t.nav.map], [`${home}#destruction`, t.nav.destruction],
+  [`${home}#find`, t.nav.find], [path(namesPath(lang)), t.nav.names], [`${home}#map`, t.nav.map], [`${home}#destruction`, t.nav.destruction],
   [path(timelinePath(lang)), t.nav.history], [`${home}#law`, t.nav.law],
 ];
 ---
@@ -22,7 +22,7 @@ const links = [
         <span aria-hidden="true">{lang.toUpperCase()}</span>
         <svg width="13" height="13" viewBox="0 0 13 13" aria-hidden="true"><path d="M2 4l4.5 5L11 4" fill="none" stroke="currentColor" stroke-width="2.2"></path></svg>
         <select aria-label={t.site.language} data-language>
-          {langs.map((l) => <option value={l} lang={l} selected={l === lang} data-href={path(page === 'home' ? homePath(l) : timelinePath(l))}>{languages[l]}</option>)}
+          {langs.map((l) => <option value={l} lang={l} selected={l === lang} data-href={path(pagePaths[page](l))}>{languages[l]}</option>)}
         </select>
       </label>
       <a class="share" href={`${home}#share`}>{t.nav.share}</a>
@@ -51,7 +51,7 @@ const links = [
     .share:hover { background: var(--red-dark); }
     .language:hover { background: var(--ink); color: #fff; }
   }
-  @media (max-width: 1180px) { .link { display: none; } }
+  @media (max-width: 1320px) { .link { display: none; } }
   @media (max-width: 860px) {
     nav, .right { gap: 10px; }
     .brand { gap: 8px; }

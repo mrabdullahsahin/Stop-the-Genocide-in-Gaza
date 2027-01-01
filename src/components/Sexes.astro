@@ -1,0 +1,25 @@
+---
+/** How many on the list are female and male, as 100 stitches in two colours. */
+import { n, texts, womenOf100 } from '../lib/data';
+import type { Lang } from '../lib/i18n';
+import { grid } from '../lib/stitch';
+import Stitch from './Stitch.astro';
+interface Props { lang: Lang; gap?: string }
+const { lang, gap } = Astro.props;
+const t = texts(lang).people;
+const g = grid(100, 25, 10, 2.2, (i) => i < womenOf100);
+const men = grid(100, 25, 10, 2.2, (i) => i >= womenOf100);
+---
+<div class="sexes" data-sew>
+  <svg class="sew across" viewBox={`0 0 250 ${g.height}`} aria-hidden="true" fill="none" stroke-width="2.7" stroke-linecap="round"><path d={g.stitches} stroke="var(--woman)"></path><path d={men.stitches} stroke="var(--man)"></path></svg>
+  <dl>
+    <div><dt><Stitch size={21} color="var(--woman)" gap={gap} />{t.women}</dt><dd class="figure">{n('women', lang)}</dd></div>
+    <div><dt><Stitch size={21} color="var(--man)" gap={gap} />{t.men}</dt><dd class="figure">{n('men', lang)}</dd></div>
+  </dl>
+</div>
+<style>
+  svg.sew { width: 100%; }
+  dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 21px 34px; margin-top: 34px; }
+  dl > div { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
+  dt { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+</style>

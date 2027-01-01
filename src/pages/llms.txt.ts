@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 import { eventRecords, n, stats, texts } from '../lib/data';
 import { date } from '../lib/format';
 import { langs, languages } from '../lib/i18n';
-import { absolute, homePath, repository, timelinePath } from '../lib/paths';
+import { absolute, homePath, namesPath, repository, timelinePath } from '../lib/paths';
 
 /** Guide for language models, in the format of llmstxt.org. */
 export const GET: APIRoute = () => {
@@ -32,6 +32,10 @@ ${pages(homePath, 'the cloth, the map, the destruction, the law')}
 ## Timeline
 
 ${pages(timelinePath, 'the history of Palestine with a source under every event')}
+
+## All the names
+
+${pages(namesPath, 'name, age and sex of every person on the list of the Gaza Health Ministry, searchable')}
 
 ## Project
 

@@ -3,7 +3,9 @@
     "homeTitle": "Sii testimone: Ogni punto è un nome",
     "homeDescription": "A Gaza sono state uccise {total} persone. Una sola stoffa, un punto per ognuna. Trova il tuo nome, leggi le fonti e condividila.",
     "timelineTitle": "La Palestina, anno per anno: cronologia con le fonti",
-    "timelineDescription": "Dal primo insediamento di Gaza a oggi: una cronologia della Palestina con una fonte sotto ogni evento, in otto lingue."
+    "timelineDescription": "Dal primo insediamento di Gaza a oggi: una cronologia della Palestina con una fonte sotto ogni evento, in otto lingue.",
+    "namesTitle": "Tutti i nomi: le persone uccise a Gaza",
+    "namesDescription": "Nomi ed età di {namedRecords} persone uccise a Gaza, dalla lista del Ministero della Salute di Gaza. Leggi, cerca e filtra."
   },
   "site": {
     "name": "Sii testimone",
@@ -15,6 +17,7 @@
   },
   "nav": {
     "find": "Cerca il tuo nome",
+    "names": "Nomi",
     "map": "Mappa",
     "destruction": "Distruzione",
     "history": "Storia",
@@ -61,6 +64,29 @@
     "text1": "Il tatreez è il punto croce che le donne palestinesi ricamano sui loro abiti. Colori e motivi dicevano da quale zona veniva una donna. Nel 2021 l’UNESCO lo ha inserito nella lista del patrimonio culturale dell’umanità.",
     "text2": "Le persone uccise a Gaza vengono già piante così. Nel 2023 l’artista Maya Amer ha usato questi punti per mostrare le oltre 8.000 persone uccise fino ad allora. In Michigan un gruppo si ritrova ogni settimana per ricamare un punto per ogni persona uccisa.",
     "text3": "Questa stoffa fa lo stesso: ogni punto è una persona."
+  },
+  "people": {
+    "title": "Tutti i nomi.",
+    "text": "{namedRecords} persone sono nella lista del Ministero della Salute di Gaza. Qui puoi leggere ogni nome, cercarne uno o guardare una sola fascia d’età.",
+    "open": "Apri tutti i nomi",
+    "women": "Donne e bambine",
+    "men": "Uomini e bambini",
+    "girl": "Bambina",
+    "boy": "Bambino",
+    "woman": "Donna",
+    "man": "Uomo",
+    "search": "Cerca per nome o cognome",
+    "everyone": "Tutti",
+    "age": "Età",
+    "allAges": "Tutte le età",
+    "order": "Ordine",
+    "byAge": "Per età",
+    "byName": "Per nome",
+    "count": "{count} persone",
+    "none": "Nessuno nella lista corrisponde. Prova un’altra grafia o togli un filtro.",
+    "loading": "Caricamento dei nomi…",
+    "failed": "Non è stato possibile caricare i nomi. Ricarica la pagina per riprovare.",
+    "note": "La lista registra ogni persona come femmina o maschio. {women} sono donne e bambine, {men} sono uomini e bambini."
   },
   "undercount": {
     "title": "Il numero reale è probabilmente più alto.",

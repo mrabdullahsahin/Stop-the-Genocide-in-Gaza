@@ -3,7 +3,9 @@
     "homeTitle": "Bear Witness: Every stitch is a name",
     "homeDescription": "{total} people have been killed in Gaza. One cloth, one stitch for each of them. Find your own name in it, read the sources and share it.",
     "timelineTitle": "Palestine, year by year: a sourced timeline",
-    "timelineDescription": "From Gaza’s first settlement to today: a timeline of Palestine with a source under every event, in eight languages."
+    "timelineDescription": "From Gaza’s first settlement to today: a timeline of Palestine with a source under every event, in eight languages.",
+    "namesTitle": "All the names: the people killed in Gaza",
+    "namesDescription": "Read, search and filter the names and ages of {namedRecords} people killed in Gaza, from the list of the Gaza Health Ministry."
   },
   "site": {
     "name": "Bear Witness",
@@ -15,6 +17,7 @@
   },
   "nav": {
     "find": "Find your name",
+    "names": "Names",
     "map": "Map",
     "destruction": "Destruction",
     "history": "History",
@@ -61,6 +64,29 @@
     "text1": "Tatreez is the cross-stitch Palestinian women sew onto their dresses. Its colours and patterns told where a woman came from. In 2021 UNESCO added it to the list of humanity’s cultural heritage.",
     "text2": "The people killed in Gaza are already being mourned this way. In 2023 the artist Maya Amer used its stitches to show the more than 8,000 people killed by then. In Michigan a group meets every week to sew a stitch for each person killed.",
     "text3": "This cloth does the same: every stitch is a person."
+  },
+  "people": {
+    "title": "All the names.",
+    "text": "{namedRecords} people are on the list of the Gaza Health Ministry. Here you can read every name, search for one, or look at a single age.",
+    "open": "Open all the names",
+    "women": "Women and girls",
+    "men": "Men and boys",
+    "girl": "Girl",
+    "boy": "Boy",
+    "woman": "Woman",
+    "man": "Man",
+    "search": "Search by name or surname",
+    "everyone": "Everyone",
+    "age": "Age",
+    "allAges": "All ages",
+    "order": "Order",
+    "byAge": "By age",
+    "byName": "By name",
+    "count": "{count} people",
+    "none": "Nobody on the list matches. Try another spelling or remove a filter.",
+    "loading": "Loading the names…",
+    "failed": "The names could not be loaded. Reload the page to try again.",
+    "note": "The list records each person as female or male. {women} are women and girls, {men} are men and boys."
   },
   "undercount": {
     "title": "The real number is probably higher.",
