@@ -38,7 +38,8 @@
     "alt": "Tatreez-Tuch: {children} rote Stiche für Kinder, {adults} schwarze für Erwachsene und {bornBefore1948} grüne für vor 1948 Geborene",
     "unnamed": "Name steht noch nicht auf der Liste",
     "aged": "{age} Jahre alt",
-    "infant": "Kein Jahr alt"
+    "infant": "Kein Jahr alt",
+    "drag": "Ziehen, um dich zwischen den Namen zu bewegen"
   },
   "search": {
     "label": "Finde im Tuch die Menschen, die heißen wie du",

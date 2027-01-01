@@ -38,7 +38,8 @@
     "alt": "Tissu de tatreez : {children} points rouges pour les enfants, {adults} noirs pour les adultes et {bornBefore1948} verts pour les personnes nées avant 1948",
     "unnamed": "Nom pas encore sur la liste",
     "aged": "{age} ans",
-    "infant": "Moins d’un an"
+    "infant": "Moins d’un an",
+    "drag": "Fais glisser pour parcourir les noms"
   },
   "search": {
     "label": "Trouve dans le tissu celles et ceux qui portent ton prénom",

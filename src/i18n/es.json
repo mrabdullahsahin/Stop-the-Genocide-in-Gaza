@@ -38,7 +38,8 @@
     "alt": "Tela de tatreez: {children} puntadas rojas por los niños, {adults} negras por los adultos y {bornBefore1948} verdes por los nacidos antes de 1948",
     "unnamed": "El nombre aún no está en la lista",
     "aged": "{age} años",
-    "infant": "Menos de un año"
+    "infant": "Menos de un año",
+    "drag": "Arrastra para moverte entre los nombres"
   },
   "search": {
     "label": "Encuentra en la tela a quienes se llaman como tú",

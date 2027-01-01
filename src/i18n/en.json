@@ -38,7 +38,8 @@
     "alt": "Tatreez cloth: {children} red stitches for children, {adults} black stitches for adults and {bornBefore1948} green stitches for people born before 1948",
     "unnamed": "Name not on the list yet",
     "aged": "Aged {age}",
-    "infant": "Not yet one year old"
+    "infant": "Not yet one year old",
+    "drag": "Drag to move among the names"
   },
   "search": {
     "label": "Find the people in the cloth who share your name",

@@ -38,7 +38,8 @@
     "alt": "Tatreez kumaşı: {children} kırmızı ilmek çocukları, {adults} siyah ilmek yetişkinleri, {bornBefore1948} yeşil ilmek 1948’den önce doğanları gösteriyor",
     "unnamed": "Adı henüz listede yok",
     "aged": "{age} yaşında",
-    "infant": "Bir yaşına girmemişti"
+    "infant": "Bir yaşına girmemişti",
+    "drag": "Sürükle, isimler arasında gez"
   },
   "search": {
     "label": "Seninle aynı adı taşıyanları kumaşta bul",

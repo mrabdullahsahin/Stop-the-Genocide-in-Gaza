@@ -38,7 +38,8 @@
     "alt": "Stoffa di tatreez: {children} punti rossi per i bambini, {adults} neri per gli adulti e {bornBefore1948} verdi per i nati prima del 1948",
     "unnamed": "Nome non ancora nella lista",
     "aged": "{age} anni",
-    "infant": "Meno di un anno"
+    "infant": "Meno di un anno",
+    "drag": "Trascina per muoverti tra i nomi"
   },
   "search": {
     "label": "Trova nella stoffa chi porta il tuo nome",

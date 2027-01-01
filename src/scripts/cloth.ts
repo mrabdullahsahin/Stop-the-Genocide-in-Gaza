@@ -1,18 +1,8 @@
 import variants from './name-variants.json';
 import { number, turkishPossessive } from '../lib/format';
 import type { Lang } from '../lib/i18n';
+import { simplify, simplifyArabic, type NamesFile } from '../lib/names';
 
-/*
- * public/data/names.json, sorted by age:
- *   people   one entry per person, joined with ';'. First letter: m/f, capital M/F if born before 14 May 1948.
- *            Then the parts of the name as base-36 indexes into `en` and `ar`.
- *   ages     run lengths [age, count]
- *   pattern  the cloth, run-length encoded: '.' empty, R child, K adult, G born before 1948
- */
-interface NamesFile {
-  people: string; ages: [number, number][]; en: string[]; ar: string[];
-  pattern: { width: number; height: number; rle: string };
-}
 interface Config {
   lang: Lang; total: number; namesUrl: string;
   search: Record<string, string>;
@@ -32,12 +22,9 @@ const LINEN = '#F4F4F1';
 const HOLE = '#8A8A86';
 const EMPTY = -1, UNNAMED = -2;
 const LAST_STEP = 6;
+const HEADER = 64;
 
 const clamp = (v: number, min: number, max: number) => Math.max(min, Math.min(max, v));
-const simplify = (s: string) =>
-  s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').replace(/[^a-z]/g, '');
-const simplifyArabic = (s: string) =>
-  s.replace(/[\u064b-\u0652\u0640\s]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي');
 
 export function startCloth(root: HTMLElement) {
   const config: Config = JSON.parse(root.querySelector('[data-cloth-config]')!.textContent!);
@@ -47,11 +34,13 @@ export function startCloth(root: HTMLElement) {
   const frame = canvas.parentElement!;
   const tip = root.querySelector<HTMLElement>('[data-tip]')!;
   const [tipName, tipArabic, tipAge] = [...tip.children] as HTMLElement[];
+  const rail = [...root.querySelectorAll<HTMLElement>('[data-go]')];
   const input = root.querySelector<HTMLInputElement>('#name')!;
   const headline = root.querySelector<HTMLElement>('[data-headline]')!;
   const detail = root.querySelector<HTMLElement>('[data-detail]')!;
   const shareButton = root.querySelector<HTMLElement>('[data-share-name]')!;
   const { lang } = config;
+  const touch = window.matchMedia('(pointer: coarse)');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // The cloth
@@ -73,11 +62,13 @@ export function startCloth(root: HTMLElement) {
   let layerScale = 0;
   let width = 0, height = 0, dpr = 1, fit = 1;
   let view = { x: 0, y: 0, s: 1 };
-  let position = 0, target = 0;      // scroll position in steps, 0 to 6
+  let position = 0, target = 0;      // where the camera is and the step it moves to, 0 to 6
+  let panX = 0, panY = 0, panGoalX = 0, panGoalY = 0;   // how far the cloth was dragged, in stitches
+  let drag: { x: number; y: number; panX: number; panY: number } | null = null;
   let highlight = 0, highlightTarget = 0;
   let matches: number[] = [];
   let matchSet = new Set<number>();
-  let pending = 0;
+  let pending = 0, lastFrame = 0;
 
   const parts = (i: number) => people[i].slice(1).split(' ').map((p) => parseInt(p, 36));
   const fullName = (i: number) => ({ en: parts(i).map((p) => en[p]).join(' '), ar: parts(i).map((p) => ar[p]).join(' ') });
@@ -222,10 +213,16 @@ export function startCloth(root: HTMLElement) {
 
   function measure() {
     const rect = root.getBoundingClientRect(), distance = rect.height - stage.offsetHeight;
-    target = clamp(distance > 0 ? (64 - rect.top) / distance : 0, 0, 1) * LAST_STEP;
-    const step = Math.round(target);
+    target = clamp(distance > 0 ? (HEADER - rect.top) / distance : 0, 0, 1) * LAST_STEP;
+    // Always a whole step, so the cloth never rests between two pictures
+    const step = target = Math.round(target);
+    // On touch screens every swipe stops at the next step. Off at the last one, or the page could not be left.
+    const pinned = rect.top <= HEADER + 1 && rect.bottom > stage.offsetHeight + HEADER + 1;
+    document.documentElement.style.scrollSnapType = touch.matches && pinned && step < LAST_STEP ? 'y proximity' : '';
     if (stage.dataset.step !== String(step)) {
       stage.dataset.step = String(step);
+      panGoalX = panGoalY = 0; drag = null;
+      rail.forEach((b, i) => b.toggleAttribute('aria-current', i === step));
       panels.forEach((p, i) => { p.classList.toggle('open', i === step); p.classList.toggle('after', i > step); });
     }
     tip.classList.remove('shown');
@@ -252,9 +249,13 @@ export function startCloth(root: HTMLElement) {
   function draw() {
     if (!layers || !width) return;
     let moving = false;
-    if (reduced.matches) { position = Math.round(target); highlight = highlightTarget; } else {
-      const dp = target - position; position += dp * 0.14; if (Math.abs(dp) < 0.0008) position = target; else moving = true;
-      const dh = highlightTarget - highlight; highlight += dh * 0.12; if (Math.abs(dh) < 0.004) highlight = highlightTarget; else moving = true;
+    if (reduced.matches) { position = Math.round(target); highlight = highlightTarget; panX = panGoalX; panY = panGoalY; } else {
+      const now = performance.now(), dt = Math.min(50, now - lastFrame); lastFrame = now;
+      const ease = (ms: number) => 1 - Math.exp(-dt / ms);
+      const k = drag ? 1 : ease(160); panX += (panGoalX - panX) * k; panY += (panGoalY - panY) * k;
+      if (Math.abs(panGoalX - panX) + Math.abs(panGoalY - panY) > 0.01) moving = true;
+      const dp = target - position; position += dp * ease(190); if (Math.abs(dp) < 0.002) position = target; else moving = true;
+      const dh = highlightTarget - highlight; highlight += dh * ease(130); if (Math.abs(dh) < 0.004) highlight = highlightTarget; else moving = true;
     }
     const step = Math.min(LAST_STEP - 1, Math.floor(position));
     let u = clamp((position - step - 0.14) / 0.72, 0, 1); u = u * u * u * (u * (u * 6 - 15) + 10);
@@ -266,7 +267,7 @@ export function startCloth(root: HTMLElement) {
 
     const g = canvas.getContext('2d')!;
     g.setTransform(dpr, 0, 0, dpr, 0, 0); g.globalAlpha = 1; g.fillStyle = LINEN; g.fillRect(0, 0, width, height); g.imageSmoothingQuality = 'high';
-    const x0 = width / 2 - (a.x + (b.x - a.x) * v) * s, y0 = height / 2 - (a.y + (b.y - a.y) * v) * s;
+    const x0 = width / 2 - (a.x + (b.x - a.x) * v + panX) * s, y0 = height / 2 - (a.y + (b.y - a.y) * v + panY) * s;
     view = { x: x0, y: y0, s };
     if (s > 14) weave(g, x0, y0, s);
 
@@ -285,7 +286,7 @@ export function startCloth(root: HTMLElement) {
       }
       if (s > 56) {
         g.textAlign = 'center'; g.textBaseline = 'middle';
-        const font = clamp(s * 0.1, 11, 30); g.font = `700 ${font}px "Kufam Variable", sans-serif`;
+        const font = clamp(s * 0.1, 11, 30); g.font = `700 ${font}px ${getComputedStyle(stage).fontFamily}`;
         for (let y = r0; y < r1; y++) for (let x = c0; x < c1; x++) {
           const person = owner[y * W + x]; if (person < 0) continue;
           const name = lang === 'ar' ? givenArabic(person) : givenName(person), w = g.measureText(name).width + font * 1.1;
@@ -389,8 +390,47 @@ export function startCloth(root: HTMLElement) {
     detail.textContent = sentences.join(' ');
   }
 
-  canvas.addEventListener('pointermove', showTip);
-  canvas.addEventListener('pointerdown', showTip);
+  function go(step: number) {
+    window.scrollTo({ top: root.offsetTop - HEADER + (root.offsetHeight - stage.offsetHeight) * step / LAST_STEP, behavior: 'instant' });
+  }
+
+  // One wheel or trackpad gesture moves one step. Touch, keys and the scrollbar scroll as usual.
+  let lastWheel = 0, steppedAt = -Infinity, stepped = false;
+  root.addEventListener('wheel', (e) => {
+    if (e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    const rect = root.getBoundingClientRect();
+    if (rect.top > HEADER + 1 || rect.bottom < stage.offsetHeight + HEADER - 1) return;
+    if (e.timeStamp - lastWheel > 150) stepped = false;
+    lastWheel = e.timeStamp;
+    const held = e.timeStamp - steppedAt < (stepped ? 900 : 350), down = e.deltaY > 0;
+    if (!held && target === (down ? LAST_STEP : 0)) return;
+    e.preventDefault();
+    if (held) return;
+    stepped = true; steppedAt = e.timeStamp;
+    go(target + (down ? 1 : -1));
+  }, { passive: false });
+  rail.forEach((b, i) => b.addEventListener('click', () => go(i)));
+
+  // From the second step on the cloth can be dragged
+  canvas.addEventListener('pointerdown', (e) => {
+    showTip(e);
+    if (target < 1 || e.button) return;
+    drag = { x: e.clientX, y: e.clientY, panX: panGoalX, panY: panGoalY };
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener('pointermove', (e) => {
+    if (!drag) { showTip(e); return; }
+    if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 4 && !stage.classList.contains('dragging')) return;
+    stage.classList.add('dragging', 'dragged');
+    const c = camera(target);
+    panGoalX = clamp(c.x + drag.panX - (e.clientX - drag.x) / c.s, 0, W) - c.x;
+    panGoalY = clamp(c.y + drag.panY - (e.clientY - drag.y) / c.s, 0, H) - c.y;
+    tip.classList.remove('shown');
+    requestDraw();
+  });
+  const drop = () => { drag = null; stage.classList.remove('dragging'); };
+  canvas.addEventListener('pointerup', drop);
+  canvas.addEventListener('pointercancel', drop);
   canvas.addEventListener('pointerleave', () => tip.classList.remove('shown'));
   input.addEventListener('input', () => search(input.value));
   root.querySelector('[data-search]')!.addEventListener('submit', (e) => { e.preventDefault(); search(input.value); });

@@ -38,7 +38,8 @@
     "alt": "Kain tatreez: {children} jahitan merah untuk anak-anak, {adults} hitam untuk orang dewasa dan {bornBefore1948} hijau untuk yang lahir sebelum 1948",
     "unnamed": "Namanya belum ada di daftar",
     "aged": "{age} tahun",
-    "infant": "Belum genap setahun"
+    "infant": "Belum genap setahun",
+    "drag": "Geser untuk menjelajahi nama-nama"
   },
   "search": {
     "label": "Temukan orang di kain ini yang namanya sama denganmu",
